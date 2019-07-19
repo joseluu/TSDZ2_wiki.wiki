@@ -76,6 +76,14 @@ You can buy a new main gear, that includes the sprag clutch bearing, [http://www
 '''2. Install the new main gear<br>
 See this video from jbalat showing how to remove and install the main gear: https://www.youtube.com/watch?v=u-SY0rGMEMo
 
+= Bearings codes =
+
+* Blue gear: HF1216 - 609 RS
+* Axle motor side 608RS – carter side 6001RS
+* Motor shaft carter side 696RS – motor side 6800RS
+* Main pedal shaft: left side 6902RS (61902 2RS1) – right side on torque sensor HK 2212 (note: on left side it is beneficial to put two bearings instead of one)
+* Sprag clutch: 30 CSK-P bb30 o CSK30P
+
 = Flexible OpenSource firmware =
 
 == Why stock LCDs VLCD5 and XH18 do not work ==
