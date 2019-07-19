@@ -29,6 +29,9 @@ Helical gear on the motor at right side:<br>
 The main gear on the left side is helical (with broken bearing). The bearing has the reference CSK30P, that can be found online as a "CSK30P bearing sprag clutch":
 [[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/TSDZ2_v1_and_v2-main_gear-v2_broke_bearing.jpg]]
 
+Also the older versions had a different axle that includes 2 bearings and it is also longer. The torque sensor is also a bit different size on the part that fixes on the axle. Axles comparison:
+
+[[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/TSDZ2_different_versions_axles_comparition.jpg]]
 
 = Install TSDZ2 on full suspension bicycles =
 
