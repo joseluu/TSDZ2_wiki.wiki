@@ -634,11 +634,12 @@ In this sub menu the motor controller can be setup to work as desired. It is als
 | 0 || Motor voltage type || 0 ||
 Depending on type of motor, set appropriate value so that FOC calculations are correctly executed. The voltage of the battery does not matter, this value should always be set depending on type of motor.
 <br><br>
-(0) 48 V motor (TSDZ2 52 V version has a 48 V brushless motor). <br>
+(0) 48 V motor. <br>
 (1) 36 V motor. <br>
 (2) Experimental 48 V motor, high cadence mode. <br>
 (3) Experimental 36 V motor, high cadence mode. <br><br>
-Note that there is a chance that the experimental mode is not good for the motor, use at your own risk. Probably only suitable for the 36 V motor.
+* Note that there is a chance that the experimental mode is not good for the motor, use at your own risk. Probably only suitable for the 36 V motor. <br>
+* The TSDZ2 52 V version has a 48 V motor.
 <br><br>
 |-
 | 1 || Motor power limit || 0 || Set value after user preference. A tip is to install the motor temperature sensor if a lot of power is frequently needed so as not to overheat the motor. Or set a lower motor power limit. If you setup Street Mode this will effectively be the power limit when going offroad, i.e. when using the bike on non-public roads. 
