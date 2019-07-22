@@ -1,4 +1,4 @@
-= KT-LCD3: information and configuration =
+= TSDZ2 | KT-LCD3 | Manual =
 <br>
 
 '''The following only applies to firmware version 0.20.X!'''
