@@ -673,9 +673,9 @@ NOTE: Do NOT enable the throttle if you have installed the [[How to install moto
 
 === 11: Street Mode ===
 
-This function enables user to limit speed and power when using the bike on public roads. It is also possible to disable the throttle function when in Street Mode. Set parameters suitable for your country's specific laws or personal preferences.
+Street Mode is a function that can be configured as a street legal riding mode. It is possible to limit speed and power in Street Mode and it can be configured so that the throttle and/or Cruise are either enabled or disabled in Street Mode.
 
-When the Street Mode function is activated it is possible to enable it by pressing and holding the ONOFF and DOWN buttons until the "ASSIST" symbol starts to blink. This indicates that Street Mode is enabled. To disable Street Mode simply press and hold the ONOFF and DOWN buttons once again until the "ASSIST" symbol is solid.
+If the Street Mode function is enabled it is activated by pressing and holding the ONOFF and DOWN buttons until the "ASSIST" symbol starts to blink. This indicates that Street Mode is enabled. To disable Street Mode simply press and hold the ONOFF and DOWN buttons once again until the "ASSIST" symbol is solid.
 
 {|
 | '''Submenu number''' || '''Configuration name''' || '''Default value''' || '''Description'''
@@ -689,7 +689,7 @@ When the Street Mode function is activated it is possible to enable it by pressi
 | 2 || Limit power in Street Mode || 0 || (0) Disables power limit in Street Mode <br> (1) Enables power limit in Street Mode
 <br><br>
 |-
-| 3 || Street Mode Power limit || 250 W || The power limit in watts when Street Mode is active.
+| 3 || Street Mode Power limit || 250 W || Power limit in Street Mode.
 <br><br>
 |-
 | 4 || Throttle Enabled || 0 || (0) Throttle disabled in Street Mode <br> (1) Throttle enabled in Street Mode
