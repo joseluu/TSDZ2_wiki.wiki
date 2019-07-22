@@ -43,8 +43,7 @@ On the very first time, you will need to first erase and/or unlock the microcont
 
 ===Linux===
 
-Use ''stm32flash'' or ''OpenOCD''.<br>
-''OpenOCD'' is usefull if you want to develop and do debug otherwise the ''stm32flash'' is the most indicated.
+Use ''OpenOCD''.<br>
 
 ===Windows===
 
