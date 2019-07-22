@@ -680,22 +680,22 @@ When the Street Mode function is activated it is possible to enable it by pressi
 {|
 | '''Submenu number''' || '''Configuration name''' || '''Default value''' || '''Description'''
 |-
-| 0 || Enable Street Mode || 0 || Set (1) to enable or (0) to disable.
+| 0 || Enable Street Mode || 0 || (0) Street Mode disabled <br> (1) Street Mode enabled <br> (2) Street Mode enabled on system startup
 <br><br>
 |-
-| 1 || Active on system startup || 0 || Determines whether Street mode should be active on system startup. Select (1) to enable or select (0) to disable.
+| 1 || Street Mode Speed limit || 25 km/h || Speed limit in Street Mode. The motor will fade out power from -0.5 km/h to +2,0 km/h to prevent overspeeding.
 <br><br>
 |-
-| 2 || Street Mode Speed limit || 25 km/h || Set speed limit for when Street Mode is active. The motor will fade out power from -0.5 km/h to +2,0 km/h to prevent overspeeding.
+| 2 || Limit power in Street Mode || 0 || (0) Disables power limit in Street Mode <br> (1) Enables power limit in Street Mode
 <br><br>
 |-
-| 3 || Limit power in Street Mode || 0 || Determines whether power should be limited when Street Mode is active. Select (1) to enable or (0) to disable.
+| 3 || Street Mode Power limit || 250 W || The power limit in watts when Street Mode is active.
 <br><br>
 |-
-| 4 || Street Mode Power limit || 250 W || The power limit in watts when Street Mode is active.
+| 4 || Throttle Enabled || 0 || (0) Throttle disabled in Street Mode <br> (1) Throttle enabled in Street Mode
 <br><br>
 |-
-| 5 || Throttle Enabled || 0 || Determines if throttle is enabled in Street Mode. Select (1) to enable or select (0) to disable.
+| 5 || Cruise Enabled || 0 || (0) Cruise disabled in Street Mode <br> (1) Cruise enabled in Street Mode
 <br><br>
 |}
 <br>
