@@ -657,15 +657,15 @@ Depending on type of motor, set appropriate value so that FOC calculations are c
 If the cadence sensor is properly calibrated it will effectively increase the resolution and decrease the response time by a factor of two. To configure the cadence sensor and set a appropriate value see this page: PAGE_CADENCE  
 <br><br>
 |-
-| 6 || Temperature limit or throttle || 0 || This sub menu is by default set to (0). This means neither throttle nor motor temperature limit function is enabled. Set (1) to enable the motor temperature control or set (2) to enable the throttle.  
+| 6 || Optional ADC channel || 0 || (0) Not in use <br> (1) Motor temperature control <br> (2) Throttle
 <br><br>
 NOTE: Do NOT enable the throttle if you have installed the [[How to install motor temperature sensor|motor temperature sensor]]. If you have the sensor installed you need to either have the motor temperature limit function enabled or everything disabled, i.e. set to either (1) or (0).
 <br><br>
 |-
-| 7 || Minimum temperature || 75 °C || Set the minimum motor temperature at which the power will start to be limited.
+| 7 || Minimum temperature || 75 °C || Set the motor temperature from where the motor temperature protection will start to limit the power.
 <br><br>
 |-
-| 8 || Maximum temperature || 85 °C || Set the maximum motor temperature at which the power will be completely blocked, i.e. no motor assistance.
+| 8 || Maximum temperature || 85 °C || Set the maximum motor temperature. At this point the motor will be turned off.
 <br><br>
 |}
 <br>
