@@ -689,7 +689,7 @@ If the Street Mode function is enabled it is activated by pressing and holding t
 | 2 || Limit power in Street Mode || 0 || (0) Disables power limit in Street Mode <br> (1) Enables power limit in Street Mode
 <br><br>
 |-
-| 3 || Street Mode Power limit || 250 W || Power limit in Street Mode.
+| 3 || Street Mode Power limit || 250 W || Power limit in Street Mode
 <br><br>
 |-
 | 4 || Throttle Enabled || 0 || (0) Throttle disabled in Street Mode <br> (1) Throttle enabled in Street Mode
