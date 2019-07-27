@@ -718,13 +718,13 @@ If the Street Mode function is enabled it is activated by pressing and holding t
 | 3 || Torque sensor ADC value with calibration offset || See the current value.
 <br><br>
 |-
-| 4 || Pedal cadence || The current value of the pedal cadence. This value is not filtered.
+| 4 || Pedal cadence || The instantaneous value of the pedal cadence. This value is not filtered.
 <br><br>
 |-
-| 5 || PWM duty cycle || This is the current duty cycle of the motor. It ranges from a value of 0 to 254.
+| 5 || PWM duty cycle || This is the instantaneous duty cycle of the motor. It ranges from a value of 0 to 254.
 <br><br>
 |-
-| 6 || Motor speed in ERPs || See the current value.
+| 6 || Motor speed in ERPS || This value is the instantaneous rotational speed of the motor. The ERPS value can be divided by eight (8) to get the motor shaft revolutions per second. Or it can multiplied with 7.5 to get the motor shaft revolutions per minute, RPM.
 <br><br>
 |-
 | 7 || FOC angle || See the current value. This value must be multiplied by 1.4 to get angle value in degrees.
