@@ -1,10 +1,8 @@
 = About the TSDZ2 Flexible OpenSource firmware/embedded software =
+This OpenSource firmware adds advanced features and customization that are usually only available on expensive motors from big brands. The motor is driven more efficiently making it stronger and uses less battery energy. It also allows the use more advanced displays like the Bafang 850C color LCD or the KT-LCD3.
 
+Pictures of 850C color LCD main screen and configurations screen:<br>
 [[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/Bafang_850C_color_LCD_TSDZ2-wheel_speed-66.jpg]] [[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/Bafang_850C_color_LCD_TSDZ2-configurations-66.jpg]]
-
-This OpenSource firmware/embedded software adds advanced features and customization to the TSDZ2 motor that are usually only available on expensive motors from big brands. It also allows the use more advanced displays like the graphical Bafang 850C color LCD or the KT-LCD3.
-
-This firmware drives the motor more efficiently, making it stronger and using less battery energy. The ebike will also be more responsive, fast and agile.
 
 The Bafang 850C color LCD and KT-LCD3 show advanced information like battery voltage, rider pedal power in watts, motor temperature, etc. All configuration is available to the user via the LCD display!
 
