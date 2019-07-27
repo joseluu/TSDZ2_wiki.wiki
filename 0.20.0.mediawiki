@@ -718,10 +718,10 @@ If the Street Mode function is enabled it is activated by pressing and holding t
 | 3 || Torque sensor ADC value with calibration offset || See the current value.
 <br><br>
 |-
-| 4 || Pedal cadence || See the current value.
+| 4 || Pedal cadence || The current value of the pedal cadence. This value is not filtered.
 <br><br>
 |-
-| 5 || PWM duty cycle || See the current value.
+| 5 || PWM duty cycle || This is the current duty cycle of the motor. It ranges from a value of 0 to 254.
 <br><br>
 |-
 | 6 || Motor speed in ERPs || See the current value.
