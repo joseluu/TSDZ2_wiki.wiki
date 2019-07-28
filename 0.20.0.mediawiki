@@ -583,39 +583,36 @@ NOTE: If the motor temperature is hitting the temperature limits the field will 
 <br>
 
 
-=== 9: Startup BOOST function ===
 
-Here you can enable, disable and configure the BOOST feature. This feature helps from standstills where you might need greater assistance. It gives more power during a set time and then fades the power back to normal assistance. Configure the function after your own likening and preference.
+=== 9: Street Mode ===
+
+Street Mode is a function that can be configured as a street legal riding mode. It is possible to limit speed and power in Street Mode and it can be configured so that the throttle and/or Cruise are either enabled or disabled in Street Mode.
+
+If the Street Mode function is enabled it is activated by pressing and holding the ONOFF and DOWN buttons until the "ASSIST" symbol starts to blink. This indicates that Street Mode is enabled. To disable Street Mode simply press and hold the ONOFF and DOWN buttons once again until the "ASSIST" symbol is solid.
 
 {|
 | '''Submenu number''' || '''Configuration name''' || '''Default value''' || '''Description'''
 |-
-| 0 || BOOST feature || 0 ||  Set (1) to enable or (0) to disable.
+| 0 || Enable Street Mode || 0 || (0) Street Mode disabled <br> (1) Street Mode enabled <br> (2) Street Mode enabled on system startup
 <br><br>
 |-
-| 1 || On startup only / every time || 1 ||  Set (1) to enable BOOST feature every time pedal cadence or torque sensor value are zero. Set (0) to enable BOOST feature only when startup and bicycle wheel speed is equal to zero.
+| 1 || Street Mode Speed limit || 25 km/h || Speed limit in Street Mode. The motor will fade out power from -0.5 km/h to +2,0 km/h to prevent overspeeding.
 <br><br>
 |-
-| 2 || Limit BOOST power to max battery power || 0 || Set (1) to enable BOOST power limit to the maximum battery power value. Set (0) to disable.
+| 2 || Limit power in Street Mode || 0 || (0) Disables power limit in Street Mode <br> (1) Enables power limit in Street Mode
 <br><br>
 |-
-| 3 || BOOST time || 2.0 seconds || Set time limit of BOOST.
+| 3 || Street Mode Power limit || 250 W || Power limit in Street Mode
 <br><br>
 |-
-| 4 || Fade out BOOST || 3.5 seconds || Set time limit to transition of power from BOOST to regular power.
+| 4 || Throttle Enabled || 0 || (0) Throttle disabled in Street Mode <br> (1) Throttle enabled in Street Mode
 <br><br>
 |-
-| 5 || Assist level 1 BOOST multiplier|| 4 || Set the BOOST multipler corresponding to assist level 1.
-<br><br>
-Tip: See assist levels for more information about multipliers.
-<br><br>
-|-
-| 6 || Assist level X BOOST multiplier || - || Set the BOOST multipler corresponding to assist level X.
-<br><br>
-Tip: See assist levels for more information about multipliers.
+| 5 || Cruise Enabled || 0 || (0) Cruise disabled in Street Mode <br> (1) Cruise enabled in Street Mode
 <br><br>
 |}
 <br>
+
 
 
 === 10: Motor Controller Setup ===
@@ -672,36 +669,8 @@ NOTE: Do NOT enable the throttle if you have installed the [[How to install moto
 <br>
 
 
-=== 11: Street Mode ===
 
-Street Mode is a function that can be configured as a street legal riding mode. It is possible to limit speed and power in Street Mode and it can be configured so that the throttle and/or Cruise are either enabled or disabled in Street Mode.
-
-If the Street Mode function is enabled it is activated by pressing and holding the ONOFF and DOWN buttons until the "ASSIST" symbol starts to blink. This indicates that Street Mode is enabled. To disable Street Mode simply press and hold the ONOFF and DOWN buttons once again until the "ASSIST" symbol is solid.
-
-{|
-| '''Submenu number''' || '''Configuration name''' || '''Default value''' || '''Description'''
-|-
-| 0 || Enable Street Mode || 0 || (0) Street Mode disabled <br> (1) Street Mode enabled <br> (2) Street Mode enabled on system startup
-<br><br>
-|-
-| 1 || Street Mode Speed limit || 25 km/h || Speed limit in Street Mode. The motor will fade out power from -0.5 km/h to +2,0 km/h to prevent overspeeding.
-<br><br>
-|-
-| 2 || Limit power in Street Mode || 0 || (0) Disables power limit in Street Mode <br> (1) Enables power limit in Street Mode
-<br><br>
-|-
-| 3 || Street Mode Power limit || 250 W || Power limit in Street Mode
-<br><br>
-|-
-| 4 || Throttle Enabled || 0 || (0) Throttle disabled in Street Mode <br> (1) Throttle enabled in Street Mode
-<br><br>
-|-
-| 5 || Cruise Enabled || 0 || (0) Cruise disabled in Street Mode <br> (1) Cruise enabled in Street Mode
-<br><br>
-|}
-<br>
-
-=== 12: Advanced Technical Data ===
+=== 11: Advanced Technical Data ===
 {|
 | '''Submenu number''' || '''Configuration name''' || '''Description'''
 |-
