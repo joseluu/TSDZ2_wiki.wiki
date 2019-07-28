@@ -495,7 +495,7 @@ The walk assist PWM value sets the motor duty cycle. It is an open loop controll
 <br>
 
 
-=== 7: Cruise Function ===
+=== 7: Cruise ===
 
 Here you can enable or disable the cruise function. The function can be activated when the bike is traveling at speeds above 9 km/h or slightly above 5 mph and while holding the DOWN button. 
 
@@ -641,7 +641,7 @@ Depending on type of motor, set appropriate value so that FOC calculations are c
 | 1 || Motor power limit || 0 || Set value after user preference. A tip is to install the motor temperature sensor if a lot of power is frequently needed so as not to overheat the motor. Or set a lower motor power limit. If you setup Street Mode this will effectively be the power limit when going offroad, i.e. when using the bike on non-public roads. 
 <br><br>
 |-
-| 2 || Motor acceleration adjustment || 10 % || Set value after user preference. Higher values are more suited for low nominal voltage batteries and the 48 volt motor. Lower values are better suited for higher nominal voltage batteries and the 36 volt motor. Set carefully and be mindful not to set a higher value than necessary as it can put greater stress on drive train.
+| 2 || Motor acceleration adjustment || 0 % || Set value after user preference. Higher values are more suited for low nominal voltage batteries and the 48 volt motor. Lower values are better suited for higher nominal voltage batteries and the 36 volt motor. Set carefully and be mindful not to set a higher value than necessary as it can put greater stress on drive train.
 <br><br>
 |-
 | 3 || Pedal torque conversion factor || 67 || Set the pedal torque conversion so that the displayed weight is correct in the submenu number 4. This is so that human power measurement is correct. It does not affect the resolution nor range of the torque sensor. To change the accuracy and range of the torque sensor you instead need to calibrate the hardware. See: LINK TO TORQUE CALIBRATION.
