@@ -650,9 +650,9 @@ In this sub menu the motor controller can be setup to work as desired. It is als
 | 2 || Weight on pedal || - || Here you can see the weight on the pedal. If it is not correct try adjusting the Pedal torque conversion factor in submenu number 3. The weight will be displayed in either metric or imperial units depending on system configuration (IMPERIAL MEASUREMENTS NOT YET IMPLEMENTED).
 <br><br>
 |-
-| 3 || Cadence sensor magnet pulse width || 200 || The cadence sensor can be used in the normal mode just by setting the pulse width to the default value of 200. But anything lower than 200 will set the system in an increased resolution mode and it will take in consideration all magnet transitions for calculating the cadence. But the value needs to be calibrated for every cadence sensor as they are all slightly different(!)
+| 3 || Cadence sensor mode || 0 || (0) Standard Mode <br> (1) Advanced Mode <br><br> The cadence sensor is set to Standard Mode (0) by default. It is possible to enable the Advanced Mode but then a calibration is needed. See this page for more information: LINK <br><br>
 
-If the cadence sensor is properly calibrated it will effectively increase the resolution and decrease the response time by a factor of two. To configure the cadence sensor and set a appropriate value see this page: PAGE_CADENCE  
+The Advanced Mode has double the resolution and faster response time. It makes the system respond quicker and improves several aspects of the experience.
 <br><br>
 |-
 | 4 || Optional ADC channel || 0 || (0) Not in use <br> (1) Motor temperature control <br> (2) Throttle
