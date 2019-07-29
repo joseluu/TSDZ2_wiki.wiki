@@ -652,7 +652,7 @@ In this sub menu the motor controller can be setup to work as desired. It is als
 |-
 | 3 || Cadence sensor mode || 0 || (0) Standard Mode <br> (1) Advanced Mode (*) <br><br> (*) If you wish to enable the the Advanced Mode a simple calibration is needed. See this page for more information: LINK <br><br>
 
-The Advanced Mode has double the resolution and faster response time. It makes the system respond quicker and improves the experience in many ways. Highly recommended for all users. Especially if using the coaster brake version of the TSDZ2. Note that the advanced mode only works after calibrating it properly. See this page for more information: LINK
+The Advanced Mode has a better operation range and a faster response time. It makes the system respond quicker and improves the experience in many ways. Highly recommended for all users. Especially if using the TSDZ2 coaster brake version. Note that the advanced mode only works after a proper calibration. See this page for more information: LINK
 <br><br>
 |-
 | 4 || Optional ADC channel || 0 || (0) Not in use <br> (1) Motor temperature control <br> (2) Throttle
