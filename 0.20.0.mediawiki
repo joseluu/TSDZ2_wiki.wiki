@@ -244,7 +244,7 @@ If there is an error in the system it will be force-displayed in the odometer fi
 <br>
 
 
-=== 0: General Setup ===
+=== 0: Basic Setup ===
 {|
 | '''Submenu number''' || '''Configuration name''' || '''Default value''' || '''Description'''
 |-
@@ -629,7 +629,7 @@ If the Street Mode function is enabled it is activated by pressing and holding t
 
 
 
-=== 10: Motor Controller Setup ===
+=== 10: Advanced Setup ===
 
 In this sub menu the motor controller can be setup to work as desired. It is also possible to enable or disable the throttle or the motor temperature protection function here and also various other settings.
 
