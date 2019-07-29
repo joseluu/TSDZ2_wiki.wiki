@@ -1,7 +1,7 @@
 = TSDZ2 | KT-LCD3 | Manual =
 <br>
 
-'''The following only applies to firmware version 0.20.X!'''
+'''The following only applies to firmware version 0.20.X! Please configure the Basic Setup before using the bike. It is recommended to look through all settings so they are set after personal preference.'''
 
 <br>
 ''' CAUTION: '''
@@ -245,10 +245,13 @@ If there is an error in the system it will be force-displayed in the odometer fi
 
 
 === 0: Basic Setup ===
+
+The parameters in the Basic Setup should always be configured before using the bike.
+
 {|
 | '''Submenu number''' || '''Configuration name''' || '''Default value''' || '''Description'''
 |-
-| 0 ||Unit|| Metric || Set (0) for metric units (km/h and kilometers) or (1) for imperial units (mph and miles).
+| 0 || Unit || Metric || Set (0) for metric units (km/h and kilometers) or (1) for imperial units (mph and miles).
 <br><br>
 |-
 | 1 || Maximum wheel speed || 50 || Enter speed limit from where the motor will fade out power from. The power fade starts from -0.5 km/h to +2,0 km/h. If you enter 0 as a speed limit there will be no speed limiting.
@@ -631,7 +634,7 @@ If the Street Mode function is enabled it is activated by pressing and holding t
 
 === 10: Advanced Setup ===
 
-In this sub menu the motor controller can be setup to work as desired. It is also possible to enable or disable the throttle or the motor temperature protection function here and also various other settings.
+In the Advanced Setup it is possible to setup parameters and functions for slightly more experienced users.
 
 '''NOTES:'''
 * The throttle and the motor temperature protection can not be active simultaneously. This is because they use the same hardware ports to operate. 
