@@ -1,7 +1,7 @@
 = TSDZ2 | KT-LCD3 | Manual =
 <br>
 
-'''The following only applies to firmware version 0.20.X! Please configure the Basic Setup before using the bike. It is recommended to look through all settings so they are set after personal preference.'''
+'''The following only applies to firmware version 0.20.X! It is recommended to look through all settings before using the bike. Especially the Basic Setup.'''
 
 <br>
 ''' CAUTION: '''
