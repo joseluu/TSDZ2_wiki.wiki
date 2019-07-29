@@ -650,9 +650,9 @@ In this sub menu the motor controller can be setup to work as desired. It is als
 | 2 || Weight on pedal || - || Here you can see the weight on the pedal. If it is not correct try adjusting the Pedal torque conversion factor in submenu number 3. The weight will be displayed in either metric or imperial units depending on system configuration (IMPERIAL MEASUREMENTS NOT YET IMPLEMENTED).
 <br><br>
 |-
-| 3 || Cadence sensor mode || 0 || (0) Standard Mode <br> (1) Advanced Mode <br><br> The cadence sensor is set to Standard Mode (0) by default. It is possible to enable the Advanced Mode but then a calibration is needed. See this page for more information: LINK <br><br>
+| 3 || Cadence sensor mode || 0 || (0) Standard Mode <br> (1) Advanced Mode (*) <br><br> (*) If you wish to enable the the Advanced Mode a simple calibration is needed. See this page for more information: LINK <br><br>
 
-The Advanced Mode has double the resolution and faster response time. It makes the system respond quicker and improves several aspects of the experience.
+The Advanced Mode has double the resolution and faster response time. It makes the system respond quicker and improves the experience in many ways. Highly recommended for all users. Especially if using the coaster brake version of the TSDZ2. Note that the advanced mode only works after calibrating it properly. See this page for more information: LINK
 <br><br>
 |-
 | 4 || Optional ADC channel || 0 || (0) Not in use <br> (1) Motor temperature control <br> (2) Throttle
