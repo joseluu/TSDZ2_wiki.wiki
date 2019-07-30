@@ -653,9 +653,9 @@ In the Advanced Setup it is possible to setup parameters and functions for sligh
 | 2 || Weight on pedal || - || Here you can see the weight on the pedal. If it is not correct try adjusting the Pedal torque conversion factor in submenu number 3. The weight will be displayed in either metric or imperial units depending on system configuration (IMPERIAL MEASUREMENTS NOT YET IMPLEMENTED).
 <br><br>
 |-
-| 3 || Cadence sensor mode || 0 || (0) Standard Mode <br> (1) Advanced Mode (*) <br><br> (*) If you wish to enable the the Advanced Mode a simple calibration is needed. See this page for more information: LINK <br><br>
+| 3 || Cadence sensor mode || 0 || (0) Standard Mode <br> (1) Advanced Mode (*) <br> (2) Calibration Mode <br><br> (*) If you wish to enable the Advanced Mode a simple calibration is needed. See this page for more information: LINK <br><br>
 
-The Advanced Mode has a better operation range and a faster response time. It makes the system respond quicker and improves the experience in many ways. Highly recommended for all users. Especially if using the TSDZ2 coaster brake version. Note that the advanced mode only works after a proper calibration. See this page for more information: LINK
+The Advanced Mode has a better operating range and a faster response time. It makes the system respond quicker and improves the experience in many ways. Highly recommended for all users. Especially if using the TSDZ2 coaster brake version. Note that the advanced mode only works after a proper calibration. See this page for more information: LINK
 <br><br>
 |-
 | 4 || Optional ADC channel || 0 || (0) Not in use <br> (1) Motor temperature control <br> (2) Throttle
