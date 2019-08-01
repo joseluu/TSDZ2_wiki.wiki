@@ -209,25 +209,36 @@ If the Street mode function is activated it can be toggled with the ONOFF and DO
 
 ---------------------------------------------------------------------------------------------
 === Error codes === 
-If there is an error in the system it will be force-displayed in the odometer field. There will be a number associated with the error and this is the actual error code. Simply look at the table below for different error codes and what they mean.
-<br>
+If there is an error in the system it will be force-displayed in the odometer field. There will be a number associated with the error and this is the actual error code. Below are explanations and suggestions for the different error states.
+<br><br>
 
-{|
-| '''Error Codes''' || '''Error Name''' || '''Description'''
-|-
-| 1 || ERROR_MOTOR_BLOCKED || Motor is blocked. Excessive current is passing through motor and controller with no motor rotation. Please unblock the wheel or motor. After ten seconds this error will disappear and you will be able to use the system as usual.
-|-
-| 2 || ERROR_TORQUE_SENSOR || There might be a hardware problem with the torque sensor or the calibration has not been executed correctly. 
+''' 1 = ERROR_MOTOR_BLOCKED '''
+
+Motor is blocked. Excessive current is passing through motor and controller with no motor rotation. Please unblock the wheel or motor. After ten seconds this error will disappear and you will be able to use the system as usual.
+<br><br>
+
+''' 2 = ERROR_TORQUE_SENSOR '''
+
+There might be a hardware problem with the torque sensor or the calibration has not been executed correctly. 
 * The calibration is executed every system startup. Torque was applied on the pedals causing the calibration of the torque sensor to become inaccurate. Please power off and back on again so the system can calibrate properly, with no force on the pedals.
 * Torque sensor has suffered damage or has a high resting value. Consider hardware calibration so it is within normal operating range. See [[How to calibrate the torque sensor]] for more information regarding torque sensor hardware calibration.
-|-
-| 3 || ERROR_BRAKE_APPLIED_DURING_POWER_ON || (Not yet implemented)
-|-
-| 4 || ERROR_THROTTLE_APPLIED_DURING_POWER_ON || (Not yet implemented)
-|-
-| 5 || ERROR_NO_SPEED_SENSOR_DETECTED || (Not yet implemented)
-|}
 <br>
+
+''' 3 = ERROR_BRAKE_APPLIED_DURING_POWER_ON '''
+
+(Not yet implemented)
+<br><br>
+
+''' 4 = ERROR_THROTTLE_APPLIED_DURING_POWER_ON '''
+
+(Not yet implemented)
+<br><br>
+
+''' 5 = ERROR_NO_SPEED_SENSOR_DETECTED '''
+
+(Not yet implemented)
+<br><br>
+
 
 ---------------------------------------------------------------------------------------------
 
