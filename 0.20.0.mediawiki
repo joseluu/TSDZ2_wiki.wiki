@@ -219,7 +219,7 @@ If there is an error in the system it will be force-displayed in the odometer fi
 |-
 | 2 || ERROR_TORQUE_SENSOR || There might be a hardware problem with the torque sensor or the calibration has not been executed correctly. 
 * The calibration is executed every system startup. Torque was applied on the pedals causing the calibration of the torque sensor to become inaccurate. Please power off and back on again so the system can calibrate properly, with no force on the pedals.
-* Torque sensor has suffered damage or has a high resting value. Consider hardware calibration so it is within normal operating range. See this page for more information regarding torque sensor hardware calibration. LINK LINK LINK
+* Torque sensor has suffered damage or has a high resting value. Consider hardware calibration so it is within normal operating range. See [[How to calibrate the torque sensor]] for more information regarding torque sensor hardware calibration.
 |-
 | 3 || ERROR_BRAKE_APPLIED_DURING_POWER_ON || (Not yet implemented)
 |-
