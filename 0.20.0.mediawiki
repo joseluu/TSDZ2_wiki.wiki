@@ -1,4 +1,4 @@
-= 0.20.0 | TSDZ2 | KT-LCD3 | Manual =
+= 0.20.0 | TSDZ2e | KT-LCD3 | Manual =
 <br>
 
 '''The following only applies to firmware version 0.20.X! It is recommended to look through all settings before using the bike. Especially the Basic Setup.'''
