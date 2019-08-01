@@ -182,11 +182,6 @@ The brake symbol lights up when user engages the E-Bike brakes, if installed. Th
 
 
 ---------------------------------------------------------------------------------------------
-=== Street Mode === 
-If the Street mode function is activated it can be toggled with the ONOFF and DOWN button combination. When active, the "ASSIST" symbol above the assist level will start to blink.
-<br><br>
-
----------------------------------------------------------------------------------------------
 === Error codes === 
 If there is an error in the system it will be force-displayed in the odometer field. There will be a number associated with the error and this is the actual error code. Below are explanations and suggestions for the different error states.
 <br><br>
