@@ -711,4 +711,7 @@ NOTE: Do NOT enable the throttle if you have installed the [[How to install moto
 |-
 | 7 || FOC angle || See the current value. This value must be multiplied by 1.4 to get angle value in degrees.
 <br><br>
+|-
+| 8 || Cadence sensor magnet pulse percentage || This value is the percentage or duty cycle of the high state during the advanced mode of the cadence sensor.
+<br><br>
 |}
