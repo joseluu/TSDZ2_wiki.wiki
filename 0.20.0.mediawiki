@@ -191,18 +191,6 @@ Enable or disable walk assist with a long hold of DOWN button at speeds below 8 
 <br>
 
 ---------------------------------------------------------------------------------------------
-=== Cruise === 
-Enable or disable the cruise function with a long hold of DOWN button at speeds above 8 km/h (approximately 5 mph). If the function is enabled it will by default save the current wheel speed and maintain it for as long as the DOWN button is pressed. The cruise symbol will light up to let the user know that the function is active. 
-
-It is also possible to enable a feature where you enter the desired wheel speed and the cruise function will automatically go to and maintain that speed. More information on how to enable and use the different functions can be found under the configuration menu.
-<br><br>
-'''NOTES:'''
-<br>
-* This function can be disabled in the configuration menu.
-* Use with safety in mind.
-<br>
-
----------------------------------------------------------------------------------------------
 === Street Mode === 
 If the Street mode function is activated it can be toggled with the ONOFF and DOWN button combination. When active, the "ASSIST" symbol above the assist level will start to blink.
 <br><br>
@@ -525,9 +513,9 @@ The walk assist PWM value sets the motor duty cycle. It is an open loop controll
 
 === 7: Cruise ===
 
-Here you can enable or disable the cruise function. The function can be activated when the bike is traveling at speeds above 9 km/h or slightly above 5 mph and while holding the DOWN button. 
+Enable or disable the cruise function with a long hold of DOWN button at speeds above 8 km/h or slightly above 5 mph. If the function is enabled it will by default save the current wheel speed and maintain it for as long as the DOWN button is pressed. It is also possible to enable a feature where you enter the desired wheel speed and the cruise function will automatically accelerate or decelerate to that speed and maintain it. Both modes of operation are activated the same way as described above.
 
-The cruise function has two modes of operation depending on user preference. It can, when activated, save the current speed and maintain it. Or the user can set a desired target speed and the cruise function will accelerate/decelerate to the set speed and then maintain that instead. Both modes of operation are activated the same way as described above.
+The cruise symbol will light up to let the user know that the function is active. 
 
 If it is preferred to set a target speed and let the cruise function maintain that speed there are two ways in which the user can set the speed. The first way is through the configuration menu. The second way is by enabling the cruise display in the odometer field in the Main Screen Setup. This will display an extra sub field where the target speed is displayed in the odometer field. Pressing the UP or DOWN buttons will not change the assist level in this sub field, instead, it will change the target speed.
 <br><br>
