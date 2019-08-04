@@ -219,13 +219,15 @@ There might be a hardware problem with the torque sensor or the calibration has 
 == 2. Configuration Menu ==
 <br>
 
-=== How to enter the Configuration Menu ===
-
-* To enter the configuration menu: hold the UP and DOWN buttons
-* To enter a sub menu: click the ON/OFF button
-* To navigate between sub menus: click either the UP or DOWN button
-* To exit a sub menu: hold or click the ON/OFF button
-* To exit the configuration menu: hold the ON/OFF button
+How to Navigate the Configuration Menu:
+- To enter the configuration setup menu: long-press the UP and DOWN buttons
+- To navigate between menus: press either the UP or DOWN button
+- To enter a menu: press the POWER button
+- To navigate between submenus: press either the UP or DOWN button
+- To select a submenu to change: press the POWER button
+- To change a value: press either the UP or DOWN button (press and hold the UP or DOWN button to rapidly increase or decrease the value)
+- To exit a submenu, menu, or configuration setup: long-press the POWER button
+Note: If starting from an unknown state do a factory reset (see 0:9). 
 <br>
 
 
