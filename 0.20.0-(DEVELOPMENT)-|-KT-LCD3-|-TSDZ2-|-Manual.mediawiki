@@ -690,12 +690,11 @@ NOTE: Do NOT enable the throttle if you have installed the [[How to install moto
 <br><br>
 |}
 
-== 3. Credit ==
+== 3. Wiki Acknowledgements ==
 ---------------------------------------------------------------------------------------------
 
-Below are the users that have in one way or another helped with the wiki.
+A big thanks to all that have in one way or another helped with the wiki.
 
-* Rydon
-* Thineight
+* Rydon (Endless Sphere user)
+* Thineight (Endless Sphere user)
 * 
-
