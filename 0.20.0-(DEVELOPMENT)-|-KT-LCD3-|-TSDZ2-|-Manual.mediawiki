@@ -239,13 +239,14 @@ The parameters in the Basic Setup should always be configured before using the b
 {|
 | '''Submenu number''' || '''Configuration name''' || '''Description'''
 |-
-| 0 || Unit || (Metric) <br> (Imperial) <br>
+| 0 || Unit || (Metric) <br> (Imperial) <br><br>
+
 Press the UP or DOWN button to switch between metric (km/h, kilometers, Celsius) or imperial units (mph, miles and Fahrenheit).
 <br><br>
 |-
 | 1 || Maximum wheel speed || Enter speed limit from where the motor will fade out power from. The power fade starts from -0.5 km/h to +2,0 km/h. If you enter 0 as a speed limit there will be no speed limiting.
 |-
-| 2 || Wheel circumference || Enter your wheel circumference so that speed and distance are correctly calculated.
+| 2 || Wheel circumference || Enter your wheel circumference in millimeters so that speed and distance are correctly calculated.
 <br><br>
 Tip: Search on Google how to measure the wheel circumference. Below are approximate values for a quick setup. Remember to calibrate with GPS for finer adjustments.
 <br><br>
