@@ -664,6 +664,7 @@ A big thanks to all that have in one way or another helped with the wiki.
 
 List in alphabetical order:
 
+* Casainho (Endless Sphere and GitHub ID)
 * Rydon (Endless Sphere ID)
-* Thineight (Endless Sphere ID)
+* Thineight (Endless Sphere and GitHub ID)
 * WJCFerguson (GitHub ID)
