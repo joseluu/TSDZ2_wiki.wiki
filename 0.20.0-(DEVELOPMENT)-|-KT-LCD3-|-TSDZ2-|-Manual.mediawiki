@@ -689,3 +689,13 @@ NOTE: Do NOT enable the throttle if you have installed the [[How to install moto
 | 7 || Cadence sensor magnet pulse percentage || This value is the percentage or duty cycle of the high state during the advanced mode of the cadence sensor.
 <br><br>
 |}
+
+== 3. Credit ==
+---------------------------------------------------------------------------------------------
+
+Below are the users that have in one way or another helped with the wiki.
+
+* Rydon
+* Thineight
+* 
+
