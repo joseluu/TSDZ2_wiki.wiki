@@ -220,13 +220,14 @@ There might be a hardware problem with the torque sensor or the calibration has 
 <br>
 
 How to Navigate the Configuration Menu:
-- To enter the configuration setup menu: long-press the UP and DOWN buttons
-- To navigate between menus: press either the UP or DOWN button
-- To enter a menu: press the POWER button
-- To navigate between submenus: press either the UP or DOWN button
-- To select a submenu to change: press the POWER button
-- To change a value: press either the UP or DOWN button (press and hold the UP or DOWN button to rapidly increase or decrease the value)
-- To exit a submenu, menu, or configuration setup: long-press the POWER button
+* To enter the configuration setup menu: long-press the UP and DOWN buttons
+* To navigate between menus: press either the UP or DOWN button
+* To enter a menu: press the POWER button
+* To navigate between submenus: press either the UP or DOWN button
+* To select a submenu to change: press the POWER button
+* To change a value: press either the UP or DOWN button (press and hold the UP or DOWN button to rapidly increase or decrease the value)
+* To exit a submenu, menu, or configuration setup: long-press the POWER button
+
 Note: If starting from an unknown state do a factory reset (see 0:9). 
 <br>
 
@@ -238,13 +239,10 @@ The parameters in the Basic Setup should always be configured before using the b
 {|
 | '''Submenu number''' || '''Configuration name''' || '''Default value''' || '''Description'''
 |-
-| 0 || Unit || Metric || Set (0) for metric units (km/h and kilometers) or (1) for imperial units (mph and miles).
+| 0 || Unit || Metric || Press the UP or DOWN button to switch between metric (km/h, kilometers, Celsius) or imperial units (mph, miles and Fahrenheit).
 <br><br>
 |-
 | 1 || Maximum wheel speed || 50 || Enter speed limit from where the motor will fade out power from. The power fade starts from -0.5 km/h to +2,0 km/h. If you enter 0 as a speed limit there will be no speed limiting.
-
-Tip: If you setup Street Mode this will effectively be the speed limit when going offroad, i.e. when using the bike on non-public roads.
-<br><br>
 |-
 | 2 || Wheel circumference || 2050 || Enter your wheel circumference so that speed and distance are correctly calculated.
 <br><br>
@@ -272,26 +270,21 @@ Depending on type of motor, set appropriate value so that FOC calculations are c
 * The TSDZ2 52 V version has a 48 V motor.
 <br><br>
 |-
-| 4 || Motor power limit || 0 || Set value after user preference. A tip is to install the motor temperature sensor if a lot of power is frequently needed so as not to overheat the motor. Or set a lower motor power limit. If you setup Street Mode this will effectively be the power limit when going offroad, i.e. when using the bike on non-public roads. 
+| 4 || Motor power limit || 250 W || Set value after user preference. Install the motor temperature sensor if a lot of power is frequently needed so as not to overheat the motor.
+|-
+| 5 || Set odometer || 0 || Set the odometer to preferred value.
 <br><br>
 |-
-| 5 || Set odometer || 0 || Set the odometer to preferred value. Increase the value by pressing UP button or press and hold to have the value increment automatically. Decrease the value by pressing the DOWN button or press and hold to have the value decrement automatically.
+| 6 || Screen brightness daytime || 5 % || Preferred screen brightness when daytime.
 <br><br>
 |-
-| 6 || Screen brightness when backlight is off || 5 || Percentage of brightness when back light is turned off. The default value is five (5) percent.
+| 7 || Screen brightness nighttime || 80 % || Preferred screen brightness when nighttime.
 <br><br>
 |-
-| 7 || Screen brightness when backlight is on || 80 || Percentage of brightness when back light is turned on. The default value is eighty (80) percent.
+| 8 || Screen auto power off || 15 minutes || Automatic power off after amount of minutes.
 <br><br>
 |-
-| 8 || Screen auto power off || 15 || Automatic power off after set amount of minutes.
-<br><br>
-|-
-| 9 || Reset to factory defaults || 0 ||
-#Increase the value to 10 
-#The display will turn off 
-#Turn it on again 
-#Factory default settings will be restored
+| 9 || Reset to defaults || 42 || To reset to default values. Hold the POWER button a short amount of time and default values will be loaded.
 <br>
 |}
 <br>
@@ -299,12 +292,12 @@ Depending on type of motor, set appropriate value so that FOC calculations are c
 
 === 1: Battery Setup ===
 
-In this sub menu you can specify all parameters regarding the battery.
+In the Battery Setup menu it is possible to configure all battery parameters.
 
 {|
 | '''Submenu number''' || '''Configuration name''' || '''Default value''' || '''Description'''
 |-
-| 0 || Maximum battery current || 16 ampere || Set maximum allowable current to be pulled from the battery. The controller is software limited internally to the safe value of 18 ampere.
+| 0 || Maximum battery current || 16 A|| Set maximum allowable current to be pulled from the battery. The controller is software limited internally to the safe value of 18 A.
 <br><br>
 |-
 | 1 || Battery low-cut-off voltage || 39 volt || The controller will reduce power to not get below the minimum voltage limit. Calculate the limit by multiplying amount of cells in series with the safe cut-off-voltage per cell, which is usually between 2.8 - 3.0 volts. Example: 13 cells in series * 3.0 volts safe minimum = 39.0 volts for the entire battery pack.
@@ -334,14 +327,11 @@ Example for 10 amps current, R = U / I, R = 1.2 volts drop / 10 amps, R = 0.120 
 Tip: It is possible to evaluate and test how the configured internal resistance affects the voltage reading by looking at this value when riding the bike. It should not change much regardless of power used.
 <br><br>
 |-
-| 5 || Enable and set State of Charge function || 0 || Set (1) to enable function. It will display watt-hours consumed and percentage of charge remaining, i.e., display percentage value from 100 % to 0 %.
-<br><br>
-Set (2) to enable function. It will display watt-hours consumed and percentage of charge consumed, i.e., display percentage value from 0 % to 100 %.
-<br><br>
-Set (0) to disable the function.
-<br><br>
+| 5 || Enable and set State of Charge function || 0 || (0) Function disabled <br> (1) Function enabled (100 % to 0 %) <br> (2) Function enabled (0 % to 100 %) 
+
+If the function is enabled it is possible to have it display state of charge percentage remaining (100 % to 0 %) or percentage consumed (0 % to 100 %). Choose whatever is preferable.
 |-
-| 6 || Threshold voltage to reset watt-hour meter || 54.2 volt || When powering on the display this value is compared to the battery voltage. If it is lower, the battery is expected to be fully charged and the watt-hour meter is reset.
+| 6 || Threshold voltage to reset watt-hour meter || 54.2 volt || The system will compare this value to the battery voltage. If it is lower, the battery is expected to be fully charged and the watt-hour meter is reset.
 <br><br>
 Tip: To find a suitable value, fully charge the battery and measure the voltage on the KT-LCD3, use a slightly lower value for the threshold voltage. 
 <br><br>
@@ -376,12 +366,9 @@ The assist level multipliers sets the motor power as a factor of the power the r
 | 1 || Number of assist levels || 5 ||  Select the desired number of assist levels from a minimum of 1 to a maximum of 9.
 <br><br>
 |-
-| 2 || Assist level 1 multiplier || 0.5 || The value with which the human pedaling power is multiplied with.
-<br><br>
-Example: 0.5 * 200 W (human power) = 100 W assist power. This results in 300 W total power.
-<br><br>
+| 2 || Power Assist level 1 || - || This is the value with which the human pedaling power is multiplied with.
 |-
-| X || Assist level X multiplier || .... || The desired multiplier for assist level X.
+| X || Power Assist level X || - || This is the value with which the human pedaling power is multiplied with.
 <br><br>
 |}
 <br>
@@ -391,7 +378,7 @@ Example: 0.5 * 200 W (human power) = 100 W assist power. This results in 300 W t
 
 Here you can configure if you wish to enable the Torque Assist riding mode. And also set the multipliers for the different assist levels.
 
-The assist level multipliers sets the motor power as a factor of applied torque on the pedals.
+The assist level multipliers sets the motor power as a factor of applied torque on the pedals. The values are relative and are somewhat dependent on the configuration and bike setup. Please configure levels comfortable for your riding style.
 
 {|
 | '''Submenu number''' || '''Configuration name''' || '''Default value''' || '''Description'''
@@ -402,10 +389,10 @@ The assist level multipliers sets the motor power as a factor of applied torque 
 | 1 || Number of assist levels || 5 ||  Select the desired number of assist levels from a minimum of 1 to a maximum of 9.
 <br><br>
 |-
-| 2 || Assist level 1 multiplier || 0.5 || The value with which the pedal torque is multiplied with.
+| 2 || Torque Assist level 1 || - ||
 <br><br>
 |-
-| X || Assist level X multiplier || .... || The desired multiplier for assist level X.
+| X || Torque Assist level X || - || 
 <br><br>
 |}
 <br>
@@ -413,38 +400,36 @@ The assist level multipliers sets the motor power as a factor of applied torque 
 
 === 4: Cadence Assist ===
 
-Here you can configure if you wish to enable the Cadence Assist riding mode. And also set the multipliers for the different assist levels.
-
-The assist level multipliers sets the motor power as a factor of applied torque on the pedals.
+Here you can configure if you wish to enable the Cadence Assist riding mode. And also set the assistance level for each and every assist level.
 
 {|
 | '''Submenu number''' || '''Configuration name''' || '''Default value''' || '''Description'''
 |-
-| 0 || Torque Assist Enable || 5 ||  Select if you wish to enable the Power Assist riding mode.
+| 0 || Cadence Assist Enable || 0 ||  Select if you wish to enable the Cadence Assist riding mode.
 <br><br>
 |-
-| 3 || Number of assist levels || 5 ||  Select the desired number of assist levels from a minimum of 1 to a maximum of 9.
+| 1 || Number of assist levels || 5 ||  Select the desired number of assist levels from a minimum of 1 to a maximum of 9.
 <br><br>
 |-
-| 1 || Assist level 1 multiplier || 0.5 || The value with which the pedal torque is multiplied with.
+| 2 || Cadence Assist level 1 || - ||
 <br><br>
 |-
-| X || Assist level X multiplier || .... || The desired multiplier for assist level X.
+| X || Cadence Assist level X || - ||
 <br><br>
 |}
 <br>
 
 === 5: eMTB Assist ===
 
-Here you can configure if you wish to enable the eMTB Assist riding mode. This riding mode automatically adjusts motor power depending on the torque applied on the pedals. More torque equals a greater percentage of motor power.
+Here it is possible to configure the eMTB Assist riding mode. This riding mode automatically adjusts motor power depending on the torque applied on the pedals. More torque equals a greater percentage of motor power.
 
 {|
 | '''Submenu number''' || '''Configuration name''' || '''Default value''' || '''Description'''
 |-
-| 0 || eMTB Assist Enable || 5 ||  Select if you wish to enable the eMTB Assist riding mode.
+| 0 || eMTB Assist Enable || 0 ||  Select if you wish to enable the eMTB Assist riding mode.
 <br><br>
 |-
-| 1 || eMTB assist sensitivity || 0 || Higher values correspond to more responsive assistance depending on the force applied on the pedals.
+| 1 || eMTB assist sensitivity || 1 || Higher values correspond to more responsive assistance depending on the force applied on the pedals. The sensitivity can be set as an integer value from 1 to 10 where 10 is the most sensitive level.
 <br><br>
 |}
 <br>
@@ -469,34 +454,10 @@ The walk assist PWM value sets the motor duty cycle. It is an open loop controll
 | 0 || Enable/disable walk assist function || 0 ||  Set (1) to enable or set (0) to disable the walk assist function.
 <br><br>
 |-
-| - || Walk assist level 0 || 0 || -
+| - || Walk assist level 1 || - || -
 <br><br>
 |-
-| - || Walk assist level 1 || 25 || -
-<br><br>
-|-
-| - || Walk assist level 2 || 30 || -
-<br><br>
-|-
-| - || Walk assist level 3 || 35 || -
-<br><br>
-|-
-| - || Walk assist level 4 || 40 || -
-<br><br>
-|-
-| - || Walk assist level 5 || 45 || -
-<br><br>
-|-
-| - || Walk assist level 6 || 50 || -
-<br><br>
-|-
-| - || Walk assist level 7 || 55 || -
-<br><br>
-|-
-| - || Walk assist level 8 || 60 || -
-<br><br>
-|-
-| - || Walk assist level 9 || 65 || -
+| - || Walk assist level 2 || - || -
 <br><br>
 |}
 <br>
@@ -635,9 +596,11 @@ In the Advanced Setup it is possible to setup parameters and functions for sligh
 | '''Submenu number''' || '''Configuration name''' || '''Default value''' || '''Description'''
 |-
 | 0 || Motor acceleration adjustment || 0 % || Set value after user preference. Higher values are more suited for low nominal voltage batteries and the 48 volt motor. Lower values are better suited for higher nominal voltage batteries and the 36 volt motor. Set carefully and be mindful not to set a higher value than necessary as it can put greater stress on drive train.
+
+Tip: Keep at 0 % for a 36 volt motor and 48 volt battery and around 50 % for a 48 volt motor and 48 volt battery. (VALUES NEED VALIDATION FROM USER FEEDBACK)
 <br><br>
 |-
-| 1 || Pedal torque conversion factor || 67 || Set the pedal torque conversion so that the displayed weight is correct in the submenu number 4. This is so that human power measurement is correct. It does not affect the resolution nor range of the torque sensor. To change the accuracy and range of the torque sensor you instead need to calibrate the hardware. See: LINK TO TORQUE CALIBRATION.
+| 1 || Pedal torque conversion factor || 67 || Set the pedal torque conversion so that the displayed weight is correct in the sub menu number 4. This is so that human power measurement is correct. It does not affect the resolution nor range of the torque sensor. To change the accuracy and range of the torque sensor you instead need to calibrate the hardware. See: LINK TO TORQUE CALIBRATION.
 <br><br>
 |-
 | 2 || Weight on pedal || - || Here you can see the weight on the pedal. If it is not correct try adjusting the Pedal torque conversion factor in submenu number 3. The weight will be displayed in either metric or imperial units depending on system configuration (IMPERIAL MEASUREMENTS NOT YET IMPLEMENTED).
@@ -653,10 +616,10 @@ The Advanced Mode has a better operating range and a faster response time. It ma
 NOTE: Do NOT enable the throttle if you have installed the [[How to install motor temperature sensor|motor temperature sensor]]. If you have the sensor installed you need to either have the motor temperature limit function enabled or everything disabled, i.e. set to either (1) or (0).
 <br><br>
 |-
-| 5 || Minimum temperature || 75 °C || Set the motor temperature from where the motor temperature protection will start to limit the power.
+| 5 || Minimum temperature in Celsius || - || Set the motor temperature from where the motor temperature protection will start to limit the power.
 <br><br>
 |-
-| 6 || Maximum temperature || 85 °C || Set the maximum motor temperature. At this point the motor will be turned off.
+| 6 || Maximum temperature in Celsius || - || Set the maximum motor temperature. At this temperature the motor will be turned off.
 <br><br>
 |}
 <br>
@@ -688,7 +651,7 @@ NOTE: Do NOT enable the throttle if you have installed the [[How to install moto
 | 6 || FOC angle || See the current value. This value must be multiplied by 1.4 to get angle value in degrees.
 <br><br>
 |-
-| 7 || Cadence sensor magnet pulse percentage || This value is the percentage or duty cycle of the high state during the advanced mode of the cadence sensor.
+| 7 || Cadence sensor magnet pulse percentage || This value is the percentage or duty cycle of the high state during the Advanced Mode of the cadence sensor.
 <br><br>
 |}
 <br><br>
