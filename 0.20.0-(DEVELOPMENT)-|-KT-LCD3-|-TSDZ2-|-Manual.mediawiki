@@ -360,7 +360,7 @@ The assist level multipliers sets the motor power as a factor of the power the r
 {|
 | '''Submenu number''' || '''Configuration name''' || '''Default value''' || '''Description'''
 |-
-| 0 || Power Assist Enable || 1 ||  Set (1) if you wish to enable the Power Assist riding mode and disable Torque Assist and Cadence Assist.
+| 0 || Power Assist Enable || 1 ||  (0) Disable Power Assist <br> (1) Enable Power Assist
 <br><br>
 |-
 | 1 || Number of assist levels || 5 ||  Select the desired number of assist levels from a minimum of 1 to a maximum of 9.
@@ -383,7 +383,7 @@ The assist level multipliers sets the motor power as a factor of applied torque 
 {|
 | '''Submenu number''' || '''Configuration name''' || '''Default value''' || '''Description'''
 |-
-| 0 || Torque Assist Enable || 0 ||  Set (1) if you wish to enable the Power Assist riding mode and disable Power Assist and Cadence Assist.
+| 0 || Torque Assist Enable || 0 ||  (0) Disable Torque Assist <br> (1) Enable Torque Assist
 <br><br>
 |-
 | 1 || Number of assist levels || 5 ||  Select the desired number of assist levels from a minimum of 1 to a maximum of 9.
@@ -405,7 +405,7 @@ Here you can configure if you wish to enable the Cadence Assist riding mode. And
 {|
 | '''Submenu number''' || '''Configuration name''' || '''Default value''' || '''Description'''
 |-
-| 0 || Cadence Assist Enable || 0 ||  Select if you wish to enable the Cadence Assist riding mode.
+| 0 || Cadence Assist Enable || 0 ||  (0) Disable Cadence Assist <br> (1) Enable Cadence Assist
 <br><br>
 |-
 | 1 || Number of assist levels || 5 ||  Select the desired number of assist levels from a minimum of 1 to a maximum of 9.
@@ -426,7 +426,7 @@ Here it is possible to configure the eMTB Assist riding mode. This riding mode a
 {|
 | '''Submenu number''' || '''Configuration name''' || '''Default value''' || '''Description'''
 |-
-| 0 || eMTB Assist Enable || 0 ||  Select if you wish to enable the eMTB Assist riding mode.
+| 0 || eMTB Assist Enable || 0 ||  (0) Disable eMTB Assist <br> (1) Enable eMTB Assist
 <br><br>
 |-
 | 1 || eMTB assist sensitivity || 1 || Higher values correspond to more responsive assistance depending on the force applied on the pedals. The sensitivity can be set as an integer value from 1 to 10 where 10 is the most sensitive level.
