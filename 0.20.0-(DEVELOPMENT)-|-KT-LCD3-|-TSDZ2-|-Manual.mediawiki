@@ -357,17 +357,17 @@ Here you can configure if you wish to enable the Power Assist riding mode. And a
 The assist level multipliers sets the motor power as a factor of the power the rider is generating at the crankshaft. For instance, if a multiplier is set to 2.0 the motor will assist with 100 watts if the human power generated at the crank shaft is 100 watts.
 
 {|
-| '''Submenu number''' || '''Configuration name''' || '''Default value''' || '''Description'''
+| '''Submenu number''' || '''Configuration name''' || '''Description'''
 |-
-| 0 || Power Assist Enable || 1 ||  (0) Disable Power Assist <br> (1) Enable Power Assist
+| 0 || Power Assist Enable || (0) Disable Power Assist <br> (1) Enable Power Assist
 <br><br>
 |-
-| 1 || Number of assist levels || 5 ||  Select the desired number of assist levels from a minimum of 1 to a maximum of 9.
+| 1 || Number of assist levels || Select the desired number of assist levels from a minimum of 1 to a maximum of 9.
 <br><br>
 |-
-| 2 || Power Assist level 1 || - || This is the value with which the human pedaling power is multiplied with.
+| 2 || Power Assist level 1 || This is the value with which the human pedaling power is multiplied with.
 |-
-| X || Power Assist level X || - || This is the value with which the human pedaling power is multiplied with.
+| X || Power Assist level X || This is the value with which the human pedaling power is multiplied with.
 <br><br>
 |}
 <br>
@@ -380,18 +380,18 @@ Here you can configure if you wish to enable the Torque Assist riding mode. And 
 The assist level multipliers sets the motor power as a factor of applied torque on the pedals. The values are relative and are somewhat dependent on the configuration and bike setup. Please configure levels comfortable for your riding style.
 
 {|
-| '''Submenu number''' || '''Configuration name''' || '''Default value''' || '''Description'''
+| '''Submenu number''' || '''Configuration name''' || '''Description'''
 |-
-| 0 || Torque Assist Enable || 0 ||  (0) Disable Torque Assist <br> (1) Enable Torque Assist
+| 0 || Torque Assist Enable ||  (0) Disable Torque Assist <br> (1) Enable Torque Assist
 <br><br>
 |-
-| 1 || Number of assist levels || 5 ||  Select the desired number of assist levels from a minimum of 1 to a maximum of 9.
+| 1 || Number of assist levels ||  Select the desired number of assist levels from a minimum of 1 to a maximum of 9.
 <br><br>
 |-
-| 2 || Torque Assist level 1 || - ||
+| 2 || Torque Assist level 1 ||
 <br><br>
 |-
-| X || Torque Assist level X || - || 
+| X || Torque Assist level X ||
 <br><br>
 |}
 <br>
@@ -402,18 +402,18 @@ The assist level multipliers sets the motor power as a factor of applied torque 
 Here you can configure if you wish to enable the Cadence Assist riding mode. And also set the assistance level for each and every assist level.
 
 {|
-| '''Submenu number''' || '''Configuration name''' || '''Default value''' || '''Description'''
+| '''Submenu number''' || '''Configuration name''' || '''Description'''
 |-
-| 0 || Cadence Assist Enable || 0 ||  (0) Disable Cadence Assist <br> (1) Enable Cadence Assist
+| 0 || Cadence Assist Enable ||  (0) Disable Cadence Assist <br> (1) Enable Cadence Assist
 <br><br>
 |-
-| 1 || Number of assist levels || 5 ||  Select the desired number of assist levels from a minimum of 1 to a maximum of 9.
+| 1 || Number of assist levels ||  Select the desired number of assist levels from a minimum of 1 to a maximum of 9.
 <br><br>
 |-
-| 2 || Cadence Assist level 1 || - ||
+| 2 || Cadence Assist level 1 ||
 <br><br>
 |-
-| X || Cadence Assist level X || - ||
+| X || Cadence Assist level X ||
 <br><br>
 |}
 <br>
@@ -423,12 +423,12 @@ Here you can configure if you wish to enable the Cadence Assist riding mode. And
 Here it is possible to configure the eMTB Assist riding mode. This riding mode automatically adjusts motor power depending on the torque applied on the pedals. More torque equals a greater percentage of motor power.
 
 {|
-| '''Submenu number''' || '''Configuration name''' || '''Default value''' || '''Description'''
+| '''Submenu number''' || '''Configuration name''' || '''Description'''
 |-
-| 0 || eMTB Assist Enable || 0 ||  (0) Disable eMTB Assist <br> (1) Enable eMTB Assist
+| 0 || eMTB Assist Enable ||  (0) Disable eMTB Assist <br> (1) Enable eMTB Assist
 <br><br>
 |-
-| 1 || eMTB assist sensitivity || 1 || Higher values correspond to more responsive assistance depending on the force applied on the pedals. The sensitivity can be set as an integer value from 1 to 10 where 10 is the most sensitive level.
+| 1 || eMTB assist sensitivity || Higher values correspond to more responsive assistance depending on the force applied on the pedals. The sensitivity can be set as an integer value from 1 to 10 where 10 is the most sensitive level.
 <br><br>
 |}
 <br>
@@ -448,15 +448,15 @@ The walk assist PWM value sets the motor duty cycle. It is an open loop controll
 * Number of walk assist levels correspond to number of configured assist levels.
 <br>
 {|
-| '''Submenu number''' || '''Configuration name''' || '''Default value''' || '''Description'''
+| '''Submenu number''' || '''Configuration name''' || '''Description'''
 |-
-| 0 || Enable/disable walk assist function || 0 ||  Set (1) to enable or set (0) to disable the walk assist function.
+| 0 || Enable/disable walk assist function || (0) Walk Assist disabled <br> (1) Walk Assist enabled
 <br><br>
 |-
-| - || Walk assist level 1 || - || -
+| - || Walk assist level 1 ||
 <br><br>
 |-
-| - || Walk assist level 2 || - || -
+| - || Walk assist level 2 ||
 <br><br>
 |}
 <br>
@@ -476,18 +476,22 @@ If it is preferred to set a target speed and let the cruise function maintain th
 * The motor power will not exceed set power limits.
 <br>
 {|
-| '''Submenu number''' || '''Configuration name''' || '''Default value''' || '''Description'''
+| '''Submenu number''' || '''Configuration name''' || '''Description'''
 |-
-| 0 || Enable/disable cruise function || 0 ||  Set (1) to enable or set (0) to disable the cruise function.
+| 0 || Enable/disable cruise function || (0) Cruise disabled (default) <br> (1) Cruise enabled
 <br><br>
 |-
-| 1 || Set speed to maintain || 0 || Set (1) to enable or set (0) to disable the set speed to maintain feature. This will enable the user to set desired speed and the cruise function will maintain that speed.
+| 1 || Set speed to maintain || (0) Disabled (default) <br> (1) Enabled <br>
+
+Set speed to maintain feature. This will enable the user to set desired speed and the cruise function will maintain that speed.
 <br><br>
 |-
-| 2 || Set target speed || 25 kph or 15 mph || Here it is possible to set the target speed for the cruise function to maintain. This is when the "set speed to maintain" feature is enabled.
+| 2 || Set target speed || Here it is possible to set the target speed for the cruise function to maintain. This is when the "set speed to maintain" feature is enabled.
 <br><br>
 |-
-| 3 || Display set target speed for cruise || 0 || Display of user set target speed in which the cruise function will try to maintain. In this menu the UP and DOWN buttons will increment or decrement target speed. The target speed is displayed in the odometer field and is enabled (1) by default. Set (0) to disable.
+| 3 || Display set target speed for cruise || (0) Disabled (default) <br> (1) Enabled <br>
+
+Display of user set target speed in which the cruise function will try to maintain. In this menu the UP and DOWN buttons will increment or decrement target speed. The target speed is displayed in the odometer field if enabled.
 <br><br>
 |-
 <br>
