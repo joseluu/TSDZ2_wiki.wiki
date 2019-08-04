@@ -283,7 +283,7 @@ Depending on the version of TSDZ2 you have there are two different kind of motor
 | 8 || Screen auto power off || Automatic power off after amount of minutes.
 <br><br>
 |-
-| 9 || Reset to defaults || To reset to default values. Hold the POWER button a short amount of time and the number 42 will blink and the default values will be loaded.
+| 9 || Reset to defaults || Reset to default values. Enter the sub menu so that the number 42 starts blinking. Hold the POWER button a short amount of time and the system will reset to default values.
 <br>
 |}
 <br>
