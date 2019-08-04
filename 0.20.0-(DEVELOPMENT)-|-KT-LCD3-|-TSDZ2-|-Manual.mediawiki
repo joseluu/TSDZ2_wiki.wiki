@@ -237,14 +237,15 @@ Note: If starting from an unknown state do a factory reset (see 0:9).
 The parameters in the Basic Setup should always be configured before using the bike.
 
 {|
-| '''Submenu number''' || '''Configuration name''' || '''Default value''' || '''Description'''
+| '''Submenu number''' || '''Configuration name''' || '''Description'''
 |-
-| 0 || Unit || Metric || Press the UP or DOWN button to switch between metric (km/h, kilometers, Celsius) or imperial units (mph, miles and Fahrenheit).
+| 0 || Unit || (Metric) <br> (Imperial) <br>
+Press the UP or DOWN button to switch between metric (km/h, kilometers, Celsius) or imperial units (mph, miles and Fahrenheit).
 <br><br>
 |-
-| 1 || Maximum wheel speed || 50 || Enter speed limit from where the motor will fade out power from. The power fade starts from -0.5 km/h to +2,0 km/h. If you enter 0 as a speed limit there will be no speed limiting.
+| 1 || Maximum wheel speed || Enter speed limit from where the motor will fade out power from. The power fade starts from -0.5 km/h to +2,0 km/h. If you enter 0 as a speed limit there will be no speed limiting.
 |-
-| 2 || Wheel circumference || 2050 || Enter your wheel circumference so that speed and distance are correctly calculated.
+| 2 || Wheel circumference || Enter your wheel circumference so that speed and distance are correctly calculated.
 <br><br>
 Tip: Search on Google how to measure the wheel circumference. Below are approximate values for a quick setup. Remember to calibrate with GPS for finer adjustments.
 <br><br>
@@ -259,32 +260,29 @@ Tip: Search on Google how to measure the wheel circumference. Below are approxim
 29 inch wheel = 2300 mm
 <br><br>
 |-
-| 3 || Motor voltage type || 0 ||
-Depending on type of motor, set appropriate value so that FOC calculations are correctly executed. The voltage of the battery does not matter, this value should always be set depending on type of motor.
+| 3 || Motor voltage type || (0) 48 V motor. <br> (1) 36 V motor. <br> (2) Experimental 48 V motor, high cadence mode. <br> (3) Experimental 36 V motor, high cadence mode.
 <br><br>
-(0) 48 V motor. <br>
-(1) 36 V motor. <br>
-(2) Experimental 48 V motor, high cadence mode. <br>
-(3) Experimental 36 V motor, high cadence mode. <br><br>
+Depending on the version of TSDZ2 you have there are two different kind of motors. Set the appropriate value so that the FOC calculations are correctly executed. The voltage of the battery does not matter, this value should always be set depending on type of motor.
+
 * Note that there is a chance that the experimental mode is not good for the motor, use at your own risk. Probably only suitable for the 36 V motor. <br>
 * The TSDZ2 52 V version has a 48 V motor.
 <br><br>
 |-
-| 4 || Motor power limit || 250 W || Set value after user preference. Install the motor temperature sensor if a lot of power is frequently needed so as not to overheat the motor.
+| 4 || Motor power limit || Set value after user preference. Install the motor temperature sensor if a lot of power is frequently needed so as not to overheat the motor.
 |-
-| 5 || Set odometer || 0 || Set the odometer to preferred value.
+| 5 || Set odometer || Set the odometer to preferred value.
 <br><br>
 |-
-| 6 || Screen brightness daytime || 5 % || Preferred screen brightness when daytime.
+| 6 || Screen brightness daytime || Preferred screen brightness when daytime.
 <br><br>
 |-
-| 7 || Screen brightness nighttime || 80 % || Preferred screen brightness when nighttime.
+| 7 || Screen brightness nighttime || Preferred screen brightness when nighttime.
 <br><br>
 |-
-| 8 || Screen auto power off || 15 minutes || Automatic power off after amount of minutes.
+| 8 || Screen auto power off || Automatic power off after amount of minutes.
 <br><br>
 |-
-| 9 || Reset to defaults || 42 || To reset to default values. Hold the POWER button a short amount of time and default values will be loaded.
+| 9 || Reset to defaults || To reset to default values. Hold the POWER button a short amount of time and the number 42 will blink and the default values will be loaded.
 <br>
 |}
 <br>
