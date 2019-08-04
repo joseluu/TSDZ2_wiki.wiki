@@ -562,24 +562,24 @@ Street Mode is a function that can be configured as a street legal riding mode. 
 If the Street Mode function is enabled it is activated by pressing and holding the ONOFF and DOWN buttons until the "ASSIST" symbol starts to blink. This indicates that Street Mode is enabled. To disable Street Mode simply press and hold the ONOFF and DOWN buttons once again until the "ASSIST" symbol is solid.
 
 {|
-| '''Submenu number''' || '''Configuration name''' || '''Default value''' || '''Description'''
+| '''Submenu number''' || '''Configuration name''' || '''Description'''
 |-
-| 0 || Enable Street Mode || 0 || (0) Street Mode disabled <br> (1) Street Mode enabled <br> (2) Street Mode enabled on system startup
+| 0 || Enable Street Mode || (0) Street Mode disabled <br> (1) Street Mode enabled <br> (2) Street Mode enabled on system startup
 <br><br>
 |-
-| 1 || Street Mode Speed limit || 25 km/h || Speed limit in Street Mode. The motor will fade out power from -0.5 km/h to +2,0 km/h to prevent overspeeding.
+| 1 || Street Mode Speed limit || 25 km/h Speed limit in Street Mode. The motor will fade out power from -0.5 km/h to +2,0 km/h to prevent overspeeding.
 <br><br>
 |-
-| 2 || Limit power in Street Mode || 0 || (0) Disables power limit in Street Mode <br> (1) Enables power limit in Street Mode
+| 2 || Limit power in Street Mode || (0) Disables power limit in Street Mode <br> (1) Enables power limit in Street Mode
 <br><br>
 |-
-| 3 || Street Mode Power limit || 250 W || Power limit in Street Mode
+| 3 || Street Mode Power limit || Power limit in Street Mode250 W 
 <br><br>
 |-
-| 4 || Throttle Enabled || 0 || (0) Throttle disabled in Street Mode <br> (1) Throttle enabled in Street Mode
+| 4 || Throttle Enabled || (0) Throttle disabled in Street Mode <br> (1) Throttle enabled in Street Mode
 <br><br>
 |-
-| 5 || Cruise Enabled || 0 || (0) Cruise disabled in Street Mode <br> (1) Cruise enabled in Street Mode
+| 5 || Cruise Enabled || (0) Cruise disabled in Street Mode <br> (1) Cruise enabled in Street Mode
 <br><br>
 |}
 <br>
