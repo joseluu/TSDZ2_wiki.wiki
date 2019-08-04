@@ -567,13 +567,13 @@ If the Street Mode function is enabled it is activated by pressing and holding t
 | 0 || Enable Street Mode || (0) Street Mode disabled <br> (1) Street Mode enabled <br> (2) Street Mode enabled on system startup
 <br><br>
 |-
-| 1 || Street Mode Speed limit || 25 km/h Speed limit in Street Mode. The motor will fade out power from -0.5 km/h to +2,0 km/h to prevent overspeeding.
+| 1 || Street Mode Speed limit || Speed limit when Street Mode is enabled. The motor will fade out power to prevent overspeeding.
 <br><br>
 |-
 | 2 || Limit power in Street Mode || (0) Disables power limit in Street Mode <br> (1) Enables power limit in Street Mode
 <br><br>
 |-
-| 3 || Street Mode Power limit || Power limit in Street Mode250 W 
+| 3 || Street Mode Power limit || Power limit in watts when Street Mode is enabled
 <br><br>
 |-
 | 4 || Throttle Enabled || (0) Throttle disabled in Street Mode <br> (1) Throttle enabled in Street Mode
