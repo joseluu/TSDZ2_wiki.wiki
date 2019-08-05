@@ -9,7 +9,7 @@
 <br>
 
 
-== Main Screen ==
+= Main Screen =
 ---------------------------------------------------------------------------------------------
 === Assist Level Field ===
 The assist level field displays the active assist level. This sets the motor power as a factor of the power that rider is generating on the pedals. For instance, if current assist level is 3 and if this level is configured as a factor of 2.0, when rider is doing on the pedals a power of 100 watts, the motor power supplied will be 200 watts. The assist level is changed by pressing either UP or DOWN button.
@@ -20,7 +20,7 @@ The assist level field displays the active assist level. This sets the motor pow
 <br>
 
 ---------------------------------------------------------------------------------------------
-=== Wheel Speed Field === 
+== Wheel Speed Field == 
 This sub field displays information about speed. The values are displayed in either metric or imperial units and the user can switch between a couple of different speed measurements. The default one is current wheel speed. Other ones are average speed since power on and peak speed since power on.
 <br><br>
 
@@ -32,7 +32,7 @@ This sub field displays information about speed. The values are displayed in eit
 <br><br>
 
 ---------------------------------------------------------------------------------------------
-=== Motor Power Field === 
+== Motor Power Field == 
 The motor power field displays instantaneous motor power in watts. 
 
 It is possible to access a quick-power-set menu by pressing and holding the ONOFF and UP buttons. When entered in the menu, press or hold UP and DOWN buttons to increase or decrease the power limit. This can be useful for various reasons, for instance controlling the battery range on long trips. Exit the menu by holding the ONOFF button. 
@@ -48,7 +48,7 @@ How it works: the motor controller will automatically limit current and therefor
 <br>
 
 ---------------------------------------------------------------------------------------------
-=== Odometer Field === 
+== Odometer Field == 
 The odometer field located at the bottom of the display can show a few variables that are logically grouped in sub fields. You can change between fields by pressing the ON/OFF button. To change between different data in a sub field quickly press UP button followed by a long hold on UP button. The current field and sub field number will temporarily blink in the wheel speed field.
 
 Summary:
@@ -121,7 +121,7 @@ If there are any system errors the error code will be force-displayed in the odo
 <br>
 
 ---------------------------------------------------------------------------------------------
-=== Motor Temperature Field === 
+== Motor Temperature Field == 
 This field can either show the motor temperature, when the function is enabled and the temperature sensor is installed, or some other data depending on user preference. It is also possible to set so that the field displays nothing.
 
 The temperature value on the display will blink if the motor current is being limited. As the function limits the current more it will blink faster corresponding to higher limitations on current. Finally, if the current is completely limited, the blink rate will be very fast.
@@ -145,7 +145,7 @@ The temperature value on the display will blink if the motor current is being li
 - <b> Average wheel speed: </b> Set to average wheel speed if you wish to see the average wheel speed since power on.
 <br><br>
 ---------------------------------------------------------------------------------------------
-=== Time Measurement Field === 
+== Time Measurement Field == 
 The time measurement field displays elapsed time since power on or since last reset. It displays either the TM symbol, stands for Time Measurement, or TTM symbol, stands for Total Time Measurement. This corresponds to the mentioned "time since power on" and "time since last reset".
 <br><br>
 
@@ -162,7 +162,7 @@ The system considers the internal resistance of the battery pack to display appr
 <br>
 
 ---------------------------------------------------------------------------------------------
-== Motor Temperature Control Function== 
+= Motor Temperature Control Function = 
 
 This motor temperature protection eliminates overheating. Without this function the motor might overheat during heavy loads, resulting in permanent damage/loss of torque. See: '''[[TSDZ2 motor demagnetized due to overheating]]'''. You can only use and enable this feature if you have installed the [[How to install motor temperature sensor| motor temperature sensor]].
 
@@ -185,7 +185,7 @@ TEXT TEXT TEXT
 <br>
 
 ---------------------------------------------------------------------------------------------
-== Error codes == 
+= Error codes = 
 If there is an error in the system it will be force-displayed in the odometer field. There will be a number associated with the error and this is the actual error code. Below are explanations and suggestions for the different error states.
 <br><br>
 
@@ -219,7 +219,7 @@ There might be a hardware problem with the torque sensor or the calibration has 
 
 ---------------------------------------------------------------------------------------------
 
-== Configuration Menu ==
+= Configuration Menu =
 <br>
 
 How to Navigate the Configuration Menu:
@@ -670,7 +670,7 @@ NOTE: Do NOT enable the throttle if you have installed the [[How to install moto
 <br><br>
 
 
-== Wiki Acknowledgements ==
+= Wiki Acknowledgements =
 ---------------------------------------------------------------------------------------------
 
 A big thanks to all that have in one way or another helped with the wiki.
