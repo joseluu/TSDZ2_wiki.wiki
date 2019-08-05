@@ -12,7 +12,7 @@
 <br>
 
 
-== 1. Main Screen ==
+== Main Screen ==
 ---------------------------------------------------------------------------------------------
 === Assist Level Field ===
 The assist level field displays the active assist level. This sets the motor power as a factor of the power that rider is generating on the pedals. For instance, if current assist level is 3 and if this level is configured as a factor of 2.0, when rider is doing on the pedals a power of 100 watts, the motor power supplied will be 200 watts. The assist level is changed by pressing either UP or DOWN button.
@@ -127,12 +127,6 @@ If there are any system errors the error code will be force-displayed in the odo
 === Motor Temperature Field === 
 This field can either show the motor temperature, when the function is enabled and the temperature sensor is installed, or some other data depending on user preference. It is also possible to set so that the field displays nothing.
 
-'''How the motor temperature function works:'''
-
-This motor temperature protection eliminates overheating. Without this function the motor might overheat during heavy loads, resulting in permanent damage/loss of torque. See: '''[[TSDZ2 motor demagnetized due to overheating]]'''. You can only use and enable this feature if you have installed the [[How to install motor temperature sensor| motor temperature sensor]].
-
-If you have installed the [[How to install motor temperature sensor| motor temperature sensor]] and you enable the function, you will be able to see the motor temperature in the temperature field of the display. When the set minimum motor temperature threshold is reached, the motor current will start to be limited. If the temperature keeps rising this will result in even more current, and therefore overall power, limitations. If the maximum motor temperature is reached the current will be completely limited.
-
 The temperature value on the display will blink if the motor current is being limited. As the function limits the current more it will blink faster corresponding to higher limitations on current. Finally, if the current is completely limited, the blink rate will be very fast.
 
 '''NOTES:'''
@@ -164,10 +158,18 @@ The time measurement field displays elapsed time since power on or since last re
 <br><br>
 
 ---------------------------------------------------------------------------------------------
-=== Battery State of Charge Bar === 
+=== Battery State of Charge field === 
 The battery state of charge bar in the top left corner of the display is based on battery voltage. There are 6 different levels. When battery is near empty the bar will start blinking and the motor power will be reduced accordingly.
 <br>
 The system considers the internal resistance of the battery pack to display appropriate battery state of charge. This filters out voltage drops when drawing higher amounts of current from the battery. Set the internal resistance of your particular battery in the configurations menu.
+<br>
+
+---------------------------------------------------------------------------------------------
+== Motor Temperature Control Function== 
+
+This motor temperature protection eliminates overheating. Without this function the motor might overheat during heavy loads, resulting in permanent damage/loss of torque. See: '''[[TSDZ2 motor demagnetized due to overheating]]'''. You can only use and enable this feature if you have installed the [[How to install motor temperature sensor| motor temperature sensor]].
+
+If you have installed the [[How to install motor temperature sensor| motor temperature sensor]] and you enable the function, you will be able to see the motor temperature in the temperature field of the display. When the set minimum motor temperature threshold is reached, the motor current will start to be limited. If the temperature keeps rising this will result in even more current, and therefore overall power, limitations. If the maximum motor temperature is reached the current will be completely limited.
 <br>
 
 ---------------------------------------------------------------------------------------------
@@ -216,7 +218,7 @@ There might be a hardware problem with the torque sensor or the calibration has 
 
 ---------------------------------------------------------------------------------------------
 
-== 2. Configuration Menu ==
+== Configuration Menu ==
 <br>
 
 How to Navigate the Configuration Menu:
