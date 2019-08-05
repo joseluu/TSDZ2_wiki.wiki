@@ -283,9 +283,11 @@ Tip: Search on Google how to measure the wheel circumference. Below are approxim
 |-
 | 7 || Reset to factory defaults || 0 ||
 #Increase the value to 10 
-#The display will turn off 
-#Turn it on again 
-#Factory default settings will be restored
+#The display will turn off
+#Hold the ONOFF button a couple of seconds with the screen blank
+#Release the ONOFF button
+#Turn the system back on again
+#Factory default settings will be set
 <br>
 |}
 <br>
