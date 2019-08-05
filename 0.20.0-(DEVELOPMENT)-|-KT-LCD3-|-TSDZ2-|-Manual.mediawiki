@@ -235,7 +235,7 @@ Note: If starting from an unknown state do a factory reset (see 0:9).
 <br>
 
 
-=== 0: Basic Setup ===
+== 0: Basic Setup ==
 
 The parameters in the Basic Setup should always be configured before using the bike.
 
@@ -292,7 +292,7 @@ Depending on the version of TSDZ2 you have there are two different kind of motor
 <br>
 
 
-=== 1: Battery Setup ===
+== 1: Battery Setup ==
 
 In the Battery Setup menu it is possible to configure all battery parameters.
 
@@ -353,7 +353,7 @@ Tip: roughly calculate the capacity by multiplying the nominal voltage with the 
 <br>
 
 
-=== 2: Power Assist ===
+== 2: Power Assist ==
 
 Here you can configure if you wish to enable the Power Assist riding mode. And also what multipliers to use for the different assist levels.
 
@@ -376,7 +376,7 @@ The assist level multipliers sets the motor power as a factor of the power the r
 <br>
 
 
-=== 3: Torque Assist ===
+== 3: Torque Assist ==
 
 Here you can configure if you wish to enable the Torque Assist riding mode. And also set the multipliers for the different assist levels.
 
@@ -400,7 +400,7 @@ The assist level multipliers sets the motor power as a factor of applied torque 
 <br>
 
 
-=== 4: Cadence Assist ===
+== 4: Cadence Assist ==
 
 Here you can configure if you wish to enable the Cadence Assist riding mode. And also set the assistance level for each and every assist level.
 
@@ -421,7 +421,7 @@ Here you can configure if you wish to enable the Cadence Assist riding mode. And
 |}
 <br>
 
-=== 5: eMTB Assist ===
+== 5: eMTB Assist ==
 
 Here it is possible to configure the eMTB Assist riding mode. This riding mode automatically adjusts motor power depending on the torque applied on the pedals. More torque equals a greater percentage of motor power.
 
@@ -436,7 +436,7 @@ Here it is possible to configure the eMTB Assist riding mode. This riding mode a
 |}
 <br>
 
-=== 6: Walk Assist ===
+== 6: Walk Assist ==
 
 Enable or disable walk assist with a long hold of DOWN button at speeds below 8 km/h (approximately 5 mph). The motor will start to give assistance configured by user and maintain that as long as the DOWN button is being pressed. At the same time the walk assist symbol will light up. To set different power levels simply select appropriate assist level.
 
@@ -465,7 +465,7 @@ The walk assist PWM value sets the motor duty cycle. It is an open loop controll
 <br>
 
 
-=== 7: Cruise ===
+== 7: Cruise ==
 
 Enable or disable the cruise function with a long hold of DOWN button at speeds above 8 km/h or slightly above 5 mph. If the function is enabled it will by default save the current wheel speed and maintain it for as long as the DOWN button is pressed. It is also possible to enable a feature where you enter the desired wheel speed and the cruise function will automatically accelerate or decelerate to that speed and maintain it. Both modes of operation are activated the same way as described above.
 
@@ -500,7 +500,7 @@ Display of user set target speed in which the cruise function will try to mainta
 <br>
 
 
-=== 8: Main Screen Setup ===
+== 8: Main Screen Setup ==
 
 In the Main Screen Setup it is possible to configure and customize the main screen.
 <br><br>
@@ -558,7 +558,7 @@ NOTE: If the motor temperature is hitting the temperature limits the field will 
 
 
 
-=== 9: Street Mode ===
+== 9: Street Mode ==
 
 Street Mode is a function that can be configured as a street legal riding mode. It is possible to limit speed and power in Street Mode and it can be configured so that the throttle and/or Cruise are either enabled or disabled in Street Mode.
 
@@ -589,7 +589,7 @@ If the Street Mode function is enabled it is activated by pressing and holding t
 
 
 
-=== 10: Advanced Setup ===
+== 10: Advanced Setup ==
 
 In the Advanced Setup it is possible to setup parameters and functions for slightly more experienced users.
 
@@ -639,7 +639,7 @@ NOTE: Do NOT enable the throttle if you have installed the [[How to install moto
 
 
 
-=== 11: Advanced Technical Data ===
+== 11: Advanced Technical Data ==
 {|
 | '''Submenu number''' || '''Configuration name''' || '''Description'''
 |-
