@@ -164,7 +164,7 @@ The system considers the internal resistance of the battery pack to display appr
 ---------------------------------------------------------------------------------------------
 = Powering up the system = 
 
-When powering up the system there will an calibration period for the torque sensor. It is important to not rest on the pedals or to apply any force as this will offset the calibration. The riding experience will suffer with a less sensitive torque sensor. 
+Powering up the system will initiate a calibration period for the torque sensor. It is important to not rest on the pedals or to apply any force as this will offset the calibration. The riding experience will suffer with a less sensitive torque sensor. 
 
 This is only applicable for torque based riding modes.
 <br>
@@ -176,10 +176,19 @@ This motor temperature protection eliminates overheating. Without this function 
 
 If you have installed the [[How to install motor temperature sensor| motor temperature sensor]] and you enable the function, you will be able to see the motor temperature in the temperature field of the display. When the set minimum motor temperature threshold is reached, the motor current will start to be limited. If the temperature keeps rising this will result in even more current, and therefore overall power, limitations. If the maximum motor temperature is reached the current will be completely limited.
 <br>
-
 ---------------------------------------------------------------------------------------------
-= Lights = 
-Enabled or disable LCD backlight, headlights and lights symbol with a long press of UP button. The LCD backlight will change as configured by user.
+= Buttons =
+
+There are three buttons connected to the KT-LCD3. Used for controlling functions, navigating the menus and actually turning the system on and off.
+
+The uppermost button is referenced as the UP button in this manual. The middle button is called the POWER button whilst the last button is the DOWN button.
+<br> 
+---------------------------------------------------------------------------------------------
+= Lights =
+
+It is possible to install front and rear lights that can be powered from the motor controller and toggled from the display. Enabling the lights will also increase the brightness for the LCD backlight. The LCD backlight brightness can be configured in the Configuration Menu, Basic Setup. To further make it apparent that the lights are enabled a symbol will light up on the display.
+
+To toggle the lights and the LCD backlight, press and hold the UP button until the lights are enabled.
 <br>
 
 ---------------------------------------------------------------------------------------------
