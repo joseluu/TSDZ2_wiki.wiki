@@ -258,6 +258,8 @@ Tip: If you setup Street Mode this will effectively be the speed limit when goin
 <br><br>
 Tip: Search on Google how to measure the wheel circumference. Below are approximate values for a quick setup. Remember to calibrate with GPS for finer adjustments.
 <br><br>
+20 inch wheel = 1595 mm
+<br>
 26 inch wheel = 2050 mm
 <br>
 27 inch wheel = 2150 mm
