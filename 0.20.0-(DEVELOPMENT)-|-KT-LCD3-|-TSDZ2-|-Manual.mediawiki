@@ -160,6 +160,15 @@ The battery state of charge bar in the top left corner of the display is based o
 The system considers the internal resistance of the battery pack to display appropriate battery state of charge. This filters out voltage drops when drawing higher amounts of current from the battery. Set the internal resistance of your particular battery in the configurations menu.
 <br>
 
+
+---------------------------------------------------------------------------------------------
+= Powering up the system = 
+
+When powering up the system there will an calibration period for the torque sensor. It is important to not rest on the pedals or to apply any force as this will offset the calibration. The riding experience will suffer with a less sensitive torque sensor. 
+
+This is only applicable for torque based riding modes.
+<br>
+
 ---------------------------------------------------------------------------------------------
 = Motor Temperature Control Function = 
 
