@@ -484,7 +484,7 @@ If it is preferred to set a target speed and let the cruise function maintain th
 | 0 || Enable/disable cruise function || (0) Cruise disabled (default) <br> (1) Cruise enabled
 <br><br>
 |-
-| 1 || Set speed to maintain || (0) Disabled (default) <br> (1) Enabled <br>
+| 1 || Set speed to maintain || (0) Disabled (default) <br> (1) Enabled <br><br>
 
 Set speed to maintain feature. This will enable the user to set desired speed and the cruise function will maintain that speed.
 <br><br>
@@ -492,7 +492,7 @@ Set speed to maintain feature. This will enable the user to set desired speed an
 | 2 || Set target speed || Here it is possible to set the target speed for the cruise function to maintain. This is when the "set speed to maintain" feature is enabled.
 <br><br>
 |-
-| 3 || Display set target speed for cruise || (0) Disabled (default) <br> (1) Enabled <br>
+| 3 || Display set target speed for cruise || (0) Disabled (default) <br> (1) Enabled <br><br>
 
 Display of user set target speed in which the cruise function will try to maintain. In this menu the UP and DOWN buttons will increment or decrement target speed. The target speed is displayed in the odometer field if enabled.
 <br><br>
