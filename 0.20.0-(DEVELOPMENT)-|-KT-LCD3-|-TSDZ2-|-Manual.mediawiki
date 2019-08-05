@@ -171,18 +171,18 @@ The system considers the internal resistance of the battery pack to display appr
 <br>
 
 ---------------------------------------------------------------------------------------------
-=== Lights === 
+== Lights == 
 Enabled or disable LCD backlight, headlights and lights symbol with a long press of UP button. The LCD backlight will change as configured by user.
 <br>
 
 ---------------------------------------------------------------------------------------------
-=== Brakes === 
+== Brakes == 
 The brake symbol lights up when user engages the E-Bike brakes, if installed. This is also useful for checking that the E-Brakes are working properly and thus turn of the motor assistance when applied.
 <br>
 
 
 ---------------------------------------------------------------------------------------------
-=== Error codes === 
+== Error codes == 
 If there is an error in the system it will be force-displayed in the odometer field. There will be a number associated with the error and this is the actual error code. Below are explanations and suggestions for the different error states.
 <br><br>
 
