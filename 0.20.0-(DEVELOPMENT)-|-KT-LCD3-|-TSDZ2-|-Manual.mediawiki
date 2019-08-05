@@ -173,15 +173,19 @@ If you have installed the [[How to install motor temperature sensor| motor tempe
 <br>
 
 ---------------------------------------------------------------------------------------------
-== Lights == 
+= Lights = 
 Enabled or disable LCD backlight, headlights and lights symbol with a long press of UP button. The LCD backlight will change as configured by user.
 <br>
 
 ---------------------------------------------------------------------------------------------
-== Brakes == 
+= Brakes = 
 The brake symbol lights up when user engages the E-Bike brakes, if installed. This is also useful for checking that the E-Brakes are working properly and thus turn of the motor assistance when applied.
 <br>
 
+---------------------------------------------------------------------------------------------
+= Throttle function = 
+TEXT TEXT TEXT
+<br>
 
 ---------------------------------------------------------------------------------------------
 == Error codes == 
@@ -669,7 +673,7 @@ NOTE: Do NOT enable the throttle if you have installed the [[How to install moto
 <br><br>
 
 
-== 3. Wiki Acknowledgements ==
+== Wiki Acknowledgements ==
 ---------------------------------------------------------------------------------------------
 
 A big thanks to all that have in one way or another helped with the wiki.
