@@ -11,7 +11,7 @@
 
 = Main Screen =
 ---------------------------------------------------------------------------------------------
-=== Assist Level Field ===
+== Assist Level Field ==
 The assist level field displays the active assist level. This sets the motor power as a factor of the power that rider is generating on the pedals. For instance, if current assist level is 3 and if this level is configured as a factor of 2.0, when rider is doing on the pedals a power of 100 watts, the motor power supplied will be 200 watts. The assist level is changed by pressing either UP or DOWN button.
 <br><br>
 '''NOTES:'''
@@ -155,7 +155,7 @@ The time measurement field displays elapsed time since power on or since last re
 <br><br>
 
 ---------------------------------------------------------------------------------------------
-=== Battery State of Charge field === 
+== Battery State of Charge field == 
 The battery state of charge bar in the top left corner of the display is based on battery voltage. There are 6 different levels. When battery is near empty the bar will start blinking and the motor power will be reduced accordingly.
 <br>
 The system considers the internal resistance of the battery pack to display appropriate battery state of charge. This filters out voltage drops when drawing higher amounts of current from the battery. Set the internal resistance of your particular battery in the configurations menu.
