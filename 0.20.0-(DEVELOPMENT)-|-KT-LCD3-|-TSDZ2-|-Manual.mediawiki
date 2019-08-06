@@ -192,8 +192,15 @@ To toggle the lights and the LCD backlight, press and hold the UP button until t
 <br>
 
 ---------------------------------------------------------------------------------------------
-= Brakes = 
-The brake symbol lights up when user engages the E-Bike brakes, if installed. This is also useful for checking that the E-Brakes are working properly and thus turn of the motor assistance when applied.
+= Brakes =
+
+TSDZ2 supports most brake sensors. Lever, magnetic or even "hidden wire" types. It is usually recommended to install brake sensors as it is for safety and that automatically qualifies to recommend such an installation. 
+
+You can buy brake sensors at online shops like BMSBattery or PSWPower.
+
+NOTE: it is really important to make sure the brake sensor installation is complete and fully working before powering on the system. Otherwise it will not properly initialize and as a result the display will show the entire range of digits and symbols.
+ 
+When brakes are installed the brake symbol will lighten up highlighting that the brakes are engaged. This is also useful for checking that the E-Brakes are operating properly and at all times.
 <br>
 
 ---------------------------------------------------------------------------------------------
