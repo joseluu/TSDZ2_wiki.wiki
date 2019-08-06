@@ -202,7 +202,7 @@ NOTE: it is really important to make sure the brake sensor installation is compl
 
 When brakes are installed the brake symbol will lighten up highlighting that the brakes are engaged. This is also useful for checking that the E-Brakes are operating properly and at all times.
 
-Here is a link for more information regarding brake sensors and how to install them:
+Here is a link with more information regarding brake sensors and how to install them:
 [[How to install brake sensors]]
 <br>
 
