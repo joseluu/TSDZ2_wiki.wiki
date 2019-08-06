@@ -199,8 +199,11 @@ TSDZ2 supports most brake sensors. Lever, magnetic or even "hidden wire" types. 
 You can buy brake sensors at online shops like BMSBattery or PSWPower.
 
 NOTE: it is really important to make sure the brake sensor installation is complete and fully working before powering on the system. Otherwise it will not properly initialize and as a result the display will show the entire range of digits and symbols.
- 
+
 When brakes are installed the brake symbol will lighten up highlighting that the brakes are engaged. This is also useful for checking that the E-Brakes are operating properly and at all times.
+
+Here is a link for more information regarding brake sensors and how to install them:
+[[How to install brake sensors]]
 <br>
 
 ---------------------------------------------------------------------------------------------
