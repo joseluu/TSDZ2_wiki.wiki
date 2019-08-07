@@ -651,6 +651,11 @@ Default value = 0 % <br>
 The Advanced Mode has a better operating range and a faster response time. It makes the system respond quicker and improves the experience in many ways. Highly recommended for all users. Especially if using the TSDZ2 coaster brake version. Note that the advanced mode only works after a proper calibration. See this page for more information: LINK
 <br><br>
 |-
+| 2 || Assist without pedal rotation threshold || 0 || (0) Disabled <br> (X) Enabled with torque threshold <br>
+If you wish to have assistance without pedal rotation it is possible to enable that functionality with this variable. If set to (0), assistance without pedal rotation will be disabled. But anything between (0) and (100) will set a minimum value of torque before assistance is engaged. Setting this variable to (100) will enable assistance even from the slightest of pedal torque applied and is not recommended.
+
+It is advised to have e-brakes installed if using assistance without pedal rotation so you can immediately turn off the assistance. Also, when configuring it is good to incrementally increase this value until you are satisfied with how much torque needs to be applied before assistance engages. Configure incrementally and do not start with too high values.
+<br><br>
 | 4 || Optional ADC channel || 0 || (0) Not in use <br> (1) Motor temperature control <br> (2) Throttle
 <br><br>
 NOTE: Do NOT enable the throttle if you have installed the [[How to install motor temperature sensor|motor temperature sensor]]. If you have the sensor installed you need to either have the motor temperature limit function enabled or everything disabled, i.e. set to either (1) or (0).
