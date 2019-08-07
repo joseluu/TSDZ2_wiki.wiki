@@ -54,4 +54,4 @@ If you prefer to not install our Flexible OpenSource firmware yourself, you can 
 = See also =
 * If you have any questions please read the '''[[FAQ|FAQ]]'''.
 * If you are looking to build the firmware from the source code and/or contribute to the development, please take a look at [[Development]].
-* Join us on the official Endless Sphere [https://endless-sphere.com/forums/viewtopic.php?f=28&t=79788 thread].
+* Join us on the official Endless Sphere [https://endless-sphere.com/forums/viewtopic.php?f=28&t=79788 thread] and [https://gitter.im/OpenSource-EBike/community gitter chat]
