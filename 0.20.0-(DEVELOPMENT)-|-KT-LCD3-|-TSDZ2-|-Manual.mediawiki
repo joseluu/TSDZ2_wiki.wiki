@@ -656,6 +656,7 @@ If you wish to have assistance without pedal rotation it is possible to enable t
 
 It is advised to have e-brakes installed if using assistance without pedal rotation so you can immediately turn off the assistance. Also, when configuring it is good to incrementally increase this value until you are satisfied with how much torque needs to be applied before assistance engages. Configure incrementally and do not start with too high values.
 <br><br>
+|-
 | 4 || Optional ADC channel || 0 || (0) Not in use <br> (1) Motor temperature control <br> (2) Throttle
 <br><br>
 NOTE: Do NOT enable the throttle if you have installed the [[How to install motor temperature sensor|motor temperature sensor]]. If you have the sensor installed you need to either have the motor temperature limit function enabled or everything disabled, i.e. set to either (1) or (0).
