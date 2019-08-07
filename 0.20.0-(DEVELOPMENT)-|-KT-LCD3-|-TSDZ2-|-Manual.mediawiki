@@ -640,7 +640,7 @@ Default value = 0 % <br>
 (VALUES NEED VALIDATION FROM USER FEEDBACK, work in progress)
 <br><br>
 |-
-| 1 || Assist without pedal rotation threshold || 0 || (0) Disabled <br> (X) Enabled with torque threshold <br>
+| 1 || Assist without pedal rotation threshold || 0 || (0) Disabled <br> (X) Enabled with torque threshold <br><br>
 If you wish to have assistance without pedal rotation it is possible to enable that functionality with this variable. If set to (0), assistance without pedal rotation will be disabled. But anything between (0) and (100) will set a minimum value of torque before assistance is engaged. Setting this variable to (100) will enable assistance even from the slightest of pedal torque applied and is not recommended.
 
 It is advised to have e-brakes installed if using assistance without pedal rotation so you can immediately turn off the assistance. Also, when configuring it is good to incrementally increase this value until you are satisfied with how much torque needs to be applied before assistance engages. Configure incrementally and do not start with too high values.
