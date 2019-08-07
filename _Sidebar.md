@@ -5,3 +5,4 @@ https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/wiki/Features-and-config
 * **[How to install](https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/wiki#how-to-install)**
 * **[TSDZ2 FAQ](https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/wiki/FAQ)**
 * **[Development](https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/wiki/Development)**
+* **[Interesting forks](https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/wiki/Interesting-forks)**
