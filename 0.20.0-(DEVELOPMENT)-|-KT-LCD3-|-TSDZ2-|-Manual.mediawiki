@@ -652,10 +652,12 @@ Default value = 0 % <br>
 (VALUES NEED VALIDATION FROM USER FEEDBACK, work in progress)
 <br><br>
 |-
-| 1 || Assist without pedal rotation threshold || 0 % || (0) Disabled <br> (X) Enabled with torque sensitivity X %<br><br>
-If you wish to have assistance without pedal rotation it is possible to enable that by appropriately configuring this variable. If set to (0), assistance without pedal rotation will be disabled. But any value between (0) and (100) will set a threshold value of torque before assistance is engaged. Setting this variable to (100) will enable assistance even from the slightest of pedal torque applied and is not recommended.
+| 1 || Assist without pedal rotation sensitivity || 0 % || (0) Disabled <br> (X) Enabled with torque sensitivity X %<br><br>
+If you wish to have assistance without pedal rotation it is possible to enable that by appropriately configuring this parameter. If set to (0 %), assistance without pedal rotation will be disabled. But any value above (0 %) will enable assist without pedal rotation. Setting the sensitivity to (100 %) will enable assistance from the slightest of pedal torque applied and is not recommended.
 <br><br>
-It is advised to have e-brakes installed if using assistance without pedal rotation so you can immediately turn off the assistance. Also, when configuring it is good to incrementally increase the sensitivity until you are satisfied. do not start with too high values. This value is different for each and every bike but recommended values range between X and X %.
+It is advised to have e-brakes installed if assistance without pedal rotation is desired.
+<br><br>
+When configuring it is good to incrementally increase the sensitivity until you are satisfied. Do not start with too high values. The sensitivity is different for each and every bike and should be configured after personal preference with the main riding mode you intend to use. Recommended values range between X-X %.
 <br><br>
 |-
 | 2 || Pedal torque conversion factor || 67 || Set the pedal torque conversion so that the displayed weight is correct in the sub menu number 2. This is so that human power measurement is correct and so that Power Assist operates optimally. It does not affect the resolution nor range of the torque sensor. To change the accuracy and range of the torque sensor you instead need to calibrate the hardware. See: LINK TO TORQUE CALIBRATION.
