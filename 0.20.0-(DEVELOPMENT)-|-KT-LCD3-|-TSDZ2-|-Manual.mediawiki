@@ -312,7 +312,7 @@ Depending on the version of TSDZ2 you have there are two different kind of motor
 | 5 || Set odometer || Set the odometer to preferred value.
 <br><br>
 |-
-| 6 || Lights || (0) Manual enable, disabled at system startup <br> (1) Manual disable, enabled at system startup <br> (2) Remember state through power cycles <br><br>
+| 6 || Lights || (0) Disabled at system startup <br> (1) Enabled at system startup <br> (2) Remember state through power cycles <br><br>
 
 Note that the screen brightness automatically adjusts depending on the state of the external lights. 
 <br><br>
