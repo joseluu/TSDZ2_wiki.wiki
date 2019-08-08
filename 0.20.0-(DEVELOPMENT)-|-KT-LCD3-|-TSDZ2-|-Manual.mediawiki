@@ -312,16 +312,21 @@ Depending on the version of TSDZ2 you have there are two different kind of motor
 | 5 || Set odometer || Set the odometer to preferred value.
 <br><br>
 |-
-| 6 || Screen brightness daytime || Preferred screen brightness when daytime.
+| 6 || Lights || (0) Manual enable, disabled at system startup <br> (1) Manual disable, enabled at system startup <br> (2) Remember state through power cycles <br><br>
+
+Note that the screen brightness automatically adjusts depending on the state of the external lights. 
 <br><br>
 |-
-| 7 || Screen brightness nighttime || Preferred screen brightness when nighttime.
+| 7 || Screen brightness, lights enabled || Preferred screen brightness percentage when the external lights are enabled.
 <br><br>
 |-
-| 8 || Screen auto power off || Automatic power off after amount of minutes.
+| 8 || Screen brightness, lights disabled|| Preferred screen brightness percentage when the external lights are disabled.
 <br><br>
 |-
-| 9 || Reset to defaults || Reset to default values. Enter the sub menu so that the number 42 starts blinking. Hold the POWER button a short amount of time and the system will reset to default values.
+| 9 || Screen auto power off || Automatic power off after amount of minutes.
+<br><br>
+|-
+| 10 || Reset to defaults || Reset to default values. Enter the sub menu so that the number 42 starts blinking. Hold the POWER button a short amount of time and the system will reset to default values.
 <br>
 |}
 <br>
