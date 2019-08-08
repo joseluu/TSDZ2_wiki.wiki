@@ -659,10 +659,10 @@ If you wish to enable startup assist without pedal rotation it is done by approp
 When configuring it is good to incrementally increase the sensitivity until you are satisfied. Do not start with too high values. The sensitivity is different for each and every bike and should be configured after personal preference with the main riding mode you intend to use. Recommended values range between X-X %.
 <br><br>
 |-
-| 2 || Pedal torque conversion factor || 67 || Set the pedal torque conversion so that the displayed weight is correct in the sub menu number 2. This is so that human power measurement is correct and so that Power Assist operates optimally. It does not affect the resolution nor range of the torque sensor. To change the accuracy and range of the torque sensor you instead need to calibrate the hardware. See: LINK TO TORQUE CALIBRATION.
+| 2 || Pedal torque conversion factor || 67 || Set the pedal torque conversion so that the displayed weight is correct in the sub menu number 3. This is so that the human power calculation is correct and so that Power Assist operates optimally. It does not affect the resolution nor range of the torque sensor. To change the accuracy and range of the torque sensor you instead need to calibrate the hardware. See: LINK TO TORQUE CALIBRATION.
 <br><br>
 |-
-| 3 || Weight on pedal || - || Here you can see the weight on the pedal. If it is not correct try adjusting the Pedal torque conversion factor in submenu number 1. The weight will be displayed in either metric or imperial units depending on system configuration (IMPERIAL MEASUREMENTS NOT YET IMPLEMENTED).
+| 3 || Weight on pedals || - || Here you can see the weight on the pedals. If it is not correct try adjusting the Pedal torque conversion factor in sub menu number 2. The weight will be displayed in either metric or imperial units depending on system configuration (IMPERIAL MEASUREMENTS NOT YET IMPLEMENTED).
 <br><br>
 |-
 | 4 || Cadence sensor mode || 0 || (0) Standard Mode <br> (1) Advanced Mode (*) <br><br> (*) If you wish to enable the Advanced Mode a simple calibration is needed. See this page for more information: LINK <br><br>
