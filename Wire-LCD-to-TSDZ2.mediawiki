@@ -54,23 +54,23 @@ TSZD2 motors models are sold with or without a throttle connection. The cable th
 
 = Summary of connections between KT-LCD3, Bafang 850C and TSDZ2 motor cable =
 {|
-! KT-LCD3 wire color !! Bafang 850C wire color !! 6 wire color (no throttle) !!  8 wire color (throttle)  !! TSDZ2 controller wire function
+! KT-LCD3 wire color !! Bafang 850C wire color !! SW102 wire color !! 6 wire color (no throttle) !!  8 wire color (throttle)  !! TSDZ2 controller wire function
 |-
-| red || brown || green || blue || (P+) battery voltage
+| red || brown || yellow || green || blue || (P+) battery voltage
 |-
-| blue || orange || white || red || Vin
+| blue || orange || blue || white || red || Vin
 |-
-| black || black || black || black || GND ground
+| black || black || red || black || black || GND ground
 |-
-| green || green || brown || brown || UART TX motor controller
+| green || green || black || brown || brown || UART TX motor controller
 |-
-| yellow || white || orange || yellow || UART RX motor controller
+| yellow || white || green || orange || yellow || UART RX motor controller
 |-
-| na || na || purple || green || Use with brakes
+| na || na || na || purple || green || Use with brakes
 |- 
-| na || na || na || orange || Use with throttle
+| na || na || na || na || orange || Use with throttle
 |- 
-| na || na || na || white || For hidden brakes and throttle
+| na || na || na || na || white || For hidden brakes and throttle
 |}
 
 * [https://www.endless-sphere.com/forums/download/file.php?id=239409&mode=view KT-LCD3 0.1" Motor Connector Photo]
