@@ -654,7 +654,7 @@ Default value = 0 % <br>
 |-
 | 1 || Startup assist without pedal rotation || 0 || (0) Disabled <br> (X) Enabled with torque sensitivity X %
 <br><br>
-If you wish to enable startup assist without pedal rotation it is done by appropriately configuring this variable. If set to (0), startup assist without pedal rotation will be disabled. But any value above (0) will enable assist without pedal rotation. The percentage value configured will determine how much torque to apply before assistance is engaged. 100 % sensitivity enables assistance from the slightest of torque applied. It is advised to use e-brakes if startup assist without pedal rotation is enabled.
+If you wish to enable startup assist without pedal rotation it is done by appropriately configuring this variable. If set to (0), startup assist without pedal rotation will be disabled. But any value above (0) will enable assist without pedal rotation. The percentage value will determine the sensitivity of torque applied. 100 % sensitivity will assist from the slightest of torque applied. It is advised to use e-brakes if startup assist without pedal rotation is enabled.
 <br><br>
 When configuring it is good to incrementally increase the sensitivity until you are satisfied. Do not start with too high values. The sensitivity is different for each and every bike and should be configured after personal preference with the main riding mode you intend to use. Recommended values range between X-X %.
 <br><br>
