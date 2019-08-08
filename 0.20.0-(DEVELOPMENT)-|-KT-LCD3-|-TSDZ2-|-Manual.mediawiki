@@ -398,6 +398,8 @@ Tip: roughly calculate the capacity by multiplying the nominal voltage with the 
 Here you can configure if you wish to enable the Power Assist riding mode. And also what multipliers to use for the different assist levels.
 
 The assist level multipliers sets the motor power as a factor of the power the rider is generating at the crankshaft. For instance, if the rider is generating 100 watts of power and the multiplier is 1.0, there will be another 100 watts of assistance from the motor.
+
+This riding mode is based on the generated power from the rider. The power you generate on the crank the more assistance you will receive. This relationship is proportional to the power assist level multipliers.
 {|
 | '''Submenu number''' || '''Configuration name''' || '''Description'''
 |-
@@ -420,6 +422,8 @@ The assist level multipliers sets the motor power as a factor of the power the r
 Here you can configure if you wish to enable the Torque Assist riding mode. And also set the multipliers for the different assist levels.
 
 The assist level multipliers sets the motor power as a factor of applied torque on the pedals. The values are relative and are somewhat dependent on the configuration and bike setup. Please configure levels comfortable for your riding style.
+
+This riding mode is only using the torque sensor to determine how much assistance to give. More torque applied on the pedals will result in more assistance. This relationship is proportional to the torque assist multiplier.
 
 {|
 | '''Submenu number''' || '''Configuration name''' || '''Description'''
@@ -462,7 +466,7 @@ Here you can configure if you wish to enable the Cadence Assist riding mode. And
 
 == 5: eMTB Assist ==
 
-Here it is possible to configure the eMTB Assist riding mode. This riding mode automatically adjusts motor power depending on the torque applied on the pedals. More torque equals a greater percentage of motor power.
+Here it is possible to configure the eMTB Assist riding mode. This riding mode automatically adjusts motor torque depending on the torque applied on the pedals. More pedal torque equals a greater percentage of motor torque. Meaning that you can get everything from normal assistance all the way to absolute maximum power without changing assist levels.
 
 {|
 | '''Submenu number''' || '''Configuration name''' || '''Description'''
@@ -656,7 +660,9 @@ Default value = 0 % <br>
 <br><br>
 If you wish to enable startup assist without pedal rotation it is done by appropriately configuring this variable. If set to (0), startup assist without pedal rotation will be disabled. But any value above (0) will enable assist without pedal rotation. The percentage value will determine the sensitivity of torque applied. 100 % sensitivity will assist from the slightest of torque applied. It is advised to use e-brakes if startup assist without pedal rotation is enabled.
 <br><br>
-When configuring it is good to incrementally increase the sensitivity until you are satisfied. Do not start with too high values. The sensitivity is different for each and every bike and should be configured after personal preference with the main riding mode you intend to use. Recommended values range between 10-15 %.
+When configuring it is good to incrementally increase the sensitivity until you are satisfied. Do not start with too high values. The sensitivity is different for each and every bike and should be configured after personal preference with the main riding mode you intend to use.
+<br><br>
+Recommended values range between 10-15 %.
 <br><br>
 |-
 | 2 || Pedal torque conversion factor || 67 || Set the pedal torque conversion so that the displayed weight is correct in the sub menu number 3. This is so that the human power calculation is correct and so that Power Assist operates optimally. It does not affect the resolution nor range of the torque sensor. To change the accuracy and range of the torque sensor you instead need to calibrate the hardware. See: LINK TO TORQUE CALIBRATION.
