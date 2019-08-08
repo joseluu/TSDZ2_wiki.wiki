@@ -397,8 +397,7 @@ Tip: roughly calculate the capacity by multiplying the nominal voltage with the 
 
 Here you can configure if you wish to enable the Power Assist riding mode. And also what multipliers to use for the different assist levels.
 
-The assist level multipliers sets the motor power as a factor of the power the rider is generating at the crankshaft. For instance, if a multiplier is set to 2.0 the motor will assist with 100 watts if the human power generated at the crank shaft is 100 watts.
-
+The assist level multipliers sets the motor power as a factor of the power the rider is generating at the crankshaft. For instance, if the rider is generating 100 watts of power and the multiplier is 1.0, there will be another 100 watts of assistance from the motor.
 {|
 | '''Submenu number''' || '''Configuration name''' || '''Description'''
 |-
