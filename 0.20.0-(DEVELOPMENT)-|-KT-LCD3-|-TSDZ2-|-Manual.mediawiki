@@ -676,15 +676,18 @@ Recommended values range between 10-15 %.
 The Advanced Mode has a better operating range and a faster response time. It makes the system respond quicker and improves the experience in many ways. Highly recommended for all users. Especially if using the TSDZ2 coaster brake version. Note that the advanced mode only works after a proper calibration. See this page for more information: LINK
 <br><br>
 |-
-| 5 || Optional ADC channel || 0 || (0) Not in use <br> (1) Motor temperature control <br> (2) Throttle
+| 5 || Lights mode || 0 || 
+<br><br>
+|-
+| 6 || Optional ADC channel || 0 || (0) Not in use <br> (1) Motor temperature control <br> (2) Throttle
 <br><br>
 NOTE: Do NOT enable the throttle if you have installed the [[How to install motor temperature sensor|motor temperature sensor]]. If you have the sensor installed you need to either have the motor temperature limit function enabled or everything disabled, i.e. set to either (1) or (0).
 <br><br>
 |-
-| 6 || Minimum temperature in Celsius || - || Set the motor temperature from where the motor temperature protection will start to limit the power.
+| 7 || Minimum temperature in Celsius || - || Set the motor temperature from where the motor temperature protection will start to limit the power.
 <br><br>
 |-
-| 7 || Maximum temperature in Celsius || - || Set the maximum motor temperature. At this temperature the motor will be turned off.
+| 8 || Maximum temperature in Celsius || - || Set the maximum motor temperature. At this temperature the motor will be turned off.
 <br><br>
 |}
 <br>
