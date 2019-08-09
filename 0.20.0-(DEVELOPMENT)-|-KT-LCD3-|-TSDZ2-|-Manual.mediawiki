@@ -191,12 +191,12 @@ It is possible to install front and rear lights that can be powered from the mot
 To toggle the lights and the LCD backlight, press and hold the UP button until the lights are enabled.
 <br>
 
- (0): LIGHTS ON when enabled,          LIGHTS OFF when disabled,
- (1): LIGHTS FLASHING when enabled,    LIGHTS OFF when disabled,
- (2): LIGHTS ON when enabled,          LIGHTS OFF when disabled,      LIGHTS FLASHING when enabled and BRAKING
- (3): LIGHTS FLASHING when enabled,    LIGHTS OFF when disabled,      LIGHTS ON when enabled and BRAKING
- (4): LIGHTS ON when enabled,          LIGHTS OFF when disabled,      LIGHTS ON always when BRAKING
- (5): LIGHTS ON when enabled,          LIGHTS OFF when disabled,      LIGHTS FLASHING always when BRAKING
+ (0): LIGHTS ON when enabled,        LIGHTS OFF when disabled,
+ (1): LIGHTS FLASHING when enabled,  LIGHTS OFF when disabled,
+ (2): LIGHTS ON when enabled,        LIGHTS OFF when disabled,   LIGHTS FLASHING when enabled and BRAKING
+ (3): LIGHTS FLASHING when enabled,  LIGHTS OFF when disabled,   LIGHTS ON when enabled and BRAKING
+ (4): LIGHTS ON when enabled,        LIGHTS OFF when disabled,   LIGHTS ON always when BRAKING
+ (5): LIGHTS ON when enabled,        LIGHTS OFF when disabled,   LIGHTS FLASHING always when BRAKING
 
 = Brakes =
 
