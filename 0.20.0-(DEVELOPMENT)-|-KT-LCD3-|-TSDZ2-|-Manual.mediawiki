@@ -685,7 +685,14 @@ Recommended values range between 10-15 %.
 The Advanced Mode has a better operating range and a faster response time. It makes the system respond quicker and improves the experience in many ways. Highly recommended for all users. Especially if using the TSDZ2 coaster brake version. Note that the advanced mode only works after a proper calibration. See this page for more information: LINK
 <br><br>
 |-
-| 5 || External lights configuration || 0 || 
+| 5 || External lights configuration || 0 ||  
+(0) Default setting, lights either ON or OFF<br> 
+(1) Lights either FLASHING or off <br>
+(2) Lights either ON or OFF, but BRAKE-FLASHING when braking and lights are ON <br> 
+(3) Lights either FLASHING or off, but ON when braking and lights are ON <br> 
+(4) Lights either FLASHING or off, but BRAKE-FLASHING when braking and lights are ON <br> 
+(5) Lights either ON or OFF, but always ON when braking regardless of lights ON/OFF <br> 
+(6) Lights either ON or OFF, but always BRAKE-FLASHING when braking regardless of lights ON/OFF <br> 
 <br><br>
 |-
 | 6 || Optional ADC channel || 0 || (0) Not in use <br> (1) Motor temperature control <br> (2) Throttle
