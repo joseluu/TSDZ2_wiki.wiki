@@ -684,7 +684,7 @@ Recommended values range between 10-15 %.
 The Advanced Mode has a better operating range and a faster response time. It makes the system respond quicker and improves the experience in many ways. Highly recommended for all users. Especially if using the TSDZ2 coaster brake version. Note that the advanced mode only works after a proper calibration. See this page for more information: LINK
 <br><br>
 |-
-| 5 || Lights configuration || 0 || 
+| 5 || External lights configuration || 0 || 
 <br><br>
 |-
 | 6 || Optional ADC channel || 0 || (0) Not in use <br> (1) Motor temperature control <br> (2) Throttle
