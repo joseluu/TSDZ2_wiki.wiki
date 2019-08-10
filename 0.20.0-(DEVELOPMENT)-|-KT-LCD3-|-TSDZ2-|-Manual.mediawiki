@@ -186,6 +186,8 @@ The uppermost button is referenced as the UP button in this manual. The middle b
 ---------------------------------------------------------------------------------------------
 = Lights =
 
+Switch between day time and night time mode by pressing the UP button.
+
 It is possible to install front and rear lights that can be powered from the motor controller and toggled from the display. Enabling the lights will also increase the brightness for the LCD backlight. The LCD backlight brightness can be configured in the Configuration Menu, Basic Setup. To further make it apparent that the lights are enabled a symbol will light up on the display.
 
 To toggle the lights and the LCD backlight, press and hold the UP button until the lights are enabled.
@@ -318,15 +320,15 @@ Depending on the version of TSDZ2 you have there are two different kind of motor
 | 5 || Set odometer || Set the odometer to preferred value.
 <br><br>
 |-
-| 6 || Lights || (0) Disabled at system startup <br> (1) Enabled at system startup <br> (2) Remember state through power cycles <br><br>
+| 6 || Lights mode || (0) Day time mode enabled on system startup <br> (1) Night time mode enabled on system startup <br> (2) Remember lights mode through power cycles <br><br>
 
 Note that the screen brightness automatically adjusts depending on the state of the external lights. 
 <br><br>
 |-
-| 7 || Screen brightness, lights enabled || Preferred screen brightness percentage when the external lights are enabled.
+| 7 || Screen brightness, day time mode || Preferred screen brightness percentage during day time mode.
 <br><br>
 |-
-| 8 || Screen brightness, lights disabled|| Preferred screen brightness percentage when the external lights are disabled.
+| 8 || Screen brightness, night time mode || Preferred screen brightness percentage during night time mode.
 <br><br>
 |-
 | 9 || Screen auto power off || Automatic power off after amount of minutes.
@@ -682,7 +684,7 @@ Recommended values range between 10-15 %.
 The Advanced Mode has a better operating range and a faster response time. It makes the system respond quicker and improves the experience in many ways. Highly recommended for all users. Especially if using the TSDZ2 coaster brake version. Note that the advanced mode only works after a proper calibration. See this page for more information: LINK
 <br><br>
 |-
-| 5 || Lights mode || 0 || 
+| 5 || Lights configuration || 0 || 
 <br><br>
 |-
 | 6 || Optional ADC channel || 0 || (0) Not in use <br> (1) Motor temperature control <br> (2) Throttle
