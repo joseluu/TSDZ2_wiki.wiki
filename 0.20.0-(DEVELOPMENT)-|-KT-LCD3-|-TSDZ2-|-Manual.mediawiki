@@ -686,13 +686,13 @@ The Advanced Mode has a better operating range and a faster response time. It ma
 <br><br>
 |-
 | 5 || External lights configuration || 0 ||  
-(0) Default setting, lights either ON or OFF<br> 
-(1) Lights either FLASHING or off <br>
-(2) Lights either ON or OFF, but BRAKE-FLASHING when braking and lights are ON <br> 
-(3) Lights either FLASHING or off, but ON when braking and lights are ON <br> 
-(4) Lights either FLASHING or off, but BRAKE-FLASHING when braking and lights are ON <br> 
-(5) Lights either ON or OFF, but always ON when braking regardless of lights ON/OFF <br> 
-(6) Lights either ON or OFF, but always BRAKE-FLASHING when braking regardless of lights ON/OFF <br> 
+(0) Lights ON when enabled (default) <br><br>
+(1) Lights FLASHING when enabled <br><br>
+(2) Lights ON when enabled and BRAKE-FLASHING when braking <br><br>
+(3) Lights FLASHING when enabled and ON when braking <br><br>
+(4) Lights FLASHING when enabled and BRAKE-FLASHING when braking <br><br>
+(5) Lights ON when enabled, but ON when braking regardless if lights are enabled <br><br>
+(6) Lights ON when enabled, but BRAKE-FLASHING when braking regardless if lights are enabled <br><br>
 <br><br>
 |-
 | 6 || Optional ADC channel || 0 || (0) Not in use <br> (1) Motor temperature control <br> (2) Throttle
