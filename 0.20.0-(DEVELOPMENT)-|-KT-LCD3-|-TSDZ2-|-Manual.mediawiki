@@ -322,7 +322,7 @@ Depending on the version of TSDZ2 you have there are two different kind of motor
 |-
 | 6 || Lights mode || (0) Day time mode enabled on system startup <br> (1) Night time mode enabled on system startup <br> (2) Remember lights mode through power cycles <br><br>
 
-Note that the screen brightness automatically adjusts depending on the state of the external lights. 
+Day time mode is when the external lights are off and the screen brightness is set slightly lower. The screen brightness can be configured below. During night time mode the external lights are enabled and the screen brightness increases to better see the display when dark. Switch between lights modes by pressing and holding the UP button on the main screen.
 <br><br>
 |-
 | 7 || Screen brightness, day time mode || Preferred screen brightness percentage during day time mode.
