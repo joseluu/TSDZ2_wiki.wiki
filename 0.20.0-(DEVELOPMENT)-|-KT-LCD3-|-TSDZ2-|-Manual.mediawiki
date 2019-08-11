@@ -476,7 +476,7 @@ Here it is possible to configure the eMTB Assist riding mode. This riding mode a
 | 0 || eMTB Assist Enable ||  (0) Disable eMTB Assist <br> (1) Enable eMTB Assist
 <br><br>
 |-
-| 1 || eMTB assist sensitivity || Higher values correspond to more responsive assistance depending on the force applied on the pedals. The sensitivity can be set as an integer value from 1 to 10 where 10 is the most sensitive level.
+| 1 || eMTB assist sensitivity || Higher values correspond to more responsive assistance depending on the force applied on the pedals. The sensitivity can be set as an integer value from 1 to 8 where 8 is the most sensitive level.
 <br><br>
 |}
 <br>
