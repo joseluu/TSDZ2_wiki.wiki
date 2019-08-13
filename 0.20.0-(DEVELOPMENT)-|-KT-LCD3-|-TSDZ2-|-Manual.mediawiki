@@ -61,7 +61,7 @@ Summary:
 |-
 | 3 - Battery State || Voltage (V) || Current (A) || -
 |-
-| 4 - Pedal Data || Power || Cadence || Torque
+| 4 - Pedal Data || Power || Cadence || Weight
 |-
 | 5 - Energy || Average Wh/distance || Est range || -
 |-
@@ -97,7 +97,7 @@ If there are any system errors the error code will be force-displayed in the odo
 <b> - 4. Pedal data </b>
 * <u> 4.0 Rider pedal power </u>: in watts.
 * <u> 4.1 Pedal cadence </u>: in revolutions per minute.
-* <u> 4.2 Pedal torque </u>: in newton meter.
+* <u> 4.2 Pedal weight </u>: in kilograms.
 <br>
 <b> - 5. Energy data </b>
 * <u> 5.0 Average consumed power since power on </u>: displayed in watt-hours per kilometer or watt-hours per mile.
