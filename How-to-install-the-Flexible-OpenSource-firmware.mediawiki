@@ -27,7 +27,7 @@ If you are afraid to do the installation, you can ask at a local ebike shop as t
 = Steps for the installation =
 Note: before start, please first read all the steps to find the tools you will need to have.
 
-# Buy the [[Bafang 850C LCD|Bafang 850C]] or the [[KT-LCD3]] LCD.
+# Buy the [[Bafang 850C LCD|Bafang 850C]], [[KT-LCD3]], or the SW102 LCD.
 # [[Flash the firmware on Bafang 850C LCD]] or [[How to flash the Flexible OpenSource firmware on KT LCD3|Flash the firmware on KT-LCD3]] or [https://github.com/OpenSource-EBike-firmware/Color_LCD/wiki/Initial-SW102-firmware-install SW102 install]
 # [[Wire-LCD-to-TSDZ2|Wire the display to TSDZ2]]
 # [[Flash the firmware on TSDZ2]]
