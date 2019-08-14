@@ -5,6 +5,7 @@ These notes will help you to install the Flexible Open Source firmware on the TS
 
 The Bafang 850C display is the recommended because it has much more memory (and because of that has more features) and flexibility in showing information.  The SW102 codebase is still in alpha testing (but basic functionality seems fine).
 
+
 '''IMPORTANT NOTES:'''
 * Installing this firmware will void your warranty of TSDZ2 motor and display
 * There is no guarantee using this firmware, please use at your own risk
@@ -13,7 +14,7 @@ __TOC__
 
 = Introduction =
 
-To use this firmware, other than owning a TSDZ2 motor, you need will need to buy the Bafang 850C or KT-LCD3 display.
+To use this firmware, other than owning a TSDZ2 motor, you need will need to buy the Bafang 850C, KT-LCD3 or SW102 display.
 
 Although this displays signals are compatible with TSDZ2 motor controller, they have different connectors so you will have to connect this display cable wires to the original TSDZ2 display cable by yourself, but this is a simple soldering task.
 
@@ -27,6 +28,6 @@ If you are afraid to do the installation, you can ask at a local ebike shop as t
 Note: before start, please first read all the steps to find the tools you will need to have.
 
 # Buy the [[Bafang 850C LCD|Bafang 850C]] or the [[KT-LCD3]] LCD.
-# [[Flash the firmware on Bafang 850C LCD]] or [[How to flash the Flexible OpenSource firmware on KT LCD3|Flash the firmware on KT-LCD3]]
+# [[Flash the firmware on Bafang 850C LCD]] or [[How to flash the Flexible OpenSource firmware on KT LCD3|Flash the firmware on KT-LCD3]] or [https://github.com/OpenSource-EBike-firmware/Color_LCD/wiki/Initial-SW102-firmware-install SW102 install]
 # [[Wire-LCD-to-TSDZ2|Wire the display to TSDZ2]]
 # [[Flash the firmware on TSDZ2]]
