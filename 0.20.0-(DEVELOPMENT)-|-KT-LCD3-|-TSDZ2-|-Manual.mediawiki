@@ -680,9 +680,9 @@ Recommended values range between 10-15 %.
 | 3 || Weight on pedals || - || Here you can see the weight on the pedals. If it is not correct try adjusting the Pedal torque conversion factor in sub menu number 2. The weight will be displayed in either metric or imperial units depending on system configuration (IMPERIAL MEASUREMENTS NOT YET IMPLEMENTED).
 <br><br>
 |-
-| 4 || Cadence sensor mode || 0 || (0) Standard Mode <br> (1) Advanced Mode (*) <br><br> (*) If you wish to enable the Advanced Mode a simple calibration is needed. See this page for more information: LINK <br><br>
+| 4 || Cadence sensor mode || 0 || (0) Standard Mode <br> (1) Advanced Mode (*) <br><br> (*) If you wish to enable the Advanced Mode a simple calibration is needed. See this [[How to Calibrate the Cadence Sensor | page]] for more information. <br><br>
 
-The Advanced Mode has a better operating range and a faster response time. It makes the system respond quicker and improves the experience in many ways. Highly recommended for all users. Especially if using the TSDZ2 coaster brake version. Note that the advanced mode only works after a proper calibration. See this page for more information: LINK
+The Advanced Mode has a better operating range and a faster response time. It makes the system respond quicker and improves the experience in many ways. Highly recommended for all users. Especially if using the TSDZ2 coaster brake version. Note that the advanced mode only works after a proper calibration. See this [[How to Calibrate the Cadence Sensor | page]] for more information.
 <br><br>
 |-
 | 5 || External lights configuration || 0 ||
