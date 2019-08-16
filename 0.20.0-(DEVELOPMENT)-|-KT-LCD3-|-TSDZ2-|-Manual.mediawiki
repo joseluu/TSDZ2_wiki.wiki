@@ -699,8 +699,8 @@ The Advanced Mode has a better operating range and a faster response time. It ma
 | 6 || Optional ADC channel || 0 || (0) Not in use <br> (1) Motor temperature control <br> (2) Throttle
 <br><br>
 NOTE: Do NOT enable the throttle if you have installed the [[How to install motor temperature sensor|motor temperature sensor]]. If you have the sensor installed you need to either have the motor temperature limit function enabled or everything disabled, i.e. set to either (1) or (0).
-
-Please read more about the temperature control function [[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/wiki/0.20.0-(DEVELOPMENT)-%7C-KT-LCD3-%7C-TSDZ2-%7C-Manual#Motor_Temperature_Control_Function | here]].
+<br><br>
+Please read more about the temperature control or throttle function in the appropriate parts in the beginning of this manual.
 <br><br>
 |-
 | 7 || Minimum temperature in Celsius || - || Set the motor temperature from where the motor temperature protection will start to limit the power.
