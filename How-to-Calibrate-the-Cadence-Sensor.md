@@ -4,9 +4,9 @@ The cadence sensor can be used in two modes of operation: Standard and Advanced.
 
 The standard mode of operation operates in the same way as any other cadence sensor. The system measures the low-to-high transitions and the time between those transitions. The time between two transitions is used to calculate the cadence.
 
-The Advanced Mode measures the time between all transitions and has therefore a faster response time with the added benefit that it can also increase the operating range. It makes the system respond quicker and improves the experience in many ways. Highly recommended for all users. Especially if using the TSDZ2 coaster brake version. Note that the advanced mode only works after a proper calibration.
+The Advanced Mode measures the time between all transitions and has therefore a faster response time with the added benefit that it can also increase the operating range. It makes the system respond quicker and improves the experience in many ways for all riding modes. Highly recommended for all users. Especially if using the TSDZ2 coaster brake version. Note that the advanced mode only works after a proper calibration.
 
-# How to activate the automatic calibration and advanced mode:
+# How to Activate the Automatic Calibration and Advanced Mode:
 
 Step 1: Put a zip tie around the pedal as shown in the picture below. [Casainho add picture from Buba]
 
