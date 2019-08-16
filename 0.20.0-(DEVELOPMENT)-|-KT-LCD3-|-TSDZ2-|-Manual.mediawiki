@@ -175,6 +175,13 @@ This is only applicable for torque based riding modes.
 This motor temperature protection eliminates overheating. Without this function the motor might overheat during heavy loads, resulting in permanent damage/loss of torque. See: '''[[TSDZ2 motor demagnetized due to overheating]]'''. You can only use and enable this feature if you have installed the [[How to install motor temperature sensor| motor temperature sensor]].
 
 If you have installed the [[How to install motor temperature sensor| motor temperature sensor]] and you enable the function, you will be able to see the motor temperature in the temperature field of the display. When the set minimum motor temperature threshold is reached, the motor current will start to be limited. If the temperature keeps rising this will result in even more current, and therefore overall power, limitations. If the maximum motor temperature is reached the current will be completely limited.
+
+Tip for setting up the temperature control function:
+It is usually better to set the minimum temperature a considerable amount lower and have some margin to the maximum temperature limit. It will operate much better and cope better with the thermal delay in the system. It is required to allow for some margin to have it manage the temperature as intended and this is very important!
+
+In short, the margin between the minimum and maximum limit should be as large as possible. So set the maximum limit to a value that is considered almost at the edge of safe operation. And then have the minimum temperature limit as low as possible. The thermal management will be much smoother and it will reduce complete shutdown of assistance. It will instead stabilize to a balanced temperature and the user can keep on riding the bike.
+
+If the margin is lower it is possible to reach the maximum temperature limit and the assistance will be disabled until the motor temperature lowers for a cool down period. That should never happen as there is a power level the TSDZ2 can maintain without overheating at each and every ambient temperature, altitude, humidity, etc. So if it does overheat the settings are not optimally configured as the thermal management should find and settle at the perfect power level that does not increase the temperature any more for the given riding conditions.
 <br>
 ---------------------------------------------------------------------------------------------
 = Buttons =
