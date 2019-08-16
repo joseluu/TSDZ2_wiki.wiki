@@ -28,4 +28,4 @@ Step 9: Have a nice ride!
 
 # Provided videos and or tips
 
-[YouTube Tutorial from Buba](https://www.youtube.com/watch?v=m05rFrDUGHg)
+[YouTube tutorial from Buba](https://www.youtube.com/watch?v=m05rFrDUGHg)
