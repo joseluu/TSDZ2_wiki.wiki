@@ -1,17 +1,26 @@
-= KT-LCD3: information and configuration =
-<br>
-
+__TOC__
 
 '''The following only applies to firmware version 0.19.X!'''
 
-<br>
-''' CAUTION: '''
-<br>
+''' CAUTION: '''<br>
 * Always use the same firmware version for both the motor controller and LCD unless otherwise specified!
 * Before using the mid drive with new firmware, you must correctly configure the options on the display. For instance, you should configure your battery low voltage cut off so as not to over discharge the battery. Do set all other parameters also to ensure proper operation.
 * When installing new firmware, always check that no unwanted functions have become enabled or disabled during the install process.
-<br>
 
+= Bafang 850C: information and configuration =
+
+Please refer to the KT-LCD3 information of the configurations as they follow the same logic.
+
+Keys combinations:<br>
+* on main screen:
+** UP + DOWN buttons click to enter configurations screen. ON/OFF long click to leave.
+** ON/OFF + UP buttons click to enter max power configuration (motor power field will blink). ON/OFF long click to leave.
+** ON/OFF button click + long click to select graph data variable (graph title will blink) and UP or DOWN buttons to choose new graph data variable. ON/OFF long click to leave.
+* on configurations screen:
+** UP or DOWN buttons click to scroll. ON/OFF click to edit field and ON/OFF long click to apply. ON/OFF long click to leave.
+
+= KT-LCD3: information and configuration =
+<br>
 
 == 1. Main Screen ==
 ---------------------------------------------------------------------------------------------
