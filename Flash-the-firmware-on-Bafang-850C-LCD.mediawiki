@@ -6,7 +6,7 @@ __TOC__
 
 Download the firmware binary file from here: https://github.com/OpenSource-EBike-firmware/Color_LCD/releases
 
-Our OpenSource firmware repository: https://github.com/OpenSource-EBike-firmware/Color_LCD/tree/master/Bafang_LCD_850C/Bafang_LCD_850C_firmware
+Bafang_LCD_850C_firmware-for_bootloader-v0.4.0
 
 = How to open the LCD =
 
