@@ -4,6 +4,9 @@ This OpenSource firmware adds advanced features and customization that are usual
 Pictures of 850C color LCD main screen and configurations screen:<br>
 [[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/Bafang_850C_color_LCD_TSDZ2-wheel_speed-66.jpg]] [[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/Bafang_850C_color_LCD_TSDZ2-configurations-66.jpg]]
 
+Pictures of SW102 Bluetooth display main screen:<br>
+[[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/SW102-01.jpg]]
+
 The displays show advanced information like battery voltage, rider pedal power in watts, motor temperature, etc. All configuration is available to the user via the display!
 
 This firmware is being actively developed for free by the community of users; some of these developers work professionally developing this type of technology for very well known companies.
