@@ -27,9 +27,9 @@ If you are afraid to do the installation by yourself, you can ask at a local ebi
 = Steps for the installation =
 Note: before start, please first read all the steps to find the tools you will need to have.
 
-# Buy the display of your preference: [[Bafang 850C LCD|buy Bafang 850C]], [[SW102|buy SW102]] or the [[KT-LCD3|buy KT-LCD3]].
+# Buy the display of your preference: [[Bafang 850C LCD|buy Bafang 850C]], [[SW102|buy SW102]] or [[KT-LCD3|buy KT-LCD3]].
 # Flash the firmware on the display: [[Flash the firmware on Bafang 850C LCD|flash Bafang 850C]], [[Flash the firmware on SW102|flash SW102]] or [[How to flash the Flexible OpenSource firmware on KT LCD3|flash KT-LCD3]]
-# [[Wire-LCD-to-TSDZ2|Wire the display to TSDZ2]]
+# Wire display to TSDZ2: [[Wire 850C to TSDZ2|wire 850C]], [[Wire 850C to TSDZ2|wire SW102]] or [[Wire 850C to TSDZ2|wire KT-LCD3]]
 # [[Flash the firmware on TSDZ2]]
 # [[How to install brake sensors]] (optional but recommended)
 # [[How to install motor temperature sensor]] (optional but recommended)
