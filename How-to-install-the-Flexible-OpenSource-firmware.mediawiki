@@ -6,8 +6,11 @@ These notes will help you to install the Flexible Open Source firmware on the TS
 The recommended displays are Bafang 850C and SW102 because they have much more memory compared to KT-LCD3 (and because of that has more features) and flexibility in showing information.<br>
 <br>
 '''IMPORTANT NOTES:'''
-* Installing this firmware will void your warranty of TSDZ2 motor and display
-* There is no guarantee using this firmware, please use at your own risk
+* Installing the open source firmware will void your warranty of the TSDZ2 and displays.
+* We are not responsible for any personal injuries or accidents caused by use of this firmware.
+* There is no guarantee of safety using this firmware, please use it at your own risk.
+* We advise you to consult the laws of your country and tailor the motor configuration accordingly.
+* Please be aware of your surroundings and maintain a safe riding style.
 
 __TOC__
 
