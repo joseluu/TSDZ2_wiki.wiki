@@ -1,7 +1,5 @@
 The KT-LCD3 is signal compatible with TSZD2 motor controller however it uses a different connector so you will need to manage the wiring connection yourself.
 
-TSDZ2  [https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/tsdz2-plug-dimensions.jpg 6 way connector] is [http://www.higocon.com/en/product/?24_38.html Higo HG-F.S-Z*09A] (Mini-A). [https://www.higoconnector.com European Higo ] site no longer lists it, and (supposedly) is discontinued.
-
 The simplest option is to cut your existing display cable at the display, and either splice it to the KT-LCD3 cable (easiest), or wire it directly to the KT-LCD3 board.  Obviously this renders your original display useless without splicing its cable back together.  If you want either throttle or brake sensor functions, you will also need to connect those components to wires in the original cable (the KT-LCD3 plays no part in those functions)
 
 To avoid cutting your original display cable, you would need to find the source of [https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/tsdz2-plug-dimensions.jpg Higo Mini-A dimension connector]
@@ -54,23 +52,23 @@ TSZD2 motors models are sold with or without a throttle connection. The cable th
 
 = Summary of connections between KT-LCD3, Bafang 850C and TSDZ2 motor cable =
 {|
-! KT-LCD3 wire color !! Bafang 850C wire color !! SW102 wire color !! 6 wire color (no throttle) !!  8 wire color (throttle)  !! TSDZ2 controller wire function
+! KT-LCD3 wire color !! 6 wire color (no throttle) !!  8 wire color (throttle)  !! TSDZ2 controller wire function
 |-
-| red || brown || yellow || green || blue || (P+) battery voltage
+| red || green || blue || (P+) battery voltage
 |-
-| blue || orange || blue || white || red || Vin
+| blue || white || red || Vin
 |-
-| black || black || red || black || black || GND ground
+| black || black || black || GND ground
 |-
-| green || green || black || brown || brown || UART TX motor controller
+| green || brown || brown || UART TX motor controller
 |-
-| yellow || white || green || orange || yellow || UART RX motor controller
+| yellow || orange || yellow || UART RX motor controller
 |-
-| na || na || na || purple || green || Use with brakes
+| na || purple || green || Use with brakes
 |- 
-| na || na || na || na || orange || Use with throttle
+| na || na || orange || Use with throttle
 |- 
-| na || na || na || na || white || For hidden brakes and throttle
+| na || na || white || For hidden brakes and throttle
 |}
 
 * [https://www.endless-sphere.com/forums/download/file.php?id=239409&mode=view KT-LCD3 0.1" Motor Connector Photo]
