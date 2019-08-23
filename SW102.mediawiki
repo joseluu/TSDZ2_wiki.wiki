@@ -4,4 +4,4 @@ This display works from 24V up to 52V (7S up to 14S) battery packs.
 
 [[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/SW102.jpg]]
 
-If you are a developer and want to learn deep technical information about this display, [[https://github.com/OpenSource-EBike-firmware/Color_LCD/wiki/Bafang-LCD-SW102]].
+If you are a developer and want to learn deep technical information about this display, [[https://github.com/OpenSource-EBike-firmware/Color_LCD/wiki/Bafang-LCD-SW102 see this page for developers]].
