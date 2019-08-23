@@ -492,7 +492,7 @@ Here it is possible to configure the eMTB Assist riding mode. This riding mode a
 
 Enable or disable walk assist with a long hold of DOWN button at speeds below 8 km/h (approximately 5 mph). The motor will start to give assistance configured by user and maintain that as long as the DOWN button is being pressed. At the same time the walk assist symbol will light up. To set different power levels simply select appropriate assist level.
 
-Below you can enable or disable the walk assist function. And also configure the motor duty cycle in each and every enabled assist level.
+Below you can enable or disable the walk assist function and also configure the motor duty cycle in each and every enabled assist level.
 
 The walk assist PWM value sets the motor duty cycle. It is an open loop controller. A PWM value of 30 will set the target duty cycle to 30. Maximum settable PWM in the walk assist function is limited to a value of 100.
 
