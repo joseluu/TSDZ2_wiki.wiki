@@ -26,33 +26,15 @@ See this [https://www.youtube.com/watch?v=IrWn6e8bIuQ Youtube video review by us
 
 See the more users feedback here: [[Why should you use the Flexible OpenSource firmware on your TSDZ2]]
 
-= Features =
-(work in progress to write all the features)
-
-* '''Motor'''<br>
-** '''FOC motor control'''<br>FOC motor control algorithm generates motor torque with maximum energy efficiency. Users are reporting that motor has higher torque and their batteries last longer and give longer range.<br>
-** '''Motor power control'''<br>Control is of motor power rather than motor current, which maintains the motor power assist level when battery has reduced charge and lower voltage.<br>
-** '''Current ramp control'''<br>Current ramp control. The acceleration can be configured via the display. Users can change the ramp speed that can help to extend the life of the plastic gears etc.. Users can decide to have a very fast torque response from the motor and a lower one to improve the life of the motor parts, or maybe the battery current ramp, or for safety reasons having low torque, etc.
-** '''Motor max current'''<br>The user can configure the maximum current that the motor pulls from the battery, from 1 up to 18 amps. This can be useful for instance to limit battery current from a small battery and so keep in a safe range that will extend battery life.<br>
-** '''Motor max power'''<br>User can set the motor max power, in watts, that motor pulls from the battery (a configuration on LCD). This can be useful for instance to limit battery power usage to ensure extended range.<br>
-<br>
-* '''Battery'''<br>
-** '''Wide range of battery voltages: 24 V up to 52 V battery (7S up to 14S)'''<br>Users can configure a battery with any number of cells in series from 7 to 14.<br>
-** '''Battery low cut-off voltage'''<br>Draining cells to empty is highly stressful and significantly reduces their lifespan.  Users can configure the battery low cut-off voltage to optimize its life of the battery.<br>
-** '''Battery SOC and resistance '''<br>The LCD indicates the battery SOC (State of Charge) based on the battery voltage and it has in consideration the battery pack resistance (configurable) to avoid fluctuations in the reading when motor is pulling current from the battery.<br>
-
 = Information and configurations on the display =
 
 [[Features and configurations for version 0.19.X| Information and configuration directly on the displays]].
 
 = How to install =
 
-If you prefer to not install our Flexible OpenSource firmware yourself, you can buy a TSDZ2 motor and LCD with the firmware pre-installed at [https://www.electrifybike.com/store/c37/TSDZ2_Flexible_Open_Source_Firmware_Products.html#/ www.electrifybike.com]. This store is a friend of the project and actively supporting the development of our firmware by donating 10% of the sales proceeds.
+If you prefer to not install our Flexible OpenSource firmware yourself, you can buy a TSDZ2 motor and display with the firmware pre-installed at [https://www.electrifybike.com/store/c37/TSDZ2_Flexible_Open_Source_Firmware_Products.html#/ Electrify Bike] or [https://www.eco-ebike.com/collections/tsdz2-open-source-firmware-osf-products/products/850c-bootloader-box-plug-and-play-tsdz2-open-source-firmware-updater Eco Cycles].
 
-* '''[[How to install the Flexible OpenSource firmware]]'''
-* [[How to install brake sensors]] (optional but recommended)
-* [[How to install motor temperature sensor]] (optional but recommended)
-* [[How to calibrate the torque sensor]] (difficult but a must for good response of the motor, like what you want when you do mountain biking)
+'''[[How to install the Flexible OpenSource firmware]]'''.
 
 = See also =
 * If you have any questions please read the '''[[FAQ|FAQ]]'''.
