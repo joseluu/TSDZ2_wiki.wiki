@@ -1,14 +1,10 @@
-The KT-LCD3 is signal compatible with TSZD2 motor controller however it uses a different connector so you will need to manage the wiring connection yourself.
+The 850C display is signal compatible with TSZD2 motor controller however it uses a different connector so you will need to manage the wiring connection yourself.
 
-TSDZ2  [https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/tsdz2-plug-dimensions.jpg 6 way connector] is [http://www.higocon.com/en/product/?24_38.html Higo HG-F.S-Z*09A] (Mini-A). [https://www.higoconnector.com European Higo ] site no longer lists it, and (supposedly) is discontinued.
-
-The simplest option is to cut your existing display cable at the display, and either splice it to the KT-LCD3 cable (easiest), or wire it directly to the KT-LCD3 board.  Obviously this renders your original display useless without splicing its cable back together.  If you want either throttle or brake sensor functions, you will also need to connect those components to wires in the original cable (the KT-LCD3 plays no part in those functions)
+The simplest option is to cut your existing display cable at the display and splice it to the 850C cable. Obviously this renders your original display useless without splicing its cable back together. If you want either throttle or brake sensor functions, you will also need to connect those components to wires in the original cable (the 850C plays no part in those functions)
 
 To avoid cutting your original display cable, you would need to find the source of [https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/tsdz2-plug-dimensions.jpg Higo Mini-A dimension connector]
 
-The KT-LCD3 kit comes with an extension cable with plug, ready to be spliced.  KT-LCD3 connectors looks like Higo [https://www.higoconnector.com/products/z209bm-p-00-a0-1000/K999K#title mini-B Z209], available from [https://www.e-bike-technologies.de/index.php/en/connectors/higo/dustcaps-for-higo-mini-b-connectors EBike Technologies].
-
-TSZD2 motors models are sold with or without a throttle connection. The cable that goes from the motor controller to LCD is different and here are the details -- you need to identify your cable signals (use a multimeter to measure between GND and P+ battery voltage):
+TSZD2 motors models are sold with or without a throttle connection. The cable that goes from the motor controller to display is different and here are the details -- you need to identify your cable signals (use a multimeter to measure between GND and P+ battery voltage):
 
 == 6 pin controller (usually this is a TSDZ2 without throttle): ==
 {|
@@ -52,29 +48,27 @@ TSZD2 motors models are sold with or without a throttle connection. The cable th
 
 [[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/TSDZ2_8Pin_Connector_Higo_B8_Cable_Map_2.jpg | width=500px]]
 
-= Summary of connections between KT-LCD3, Bafang 850C and TSDZ2 motor cable =
+= Summary of connections between 850C and TSDZ2 motor cable =
 {|
-! KT-LCD3 wire color !! Bafang 850C wire color !! SW102 wire color !! 6 wire color (no throttle) !!  8 wire color (throttle)  !! TSDZ2 controller wire function
+! Bafang 850C wire color !! 6 wire color (no throttle) !!  8 wire color (throttle)  !! TSDZ2 controller wire function
 |-
-| red || brown || yellow || green || blue || (P+) battery voltage
+| brown || green || blue || (P+) battery voltage
 |-
-| blue || orange || blue || white || red || Vin
+| orange || white || red || Vin
 |-
-| black || black || red || black || black || GND ground
+| black || black || black || GND ground
 |-
-| green || green || black || brown || brown || UART TX motor controller
+| green || brown || brown || UART TX motor controller
 |-
-| yellow || white || green || orange || yellow || UART RX motor controller
+| white || orange || yellow || UART RX motor controller
 |-
-| na || na || na || purple || green || Use with brakes
+| na || purple || green || Use with brakes
 |- 
-| na || na || na || na || orange || Use with throttle
+| na || na || orange || Use with throttle
 |- 
-| na || na || na || na || white || For hidden brakes and throttle
+| na || na || white || For hidden brakes and throttle
 |}
 
-* [https://www.endless-sphere.com/forums/download/file.php?id=239409&mode=view KT-LCD3 0.1" Motor Connector Photo]
-* [https://sondorsforum.com/applications/core/interface/imageproxy/imageproxy.php?img=https%3A%2F%2Fi.imgur.com%2FGqfwM0S.jpg&key=1203f163b099843d28eb7d621793818bafcc3cbc1c177a2dd9ee66a2afc4ae07 KT-LCD3 LCD end Round Connectors]
 You can wire the brakes to brake wire and you will also need to wire the GND wire. If you are using a “hidden wire brake sensor”, you will also need to connect the 5V wire.
 
 For the throttle, you will need to connect the throttle wire, the GND and 5V wire.
