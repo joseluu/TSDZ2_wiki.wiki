@@ -17,12 +17,17 @@ Seperate four wires and put the pin header into the 2.0mm end like on this pictu
 <br>
 Attach the wires to the ST-LINK as follows:
 
-|SW102|ST-LINK|
-|-----|-------|
-|GND|GND|
-|CLK|SWCLK|
-|DIO|SWDIO|
-|3V3|3.3V **VERY IMPORTANT DO NOT ACCIDENTALLY CONNECT TO 5V**|
+{|
+!SW102!!ST-LINK
+|-
+|GND||GND
+|-
+|CLK||SWCLK
+|-
+|DIO||SWDIO
+|-
+|3V3||3.3V **VERY IMPORTANT NOT 5V**
+|}
 
 Start the [[https://github.com/OpenSource-EBike-firmware/Color_LCD/wiki/Initial-SW102-firmware-install#stand-alone-programming-for-windows|Windows Tool]], hit 'f' and the tool waits 10 seconds so you can get prepared by pressing the pin header against the debug pad (watch the orientation!):<br><br>
 [[https://raw.githubusercontent.com/OpenSource-EBike-firmware/Color_LCD/master/Bafang_LCD_SW102/Solderless_Flashing_4.jpg]]
@@ -37,12 +42,17 @@ If you are more into soldering you can install four wires, each about 1" long.  
 * Use a magnifying glass to make sure you haven't shorted any pads/wires together
 * Attach the wires to the ST-LINK as follows:
 
-|SW102|ST-LINK|
-|-----|-------|
-|GND|GND|
-|CLK|SWCLK|
-|DIO|SWDIO|
-|3V3|3.3V **VERY IMPORTANT DO NOT ACCIDENTALLY CONNECT TO 5V**|
+{|
+!SW102!!ST-LINK
+|-
+|GND||GND
+|-
+|CLK||SWCLK
+|-
+|DIO||SWDIO
+|-
+|3V3||3.3V **VERY IMPORTANT NOT 5V**
+|}
 
 * After programming (per these instructions) and once you see that the device GUI starts up, you'll know that you will never need to do this ST-LINK step again.  At that point use your soldering iron to remove the four wires, close up the unit and confirm that all the buttons work before gluing the device closed again (with a tiny amount of weak glue).
 
