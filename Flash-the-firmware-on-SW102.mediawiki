@@ -1,4 +1,4 @@
-* The bad newsb: Opening the SW102 and soldering the debug wires is tedious.
+* The bad news: Opening the SW102 and soldering the debug wires is tedious.
 * The good news: You'll only need to do this once, after this point you can close your unit up and future updates are done via bluetooth.
 
 = Open the SW102 =
@@ -240,7 +240,7 @@ Warn : using fast async flash loader. This is currently supported
 Warn : only with ST-Link and CMSIS-DAP. If you have issues, add
 Warn : "set WORKAREASIZE 0" before sourcing nrf51.cfg/nrf52.cfg to disable it
 Info : Padding image section 1 at 0x0001afe0 with 32 bytes
-Info : Flasbh write discontinued at 0x000334d4, next section at 0x0003ac00
+Info : Flash write discontinued at 0x000334d4, next section at 0x0003ac00
 Warn : using fast async flash loader. This is currently supported
 Warn : only with ST-Link and CMSIS-DAP. If you have issues, add
 Warn : "set WORKAREASIZE 0" before sourcing nrf51.cfg/nrf52.cfg to disable it
