@@ -82,9 +82,11 @@ If all went well you can now see the GUI running on our device (with a simulated
 
 = Flashing on Linux =
 
-You will need the `openocd` program - e.g. on ubuntu/debian `sudo apt install openocd`.  Then adapt the following to your image filename and .cfg file locations:
+You will need the `openocd` program - e.g. on ubuntu/debian `sudo apt install openocd`.
 
-If trying the solderless install option, the utility `run-one-until-success` is very helpful to wrap the command and have it perpetually retry until it succeeds.  Otherwise, you can omit that command from the following:
+If trying the solderless install option, the utility `run-one-until-success` is very helpful to wrap the command and have it perpetually retry until it succeeds.  Otherwise, you can omit that commands.
+
+Adapt the following to your image filename and .cfg file locations:
 
  IMG=~/Downloads/sw102-full-0.19.11.hex
  OPENOCD_SCRIPTS=/usr/share/openocd/scripts
