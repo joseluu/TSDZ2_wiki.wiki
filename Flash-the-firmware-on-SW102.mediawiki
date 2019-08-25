@@ -79,6 +79,20 @@ If everything went well it should look like this:
 If all went well you can now see the GUI running on our device (with a simulated motor).  If something doesn't work please capture any console output, and describe what happened in a [[https://github.com/OpenSource-EBike-firmware/SW102_LCD_Bluetooth/issues|github bug report]] - we will help.
 <br>
 <br>
+
+= Flashing on Linux =
+
+You will need the `openocd` program - e.g. on ubuntu/debian `sudo apt install openocd`.  Then adapt the following to your image filename and .cfg file locations:
+
+If trying the solderless install option, the utility `run-one-until-success` is very helpful to wrap the command and have it perpetually retry until it succeeds.  Otherwise, you can omit that command from the following:
+
+ IMG=~/Downloads/sw102-full-0.19.11.hex
+ OPENOCD_SCRIPTS=/usr/share/openocd/scripts
+ # Erase:
+ run-one-until-success foo -c "init; reset init; flash write_image erase $IMG; verify_image $IMG; echo FLASHED; reset halt; resume; shutdown"
+ # Flash
+ run-one-until-success openocd -f ${OPENOCD_SCRIPTS}/interface/stlink-v2.cfg -f ${OPENOCD_SCRIPTS}/target/nrf51.cfg -c "init; reset init; flash write_image erase $IMG; verify_image $IMG; echo FLASHED; reset halt; resume; shutdown"
+
 = Legacy Manual Installation (Skip this if you use the tool above) =
 ==  Install the OpenOCD software ==
 After installing the ST-LINK driver, we need OpenOCD. OpenOCD is a great free tool that we will use to talk to the SW102 with the ST-LINK. [[http://gnutoolchains.com/arm-eabi/openocd/|Download the binaries here]].
@@ -151,7 +165,7 @@ Warn : using fast async flash loader. This is currently supported
 Warn : only with ST-Link and CMSIS-DAP. If you have issues, add
 Warn : "set WORKAREASIZE 0" before sourcing nrf51.cfg/nrf52.cfg to disable it
 Info : Padding image section 1 at 0x0001afe0 with 32 bytes
-Info : Flash write discontinued at 0x000334d4, next section at 0x0003ac00
+Info : Flasbh write discontinued at 0x000334d4, next section at 0x0003ac00
 Warn : using fast async flash loader. This is currently supported
 Warn : only with ST-Link and CMSIS-DAP. If you have issues, add
 Warn : "set WORKAREASIZE 0" before sourcing nrf51.cfg/nrf52.cfg to disable it
