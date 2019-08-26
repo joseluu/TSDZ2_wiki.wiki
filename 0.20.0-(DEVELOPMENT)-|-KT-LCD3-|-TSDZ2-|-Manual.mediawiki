@@ -509,8 +509,10 @@ The walk assist PWM value sets the motor duty cycle. It is an open loop controll
 | 0 || Enable/disable walk assist function || (0) Walk Assist disabled <br> (1) Walk Assist enabled
 <br><br>
 |-
-| 1 || Walk Assist button bounce time || This parameter defines how much time should pass before Walk Assist is turned off when the button is released. Configure the time in milliseconds. It is set to 0 by default and this immediately turns off Walk Assist as soon as the DOWN button is released. 
-
+| 1 || Walk Assist button bounce time || (0) milliseconds by default
+<br><br>
+This parameter defines how much time should pass before Walk Assist is turned off when the button is released. Configure the time in milliseconds. It is set to 0 by default and this immediately turns off Walk Assist as soon as the DOWN button is released. 
+<br><br>
 The system will immediately turn off Walk Assist if the button is not pressed long enough. This provides an extra layer of safety with no accidental activation with runaway events.
 <br><br>
 |-
