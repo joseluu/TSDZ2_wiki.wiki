@@ -5,7 +5,7 @@ The firmware on SW102 can be flashed by Bluetooth (and you will do that every ti
 Follow the next steps every time you want to update the firmware to a new version:
 
 # install "nRF Toolbox" from your appstore of choice
-# download our sw102-otauptdate-xxx.zip file onto your phone (do not unzip)
+# [https://github.com/OpenSource-EBike-firmware/SW102_LCD_Bluetooth/releases download our sw102-otauptdate-xxx.zip file onto your phone (do not unzip)]
 # press and hold the M key on the SW102, then press and hold the power button. Keep both buttons pressed down for at least eight seconds. You can then release the buttons. You will know you are in the bootloader if the screen stays dark.
 # run the "nRF Toolbox" app, click on SW102_DFU connect and then click on "DFU" (for device firmware upgrade) as seen on next pictures:
 
