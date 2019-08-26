@@ -497,11 +497,13 @@ Below you can enable or disable the walk assist function and also configure the 
 
 The walk assist PWM value sets the motor duty cycle. It is an open loop controller. A PWM value of 30 will set the target duty cycle to 30. Maximum settable PWM in the walk assist function is limited to a value of 100.
 
+Please use low gears when using Walk Assist. This causes the motor to rotate faster and consequently the blue gear. This will put less of a strain on the drive train.
+
 '''NOTES:'''
 * Use as low gear as possible. Having high gears can cause a lot of strain on the blue gear.
 * There are only as many walk assist levels as there are assist levels.
 * Carefully test and set appropriate values.
-* The function is only active in speeds below 8 km/h or 5 mph.
+* The function can only be activated at speeds below 8 km/h or around 5 mph.
 * Number of walk assist levels correspond to number of configured assist levels.
 <br>
 {|
