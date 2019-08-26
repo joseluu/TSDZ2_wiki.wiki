@@ -2,11 +2,16 @@ Please follow the next steps to be able to flash the firmware.
 
 __TOC__
 
-'''WARNING:''' There is no way to backup the original bootloader and firmware. Once you erase, booth original bootloader and firmware you will erased forever.
+'''WARNING:''' There is no way to backup the original bootloader and firmware. Once you erase, booth original bootloader and firmware you will be erased forever.
 
-Download the firmware binary file (Bafang_LCD_850C_firmware-for_bootloader-vxxx) from here: https://github.com/OpenSource-EBike-firmware/Color_LCD/releases
+Download the firmware binary file from here: https://github.com/OpenSource-EBike-firmware/SW102_LCD_Bluetooth/releases
 
-= How to open the LCD =
+= How to open the SW102 and solder SWD wires =
+
+There are 2 ways to open and the recommended one is the cutting a side part because in the end the SW102 will be same water resistant just like original. Also developers will be able to debug while use the keypad.
+
+# [[Open SW102 by cutting a side part and solder SWD wires]]
+# [[Open SW102 by cutting keypad base and solder SWD wires]]
 
 = Install the ST-LINK software =
 Before connecting the ST-LINK to your machine (Windows or Linux), [[https://www.st.com/content/st_com/en/products/development-tools/software-development-tools/stm32-software-development-tools/stm32-utilities/stsw-link009.html|download the driver here]]. Scroll down to the bottom of the page to the "GET SOFTWARE" section and download "STSW-LINK009".
