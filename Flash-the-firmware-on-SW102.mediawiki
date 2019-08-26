@@ -1,0 +1,20 @@
+The firmware on SW102 can be flashed by Bluetooth, but, only after our bootloader and firmware are flashed a first time using SWD connection. So, first do: [[Flash the bootloader and firmware on SW102 using SWD]].
+
+= Flash SW102 firmware using bootloader =
+
+# install "nRF Toolbox" from your appstore of choice
+# download our sw102-otauptdate-xxx.zip file onto your phone (do not unzip)
+# press and hold the M key on the SW102, then press and hold the power button. Keep both buttons pressed down for at least eight seconds. You can then release the buttons. You will know you are in the bootloader if the screen stays dark.
+# run the "nRF Toolbox" app, click on SW102_DFU connect and then click on "DFU" (for device firmware upgrade) as seen on next pictures:
+
+[[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/SW102_firmware_flash_Bluetooth-1.jpg]]
+
+[[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/SW102_firmware_flash_Bluetooth-2.jpg]]
+
+# when it prompts you to ask what sort of "scope" choose "application only" and then select our ZIP file
+# click on "ok" and the firmware will be uploaded and flashed in the end, as seen on next picture:
+
+[[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/SW102_firmware_flash_Bluetooth-3.jpg]]
+
+# after the upload and flash completes, turn your bike completely off
+# then start your new SW102 load as normal (a long press on the power button)
