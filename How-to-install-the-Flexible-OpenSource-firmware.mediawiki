@@ -22,7 +22,9 @@ If you are afraid to do the installation by yourself, you can ask at a local ebi
 
 '''[https://www.youtube.com/watch?v=nj8GxKHut3o Jbalat did a series of videos explaining how to install the firmware]''' (please note that some links on the video may be out of date).
 
-'''NOTE:''' For the TSDZ2 motor configurations found on online shops (36V, 48V, 52V, whichever power in watts, with throttle or without) the motor controller is just the same. The only relevant difference is brushless motor inside, that there are only 2 different: 36V and 48V motor (52V systems use the 48V motor).
+'''NOTES:'''
+* '''Motor configurations:''' TSDZ2 motor configurations found on online shops (36V, 48V, 52V, whichever power in watts, with throttle or without) the motor controller is just the same. The only relevant difference is brushless motor inside, that there are only 2 different: 36V and 48V motor (52V systems use the 48V motor).
+* '''Motor max power without damage by heating:''' the motor can handle only about 8 or 10 amps continuously (10 amps with a 52V battery is 520 watts) otherwise it will heat up fast and damage permanently the motor. Peaks of 18 amps can be used, like at startup or for short time but it is advised to install the motor temperature sensor so the firmware will be able to protect the motor, by reducing the motor current as soon the starts heating after a defined threshold.
 
 = Steps for the installation =
 Note: before start, please first read all the steps to find the tools you will need to have.
