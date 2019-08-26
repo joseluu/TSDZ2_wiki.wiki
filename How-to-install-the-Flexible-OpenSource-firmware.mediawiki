@@ -1,6 +1,6 @@
 These notes will help you to install the Flexible Open Source firmware on the TSDZ2 motor controller and on the following displays:
 * Bafang 850C (320*480 pixels, 3.2 inches color LCD)
-* SW102 (64*128 pixels, 1.3 inches black and white LCD, with bluetooth)
+* SW102 (64*128 pixels, 1.3 inches black and white LCD, with Bluetooth)
 * KT-LCD3 (monochrome segment display)
 
 The recommended displays are Bafang 850C and SW102 because they have much more memory compared to KT-LCD3 (and because of that they have more features) and flexibility in showing information.<br>
