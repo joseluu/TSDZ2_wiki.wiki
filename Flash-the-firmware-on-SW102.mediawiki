@@ -1,6 +1,8 @@
-The firmware on SW102 can be flashed by Bluetooth, but, only after our bootloader and firmware are flashed a first time using SWD connection. So, first do: [[Flash the bootloader and firmware on SW102 using SWD]].
+The firmware on SW102 can be flashed by Bluetooth (and you will do that every time you will want to update the firmware to a new version), but, only after our bootloader and firmware are flashed a first time using SWD connection. So, first do this: [[Flash the bootloader and firmware on SW102 using SWD]].
 
 = Flash SW102 firmware using bootloader =
+
+Follow the next steps every time you want to update the firmware to a new version:
 
 # install "nRF Toolbox" from your appstore of choice
 # download our sw102-otauptdate-xxx.zip file onto your phone (do not unzip)
