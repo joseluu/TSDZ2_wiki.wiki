@@ -1,7 +1,7 @@
 850C and SW102 are very different displays, please see next table to help you decide what may be the best for you:
 
 {|
-! ............Feature............ !! ............850C............ !! ............SW102............ !! ............notes............
+! ........Feature........ !! ........850C........ !! ........SW102........ !! ........notes........
 |-
 | display resolution and size || 320*480 pixels, 3.2 inches || 64*128 pixels, 1.3 inches ||
 |-
