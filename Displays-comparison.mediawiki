@@ -1,0 +1,19 @@
+{|
+! Feature !! 850C !! SW102 !! notes
+|-
+| display resolution and size || 320*480 pixels, 3.2 inches || 64*128 pixels, 1.3 inches ||
+|-
+| color display || yes || no ||
+|-
+| time clock || yes || no || This feature may be important if you ride against time, like if you ride daily on the city and want to keep track of the time to arrive at work, etc. 850C has a specific hardware to keep counting time even when it is disabled or when you remove the ebike battery.
+|-
+| USB charger || yes || no || Can be useful if you are on a long trip and want to charge your mobile phone, 4G wifi router, lights, etc.
+|-
+| Bluetooth || no || yes ||
+|-
+| firmware update by wireless || no || yes || You can update the firmware by Bluetooth, using your mobile phone your PC.
+|-
+|-
+| Strava integration || no || yes || Strava mobile app pairs with SW102 "sensors" using Bluetooth and information as ebike wheel speed pedal, pedal cadence and pedal human power, can be recorded on Strava mobile app.
+|  ||  ||  ||
+|}
