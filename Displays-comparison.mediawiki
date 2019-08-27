@@ -1,19 +1,23 @@
+850C and SW102 are very different displays, please see next table to help you decide what may be the best for you:
+
 {|
-! Feature !! 850C !! SW102 !! notes
+! ............Feature............ !! ............850C............ !! ............SW102............ !! ............notes............
 |-
 | display resolution and size || 320*480 pixels, 3.2 inches || 64*128 pixels, 1.3 inches ||
 |-
 | color display || yes || no ||
 |-
+| battery voltage || 24V up to 52V (7S up to 14S) || 24V up to 52V (7S up to 14S) || TSDZ2 motor uses 24V up to 52V (7S up to 14S) battery packs so both 850C and SW102 work well with TSDZ2.
+|-
 | time clock || yes || no || This feature may be important if you ride against time, like if you ride daily on the city and want to keep track of the time to arrive at work, etc. 850C has a specific hardware to keep counting time even when it is disabled or when you remove the ebike battery.
 |-
 | USB charger || yes || no || Can be useful if you are on a long trip and want to charge your mobile phone, 4G wifi router, lights, etc.
 |-
-| Bluetooth || no || yes ||
+| key pad buttons || 3 || 4 || More buttons means easy access/more buttons combinations to access different menus on the display.
 |-
-| firmware update by wireless || no || yes || You can update the firmware by Bluetooth, using your mobile phone your PC.
-|-
+| Bluetooth || no || yes || With Bluetooth is possible Strava integration and firmware update by wireless.
 |-
 | Strava integration || no || yes || Strava mobile app pairs with SW102 "sensors" using Bluetooth and information as ebike wheel speed pedal, pedal cadence and pedal human power, can be recorded on Strava mobile app.
-|  ||  ||  ||
+|-
+| firmware update by wireless || no || yes || You can update the firmware by Bluetooth, using your mobile phone your PC.
 |}
