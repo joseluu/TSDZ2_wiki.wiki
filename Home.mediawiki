@@ -34,7 +34,7 @@ See the more users feedback here: [[Why should you use the Flexible OpenSource f
 
 = How to install =
 
-If you prefer to not install our Flexible OpenSource firmware yourself, you can buy a TSDZ2 motor and display with the firmware pre-installed at [https://www.electrifybike.com/store/c37/TSDZ2_Flexible_Open_Source_Firmware_Products.html#/ Electrify Bike] or [https://www.eco-ebike.com/collections/tsdz2-open-source-firmware-osf-products/products/850c-bootloader-box-plug-and-play-tsdz2-open-source-firmware-updater Eco Cycles].
+If you prefer to not install our Flexible OpenSource firmware yourself, you can buy a TSDZ2 motor and display with the firmware pre-installed at [https://www.electrifybike.com/store/c37/TSDZ2_Flexible_Open_Source_Firmware_Products.html#/ Electrify Bike] or [https://www.eco-ebike.com/collections/tsdz2-open-source-firmware-osf-products Eco Cycles].
 
 '''[[How to install the Flexible OpenSource firmware]]'''.
 
