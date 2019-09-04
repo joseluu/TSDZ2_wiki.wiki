@@ -687,7 +687,9 @@ When configuring it is good to incrementally increase the sensitivity until you 
 Recommended values range between 10-15 %.
 <br><br>
 |-
-| 2 || Pedal torque conversion factor || 67 || Set the pedal torque conversion so that the displayed weight is correct in the sub menu number 3. This is so that the human power calculation is correct and so that Power Assist operates optimally. It does not affect the resolution nor range of the torque sensor. To change the accuracy and range of the torque sensor you instead need to calibrate the hardware. See: LINK TO TORQUE CALIBRATION.
+| 2 || Pedal torque conversion factor || 67 || Set the pedal torque conversion so that the displayed weight is correct in the sub menu number 3. This is so that the human power calculation is correct and so that Power Assist operates optimally. It does not affect the resolution nor range of the torque sensor. To change the accuracy and range of the torque sensor you instead need to calibrate the hardware.
+<br><br>
+Do not use weights over 25 kg when calibrating!
 <br><br>
 |-
 | 3 || Weight on pedals || - || Here you can see the weight on the pedals. If it is not correct try adjusting the Pedal torque conversion factor in sub menu number 2. The weight will be displayed in either metric or imperial units depending on system configuration (IMPERIAL MEASUREMENTS NOT YET IMPLEMENTED).
