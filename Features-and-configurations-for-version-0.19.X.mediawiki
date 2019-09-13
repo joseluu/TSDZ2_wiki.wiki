@@ -11,6 +11,8 @@ __TOC__
 
 Please refer to the KT-LCD3 information of the configurations as they follow the same logic.
 
+Note that the street mode is not implemented yet on 850C display.
+
 Keys combinations:<br>
 * on main screen:
 ** UP + DOWN buttons click to enter configurations screen. ON/OFF long click to leave.
