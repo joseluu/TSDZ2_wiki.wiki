@@ -627,7 +627,7 @@ NOTE: If the motor temperature is hitting the temperature limits the field will 
 
 Street Mode is a function that can be configured as a street legal riding mode. It is possible to limit speed and power in Street Mode and it can be configured so that the throttle and/or Cruise are either enabled or disabled in Street Mode.
 
-If the Street Mode function is enabled it is activated by pressing and holding the ONOFF and DOWN buttons until the "ASSIST" symbol starts to blink. This indicates that Street Mode is enabled. To disable Street Mode simply press and hold the ONOFF and DOWN buttons once again until the "ASSIST" symbol is solid.
+If the Street Mode function is enabled and activated the "ASSIST" symbol will be solid. Switch to Offroad mode by pressing and holding the ONOFF and DOWN buttons until the "ASSIST" symbol starts to blink. This indicates that Street Mode is disabled. To enable Street Mode simply press and hold the POWER and DOWN buttons once again until the "ASSIST" symbol is solid.
 
 {|
 | '''Submenu number''' || '''Configuration name''' || '''Description'''
