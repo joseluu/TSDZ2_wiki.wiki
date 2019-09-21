@@ -79,6 +79,18 @@ You can buy a new main gear, that includes the sprag clutch bearing, [http://www
 '''2. Install the new main gear<br>
 See this video from jbalat showing how to remove and install the main gear: https://www.youtube.com/watch?v=u-SY0rGMEMo
 
+= PAS sensor =
+
+The PAS sensor is the small black piece that is screwed to the motor controller metal case, as seen on the following picture, on bottom right side. The sensor has 2 hall sensor has 4 wires with color 
+
+[[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/TSDZ2_motor_controller_without_throttle_wires.jpg]]
+
+
+[[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/TSDZ2_PAS_sensor_fail.jpg]]
+
+
+
+
 = Bearings codes =
 
 * Blue gear: HF1216 - 609 RS
