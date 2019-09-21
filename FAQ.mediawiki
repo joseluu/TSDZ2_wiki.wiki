@@ -81,13 +81,17 @@ See this video from jbalat showing how to remove and install the main gear: http
 
 = PAS sensor =
 
-The PAS sensor is the small black piece that is screwed to the motor controller metal case, as seen on the following picture, on bottom right side. The sensor has 2 hall sensor has 4 wires with color 
+The PAS sensor is the small black piece that is screwed to the motor controller metal case, as seen on the following picture, on bottom right side. The sensor has 2 hall sensor has 4 wires with color black, red, blue and yellow. This hall sensors detect the 20 small magnets that are on the torque sensor and pass in the front on the hall sensors when the torque sensor rotates due to pedal rotation. 
 
 [[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/TSDZ2_motor_controller_without_throttle_wires.jpg]]
 
+== PAS sensor example fail ad repair ==
+
+I got the PAS sensor working intermittently and after disassembling TSDZ2 motor controller to inspect the sensor, I saw the following (left side is the sensor failing and on right side is new one):
 
 [[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/TSDZ2_PAS_sensor_fail.jpg]]
 
+Seems the failing sensor was sanded (about 1 millimeter) by the torque sensor on the part where the 20 small magnets are. Maybe when I previously disassembled and assembled again the torque sensor I did not put a 
 
 
 
