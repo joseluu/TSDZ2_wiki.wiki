@@ -81,19 +81,19 @@ See this video from jbalat showing how to remove and install the main gear: http
 
 = PAS sensor =
 
-The PAS sensor is the small black piece that is screwed to the motor controller metal case, as seen on the following picture, on bottom right side. The sensor has 2 hall sensor has 4 wires with color black, red, blue and yellow. This hall sensors detect the 20 small magnets that are on the torque sensor and pass in the front on the hall sensors when the torque sensor rotates due to pedal rotation. 
+The PAS sensor is the small black piece that is screwed to the motor controller metal case, as seen on the following picture, on bottom right side. The sensor has 2 hall sensor has 4 wires with color black, red, blue and yellow. This hall sensors detect the 20 small magnets that are on the torque sensor out ring and pass in the front on the hall sensors when the torque sensor rotates due to pedal rotation. 
 
 [[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/TSDZ2_motor_controller_without_throttle_wires.jpg]]
 
-== PAS sensor example fail ad repair ==
+== PAS sensor example fail and repair ==
 
-I got the PAS sensor working intermittently and after disassembling TSDZ2 motor controller to inspect the sensor, I saw the following (left side is the sensor failing and on right side is new one):
+I got the PAS sensor working intermittently and after disassembling TSDZ2 motor controller to inspect, I saw the following (left side is the sensor failing and on right side is new one):
 
 [[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/TSDZ2_PAS_sensor_fail.jpg]]
 
-Seems the failing sensor was sanded (about 1 millimeter) by the torque sensor on the part where the 20 small magnets are. Maybe when I previously disassembled and assembled again the torque sensor I did not put a 
+Seems the failing sensor was sanded (about 1 millimeter) by the torque sensor part ring where the 20 small magnets are. Why did it happen? Maybe when I previously disassembled and assembled again the torque sensor I did not install a needed washer? Or maybe there is now some looseness of the axle where the torque sensor is due to wear after the many usage I did to the motor?
 
-
+To repair, I exchanged the PAS sensor to a new one from a broken motor controller I had, by cutting the original 4 color wires of the old one to solder the wires of the new one. This time I put 2 little washers between the PAS sensor and the place it is screwed so it is now far way about 1 millimeter and with this I hope it will not be sanded enough, by the torque sensor, to fail. Other option to repair could be simple exchange for a new motor controller however I would need also to put that 2 little washers under the PAS sensor.
 
 = Bearings codes =
 
