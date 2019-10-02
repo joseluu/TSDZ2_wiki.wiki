@@ -9,6 +9,8 @@ __TOC__
 
 = Bafang 850C: information and configuration =
 
+'''NOTE:''' some 850C displays have a different LCD inside and one of them will make the image flipped, in this case, go to configurations, LCD vertical flip, and change from default to invert. Next time you power up the display, the image should not be flipped anymore.
+
 Please refer to the KT-LCD3 information of the configurations as they follow the same logic.
 
 Note that the street mode is not implemented yet on 850C display.
