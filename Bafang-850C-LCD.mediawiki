@@ -5,7 +5,6 @@ This display works from 24V up to 52V (7S up to 14S) battery packs.
 [[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/Bafang_850C.jpg]]
 
 '''NOTE:'''<br>
-#'''There are different versions of Bafang 850C / DPC-14, some users are reporting that a specific version, the display stays full white and does not work with our firmware. The ones bought recently from [http://www.pswpower.com/ven.php?cargo.2016-5e-2eaj PSWPower shop, the model P850C on this link] do work.'''
 #There are different versions of Bafang 850C / DPC-14 display and the ones manufactured after the first quarter of 2018 should work with our flexible Open Source Firmware. Any Bafang 850C or DPC-14 purchased recently should work.<br>
 Users that bought recently from [http://www.pswpower.com/ven.php?cargo.2016-5e-2eaj PSWPower shop, the model P850C on this link], reported that it works.<br>
 <br>
