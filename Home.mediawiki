@@ -28,9 +28,9 @@ See this [https://www.youtube.com/watch?v=IrWn6e8bIuQ Youtube video review by us
 
 See the more users feedback here: [[Why should you use the Flexible OpenSource firmware on your TSDZ2]]
 
-= Information and configurations on the display =
+= Features and configurations on the displays =
 
-[[Features and configurations for version 0.19.X| Information and configuration directly on the displays]].
+[[Features and configurations for version 0.19.X| Information about the features and configurations done directly on the displays]].
 
 = How to install =
 
