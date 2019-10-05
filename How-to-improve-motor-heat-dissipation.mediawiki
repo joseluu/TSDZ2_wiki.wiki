@@ -1,11 +1,69 @@
 __TOC__
-= test =
+
 = Circulating Fan =
 
 I installed a small 30mm tangential blower to circulate air inside the case. It fits with no modification blowing around the motor circumference.
 
 The effect on power handling was measured by feeding DC through the windings on the bench, while blowing air on the outside of the case. Internal motor temperature can be measured by the change in winding resistance (V_at_windings/I) due to temperature (Copper is similar to PT100 RTD type sensor). By keeping R constant i.e the winding temperature , the amount of power for X degrees inside the windings, can be measured blower on and blower off.
 
-= temp =
+
+= TSDZ2 motor heat dissipation improvement tutorial =
+
+This guide is about improving the cooling of the TSDZ2 engine. It allows to use more continuous power. Reduces the risk of demagnetizing or even burning the engine, but does not prevent it. Installation of the temperature sensor is highly recommended.
+
+We will focus on modifying the heat flow from the motor windings, where heat is generated to the outer casing.
+
+Elements needed to complete the upgrade:
+- Heat conducting paste 5 W / mK or better - 2-3 g,
+- AAB Cooling Thermopad 20x130x2 6 W / mK - 1 piece
+- AAB Cooling Thermopad 20x130x3 6 W / mK - 1 piece
+
+
+## Step 1
+Remove the electric motor. Secure the chamber in which the blue rack and motor shaft work, e.g. with paper tissues. Carefully clean the seat in which the engine is mounted. Remove the old glue.
+In this step, you can check the condition of the blue gear and bearings, grease them.
+
+![](https://i.imgur.com/E3eCoeS.jpg)
+
+## Step 2
+Disassemble the motor. The flanges must be removed separately from the stator. A small bearing puller can be used. Apply thermal paste to the flange seats in which the stator is mounted. Assemble the electric motor together.
+
+![](https://i.imgur.com/LfnuODo.jpg)
+
+## Step 3
+Stick the Thermopad strips to the gear housing in the place where the electric motor is. The gap between the motor and the housing is 1.5 mm thick. 2 mm thick strips are enough. Remember to leave gaps between the strips, because when pressed they widen.
+
+![](https://i.imgur.com/dbNsHZt.jpg)
+
+## Step 4
+Apply thermal grease to the gearbox flange
+
+![](https://i.imgur.com/247zRyk.jpg)
+
+## Step 5
+Apply thermal grease to the motor flange
+
+![](https://i.imgur.com/XNvzapJ.jpg)
+
+## Step 6
+Put the electric motor in its place. Connect the cables.
+
+![](https://i.imgur.com/JfkvjZ0.jpg)
+
+## Step 7
+
+Stick 3 mm thick Thermopad strips to the outer motor flange and controller housing. Put the outer cover in its place.
+
+![](https://i.imgur.com/lQmaHPD.jpg)
+
+## Step 8 (optional)
+
+Cut the outer plastic cover under the sprocket. In this way you will open an unused chamber. This chamber works perfectly as a heat sink. Put some black silicone in the gap between the plastic cover and the gear housing. You can use black spray paint inside of the chamber for better look.
+
+You can skip this step if you want to keep the factory appearance, but then you will get less continuous power.
+
+![](https://i.imgur.com/zPLYYDy.jpg)
+
+![](https://i.imgur.com/nYfOe59.jpg)
 == temp 1 ==
 === temp 1 ===
