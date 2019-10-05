@@ -30,33 +30,33 @@ Disassemble the motor. The flanges must be removed separately from the stator. A
 
 ![](https://i.imgur.com/LfnuODo.jpg)
 
-## Step 3
+== Step 3 ==
 Stick the Thermopad strips to the gear housing in the place where the electric motor is. The gap between the motor and the housing is 1.5 mm thick. 2 mm thick strips are enough. Remember to leave gaps between the strips, because when pressed they widen.
 
 ![](https://i.imgur.com/dbNsHZt.jpg)
 
-## Step 4
+== Step 4 ==
 Apply thermal grease to the gearbox flange
 
 ![](https://i.imgur.com/247zRyk.jpg)
 
-## Step 5
+== Step 5 ==
 Apply thermal grease to the motor flange
 
 ![](https://i.imgur.com/XNvzapJ.jpg)
 
-## Step 6
+== Step 6 ==
 Put the electric motor in its place. Connect the cables.
 
 ![](https://i.imgur.com/JfkvjZ0.jpg)
 
-## Step 7
+== Step 7 ==
 
 Stick 3 mm thick Thermopad strips to the outer motor flange and controller housing. Put the outer cover in its place.
 
 ![](https://i.imgur.com/lQmaHPD.jpg)
 
-## Step 8 (optional)
+== Step 8 (optional) ==
 
 Cut the outer plastic cover under the sprocket. In this way you will open an unused chamber. This chamber works perfectly as a heat sink. Put some black silicone in the gap between the plastic cover and the gear housing. You can use black spray paint inside of the chamber for better look.
 
@@ -65,5 +65,3 @@ You can skip this step if you want to keep the factory appearance, but then you 
 ![](https://i.imgur.com/zPLYYDy.jpg)
 
 ![](https://i.imgur.com/nYfOe59.jpg)
-== temp 1 ==
-=== temp 1 ===
