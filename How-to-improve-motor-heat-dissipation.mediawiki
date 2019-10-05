@@ -7,7 +7,7 @@ I installed a small 30mm tangential blower to circulate air inside the case. It 
 The effect on power handling was measured by feeding DC through the windings on the bench, while blowing air on the outside of the case. Internal motor temperature can be measured by the change in winding resistance (V_at_windings/I) due to temperature (Copper is similar to PT100 RTD type sensor). By keeping R constant i.e the winding temperature , the amount of power for X degrees inside the windings, can be measured blower on and blower off.
 
 
-= TSDZ2 motor heat dissipation improvement tutorial =
+= TSDZ2 motor heat dissipation improvement with thermal grease and pads =
 
 This guide is about improving the cooling of the TSDZ2 engine. It allows to use more continuous power. Reduces the risk of demagnetizing or even burning the engine, but does not prevent it. Installation of the temperature sensor is highly recommended.
 
@@ -33,7 +33,7 @@ Disassemble the motor. The flanges must be removed separately from the stator. A
 
 
 == Step 3 ==
-Stick the Thermopad strips to the gear housing in the place where the electric motor is. The gap between the motor and the housing is 1.5 mm thick. 2 mm thick strips are enough. Remember to leave gaps between the strips, because when pressed they widen.
+Stick the Thermopad strips to the gear housing in the place where the electric motor is (Thermopad contains adhesive on both sides). The gap between the motor and the housing is 1.5 mm thick. 2 mm thick Thermopads strips are enough. Remember to leave gaps between the strips, because when pressed they widen.
 
 [[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/motor heat dissipation step 3.jpg]] 
 
