@@ -17,6 +17,7 @@ Elements needed to complete the upgrade: <br>
 - Heat conducting paste 5 W / mK or better - 2-3 g, <br>
 - AAB Cooling Thermopad 20x130x2 6 W / mK - 1 piece <br>
 - AAB Cooling Thermopad 20x130x3 6 W / mK - 1 piece <br>
+You can use any other thermal silicone pad with similar parameters with adhesive on both sides.
 
 
 == Step 1 ==
