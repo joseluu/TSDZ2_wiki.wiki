@@ -9,7 +9,8 @@ The effect on power handling was measured by feeding DC through the windings on 
 
 = TSDZ2 motor heat dissipation improvement with thermal grease and pads =
 
-This guide is about improving the cooling of the TSDZ2 engine. It allows to use more continuous power. Reduces the risk of demagnetizing or even burning the engine, but does not prevent it. Installation of the temperature sensor is highly recommended.
+This guide is about improving the cooling of the TSDZ2 engine. It allows to use more continuous power. Reduces the risk of demagnetizing or even burning the engine, but does not prevent it. Installation of the temperature sensor is highly recommended. 
+This upgrade requires testing. It is suggested to perform a continuous power level test at the optimum, constant motor operating temperature (e.g. 70 C degrees) before and after the modification. Then share the results on the Endless Sphere forum.
 
 We will focus on modifying the heat flow from the motor windings, where heat is generated to the outer casing.
 
