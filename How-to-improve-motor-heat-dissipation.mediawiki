@@ -30,38 +30,38 @@ In this step, you can check the condition of the blue gear and bearings, grease 
 == Step 2 ==
 Disassemble the motor. The flanges must be removed separately from the stator. A small bearing puller can be used. Apply thermal paste to the flange seats in which the stator is mounted. Assemble the electric motor together.
 
-[[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/motor heat dissipation step 2.jpg]] 
+[[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/motor-heat-dissipation-step-2.jpg]] 
 
 
 == Step 3 ==
 Stick the Thermopad strips to the gear housing in the place where the electric motor is (Thermopad contains adhesive on both sides). The gap between the motor and the housing is 1.5 mm thick. 2 mm thick Thermopads strips are enough. Remember to leave gaps between the strips, because when pressed they widen.
 
-[[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/motor heat dissipation step 3.jpg]] 
+[[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/motor-heat-dissipation-step-3.jpg]] 
 
 
 == Step 4 ==
 Apply thermal grease to the gearbox flange
 
-[[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/motor heat dissipation step 4.jpg]] 
+[[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/motor-heat-dissipation-step-4.jpg]] 
 
 
 == Step 5 ==
 Apply thermal grease to the motor flange
 
-[[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/motor heat dissipation step 5.jpg]] 
+[[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/motor-heat-dissipation-step-5.jpg]] 
 
 
 == Step 6 ==
 Put the electric motor in its place. Connect the cables.
 
-[[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/motor heat dissipation step 6.jpg]] 
+[[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/motor-heat-dissipation-step-6.jpg]] 
 
 
 == Step 7 ==
 
 Stick 3 mm thick Thermopad strips to the outer motor flange and controller housing. Put the outer cover in its place.
 
-[[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/motor heat dissipation step 7.jpg]] 
+[[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/motor-heat-dissipation-step-7.jpg]] 
 
 
 == Step 8 (optional) ==
@@ -70,6 +70,6 @@ Cut the outer plastic cover under the sprocket. In this way you will open an unu
 
 You can skip this step if you want to keep the factory appearance, but then you will get less continuous power.
 
-[[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/motor heat dissipation step 8a.jpg]] 
+[[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/motor-heat-dissipation-step-8a.jpg]] 
 
-[[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/motor heat dissipation step 8b.jpg]] 
+[[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/motor-heat-dissipation-step-8b.jpg]] 
