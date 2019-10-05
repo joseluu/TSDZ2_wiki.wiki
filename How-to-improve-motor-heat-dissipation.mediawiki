@@ -24,7 +24,8 @@ Remove the electric motor. Secure the chamber in which the blue rack and motor s
 In this step, you can check the condition of the blue gear and bearings, grease them.
 
 [[File:motor heat dissipation step 1.jpg|400px]]
-
+[[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/Bafang_850C_color_LCD_TSDZ2-wheel_speed-66.jpg]] 
+[[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/motor heat dissipation step 1.jpg]] 
 == Step 2 ==
 Disassemble the motor. The flanges must be removed separately from the stator. A small bearing puller can be used. Apply thermal paste to the flange seats in which the stator is mounted. Assemble the electric motor together.
 
