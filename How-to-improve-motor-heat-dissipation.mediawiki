@@ -1,5 +1,9 @@
 __TOC__
 = test =
+= Circulating Fan =
+
+I installed a small 30mm tangential blower to circulate air inside the case. It fits with no modification. The effect on power handling was measured by feeding DC through the windings on the bench, while blowing air on the outside of the case. Internal motor temperature can be measured by the change in winding resistance (V/I) due to temperature (Copper is similar to PT100 RTD type sensor). By keeping R constant i.e the winding temperature , the amount of power can be measured blower on and blower off.
+
 = temp =
 == temp 1 ==
 === temp 1 ===
