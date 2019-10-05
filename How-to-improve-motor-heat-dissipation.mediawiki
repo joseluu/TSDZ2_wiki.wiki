@@ -24,7 +24,7 @@ You can use any other thermal silicone pad with similar parameters with adhesive
 Remove the electric motor. Secure the chamber in which the blue rack and motor shaft work, e.g. with paper tissues. Carefully clean the seat in which the engine is mounted. Remove the old glue.
 In this step, you can check the condition of the blue gear and bearings, grease them.
  
-[[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/motor-heat-dissipation-step-1.jpg|degree=90]] 
+[[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/motor-heat-dissipation-step-1.jpg{{rotate|90}}]] 
 
 
 == Step 2 ==
