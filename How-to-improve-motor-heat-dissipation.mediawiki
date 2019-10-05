@@ -66,7 +66,7 @@ Stick 3 mm thick Thermopad strips to the outer motor flange and controller housi
 
 == Step 8 (optional) ==
 
-Cut the outer plastic cover under the sprocket. In this way you will open an unused chamber. This chamber works perfectly as a heat sink. Put some black silicone in the gap between the plastic cover and the gear housing. You can use black spray paint inside of the chamber for better look.
+Cut the outer plastic cover under the sprocket. In this way you will open an unused chamber. This chamber works perfectly as a heat sink. Put some black Sugru (it can be molded like Pongo) or black silicone in the gap between the cut plastic cover and the gear housing. You can use black spray paint inside of the chamber for better look.
 
 You can skip this step if you want to keep the factory appearance, but then you will get less continuous power.
 
