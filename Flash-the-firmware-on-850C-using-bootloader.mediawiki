@@ -4,4 +4,12 @@ You can download our firmware here: https://github.com/OpenSource-EBike-firmware
 
 You can follow the guide written Eco Cycles (sorry, Windows software only) for how to install the firmware: https://www.eco-ebike.com/blogs/eco-cycles-instructionals/850c-tsdz2-open-source-firmware-bootloader-update-tutorial
 
-If you don't want to buy the original bootloader box from the manufacturer, you can always use any USB<->UART 3.3V, like the cheap ones used on Arduino. Also you will need to power the 850C with the battery power.
+= DIY bootloader box =
+
+If you don't want to buy the original bootloader box from the manufacturer, you can always use any USB<->UART 3.3V, like the cheap ones used on Arduino. Also you will need to power the 850C (with the battery power for instance).
+
+User elfnino wrote forum about his own DIY bootloader box that you can take as an example:
+
+* bafang extension cable - I recommend male to male (one end for bootloader box other for connecting display with TSDZ2): [https://www.aliexpress.com/item/32861639327.html]
+* USBtoUART adapter - recomend this type as other was sensitive to AC power supply of laptop: [https://www.aliexpress.com/item/32288431622.html]
+* Step Up buck - DC booster: [https://www.aliexpress.com/item/32807600304.html]
