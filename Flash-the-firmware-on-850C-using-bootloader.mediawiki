@@ -10,6 +10,10 @@ If you don't want to buy the original bootloader box from the manufacturer, you 
 
 User elfnino wrote forum about his own DIY bootloader box that you can take as an example:
 
+[[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/raw/master/850C-bootloader_box-1.jpg]]
+
+[[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/raw/master/850C-bootloader_box-2.jpg]]
+
 * bafang extension cable - I recommend male to male (one end for bootloader box other for connecting display with TSDZ2): [https://www.aliexpress.com/item/32861639327.html]
 * USBtoUART adapter - recomend this type as other was sensitive to AC power supply of laptop: [https://www.aliexpress.com/item/32288431622.html]
 * Step Up buck - DC booster: [https://www.aliexpress.com/item/32807600304.html]
