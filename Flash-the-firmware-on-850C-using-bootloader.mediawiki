@@ -14,6 +14,6 @@ User elfnino wrote on forum about his own DIY bootloader box that you can take a
 
 [[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/raw/master/850C-bootloader_box-2.jpg]]
 
-* bafang extension cable - I recommend male to male (one end for bootloader box other for connecting display with TSDZ2): [https://www.aliexpress.com/item/32861639327.html]
-* USBtoUART adapter - recomend this type as other was sensitive to AC power supply of laptop: [https://www.aliexpress.com/item/32288431622.html]
-* Step Up buck - DC booster: [https://www.aliexpress.com/item/32807600304.html]
+* bafang extension cable - I recommend to get male to male version and use one connector for the bootloader box and other to connect 850C with TSDZ2: [https://www.aliexpress.com/item/32861639327.html]
+* USBtoUART adapter - there are more types available I recommend the one on the picture (CP2102 USB-TTL board) with diamond like chip placement. Other types might be more sensitive to AC power supply of your PC ore laptop: [https://www.aliexpress.com/item/32288431622.html]
+* Step Up buck - DC booster: - essential to power 850C directly from the USB 5V supply, make sure there is at least 27V available on the booster output.  [https://www.aliexpress.com/item/32807600304.html]
