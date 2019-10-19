@@ -105,8 +105,9 @@ Set the build tools to the location of the "ARM toolchain" in 'Step 2'
 Uncheck the "Use default build command" and add the command: "make all" in the box below. At the bottom make sure the path is set to the "firmware" path, this is where the Makefile lives.
 [[images/Eclipse_Projects_Properties_make_settings.png]]
 
-Now go to "Project" in the toolbar and click "Build All", if everything is set correctly the project will build and the final result will show the compile message in the console window. 
-[[images/]]
-[[images/]]
+Now go to "Project" in the toolbar and click "Build All", if everything is set correctly the project will build and the compile message will be shown in the console window. 
+[[images/Eclipse_Project_Build-all.png]]
+[[images/Eclipse_Project_Compile.png]]
 
+Flashing:
 
