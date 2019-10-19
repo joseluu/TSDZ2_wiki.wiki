@@ -89,15 +89,15 @@ Uncheck the "search for nested projects" and click "Finish".
 
 == Step 6 - Eclipse Compile and Flash ==
 === OSX ===
-Once the project is added to Eclipse the project has to be converted to a C/C++ project. Right click on the project folder and select "New" and then "Convert to a C/C++ project", select the "Makefile project" and "ARM Cross GCC"
+Once the project is added to Eclipse the project has to be converted to a C/C++ project. Right click on the project folder and select "New" and then "Convert to a C/C++ project", select the "Makefile project" and "ARM Cross GCC" and click "Finish"
 [[images/Eclipse_Projects_Convert-to-C.png]]
 [[images/Eclipse_Projects_Convert-to-C-settings.png]]
 
 Then go to the project properties:
 [[images/Eclipse_Projects_Properties.png]]
 There a few settings have to be set.
-- build tools, set it to the location of the "ARM toolchain" in 'Step 2'
-- make settings
+# "build tools", set it to the location of the "ARM toolchain" in 'Step 2'
+# "make settings"
 [[images/Eclipse_Projects_Properties_BuildTools.png]]
 [[images/Eclipse_Projects_Properties_make_settings.png]]
 
