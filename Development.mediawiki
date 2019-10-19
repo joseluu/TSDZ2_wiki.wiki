@@ -95,10 +95,14 @@ Once the project is added to Eclipse the project has to be converted to a C/C++ 
 
 Then go to the project properties:
 [[images/Eclipse_Projects_Properties.png]]
-There a few settings have to be set.
-# "build tools", set it to the location of the "ARM toolchain" in 'Step 2'
-# "make settings"
+
+There a few settings have to be set:
+# "build tools"
+set it to the location of the "ARM toolchain" in 'Step 2'
 [[images/Eclipse_Projects_Properties_BuildTools.png]]
+
+# "make settings"
+uncheck the "Use default build command" and add the command: "make all" in the box below. At the bottom make sure the path is set to the "src" directory, this is where the Makefile lives.
 [[images/Eclipse_Projects_Properties_make_settings.png]]
 
 
