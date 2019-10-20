@@ -61,14 +61,18 @@ Once the sync is completed you can find in the left pane in the tree the "STMicr
 When the installation is done you can close the packs windows (on the right most icon right mouse click a choose close)
 [[images/Eclipse_Packages_Close.png]]
 
-=== OSX - OpenOCD ===
-Download the OpenOCD tools from ([https://gnu-mcu-eclipse.github.io/])
+=== OpenOCD ===
+Visit the OpenOCD [//https://gnu-mcu-eclipse.github.io/ website] for more information. Once there you can [//https://github.com/ilg-archived/openocd/releases/tag/v0.10.0-12-20190422 download] the package for your platform. 
+Move the package to a separate folder, I've put all my development tools in a folder in my HomeFolder called "Development".
+There you can unpack the package. Use your command line tool of choice to go to this folder and dive into the "bin" folder, run the command "openocd --version". If this shows the below code then the toolchain is working.
+<pre style="color: silver; background: black;">
+$ ./openocd -v
+GNU MCU Eclipse OpenOCD, 64-bitOpen On-Chip Debugger 0.10.0+dev-00593-g23ad80df4 (2019-04-23-00:01)
+Licensed under GNU GPL v2
+For bug reports, read
+	http://openocd.org/doc/doxygen/bugs.html
+</pre>
 
-=== Linux - OpenOCD ===
-...info...
-
-=== Windows - OpenOCD... ===
-...info...
 
 == Step 5 - Eclipse Import project from Github ==
 Open a browser and navigate to the github site and into the "OpenSource-EBike-firmware/Color_LCD" click on the clone/copy dropdown arrow and copy the "url".<br>
