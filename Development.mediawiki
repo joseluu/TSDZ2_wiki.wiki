@@ -1,20 +1,5 @@
-See here tecnhical notes about TSDZ2: https://opensourceebikefirmware.bitbucket.io/development_tsdz2
-
-= How to compile the code on Windows =
-
-# Install SDCC ([https://sourceforge.net/projects/sdcc/files/snapshot_builds/x86_64-w64-mingw32-setup]) version 3.7 or 3.8 (NOTE: 3.9 has a bug which causes it to crash while building LCD3). Make sure to add it to your PATH (option in one of the last screens of the installer... )
-# Git clone the project or download zip file: [https://github.com/OpenSource-EBike-firmware/TSDZ2-Smart-EBike] (make sure to get the master branch)
-# Use any text editor to make the desired firmware changes.
-# Double-click Start_Compiling.bat to compile the firmware. The resulting main.ihx can be programmed in the controller.
-
-= How to compile the code on Linux =
-
-The stm8 eforth project is developed on linux.
-
-https://github.com/TG9541/stm8ef/wiki/STM8S-Programming
-
 = Various =
-
+See here technical notes about TSDZ2: https://opensourceebikefirmware.bitbucket.io/development_tsdz2
 * [[How TSDZ2 torque sensor works]]
 * [[TSZD2 Hardware Information]]
 
@@ -87,7 +72,8 @@ Uncheck the "search for nested projects" and click "Finish".
 [[images/Eclipse_Import-07_Git_master_3.png]]
 
 
-== Step 6 - Eclipse Compile and Flash ==
+== Step 6 - Compile Code ==
+=== Graphical with Eclipse ===
 Once the project is added to Eclipse the project has to be converted to a C/C++ project. Right click on the project folder and select "New" and then "Convert to a C/C++ project", select the "Makefile project" and "ARM Cross GCC" and click "Finish"
 [[images/Eclipse_Projects_Convert-to-C.png]]
 [[images/Eclipse_Projects_Convert-to-C-settings.png]]
@@ -109,5 +95,21 @@ Now go to "Project" in the toolbar and click "Build All", if everything is set c
 [[images/Eclipse_Project_Build-all.png]]
 [[images/Eclipse_Project_Compile.png]]
 
-Flashing:
+=== Command Line ===
+You don't need to use Eclipse, you can use any text editor you like. After editing the code to your needs, just open a terminal and change directory to the "firmware" folder. There you run "make all". This will make the "main.bin" file. This file can then by flashed to the hardware.
+
+=== How to compile the code on Windows ===
+
+# Install SDCC ([https://sourceforge.net/projects/sdcc/files/snapshot_builds/x86_64-w64-mingw32-setup]) version 3.7 or 3.8 (NOTE: 3.9 has a bug which causes it to crash while building LCD3). Make sure to add it to your PATH (option in one of the last screens of the installer... )
+# Git clone the project or download zip file: [https://github.com/OpenSource-EBike-firmware/TSDZ2-Smart-EBike] (make sure to get the master branch)
+# Use any text editor to make the desired firmware changes.
+# Double-click Start_Compiling.bat to compile the firmware. The resulting main.ihx can be programmed in the controller.
+
+=== How to compile the code on Linux ===
+
+The stm8 eforth project is developed on linux.
+
+https://github.com/TG9541/stm8ef/wiki/STM8S-Programming
+
+== Flashing ==
 
