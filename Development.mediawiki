@@ -96,8 +96,8 @@ Now go to "Project" in the toolbar and click "Build All", if everything is set c
 [[images/Eclipse_Project_Build-all.png]]
 [[images/Eclipse_Project_Compile.png]]
 
-=== Command Line ===
-You don't need to use Eclipse, you can use any text editor you like. After editing the code to your needs, just open a terminal and change directory to the "firmware" folder. There you run "make all". This will make the "main.bin" file. This file can then by flashed to the hardware. 
+=== Command Line (OSX and Linux) ===
+You don't need to use Eclipse, you can use any text editor you like. After editing the code to your needs, just open a terminal and change directory to the "firmware" folder. There you run "make all". This will make the "main.bin" file. This file can then be flashed to the hardware. 
 
 If you receive an error that the arm tool chain can not be found:
 <pre style="color: silver; background: black;">
@@ -116,17 +116,17 @@ make[1]: *** [spl/CMSIS/system_stm32f10x.o] Error 1
 make: *** [all] Error 2
 </pre>
 
-This is caused be the make file, there the toolchain is expected to be in the firmware directory, this can be changed by editing the "Makefile", for the 850C search for this line in the "Makefile" of the 850C directory:
+This is caused by the "Makefile", in there the toolchain is expected to be in the firmware directory, this can be changed by editing the "Makefile", for the '850C LCD' search for this line in the "Makefile" of the '850C LCD' directory:
 <pre style="color: silver; background: black;">
-TCPREFIX  = arm-none-eabi-
+TCPREFIX = arm-none-eabi-
 </pre>
 and change it to:
 <pre style="color: silver; background: black;">
 ARM_GCC = /path/to/your/arm-tool-chain/bin/
-TCPREFIX  = $(ARM_GCC)arm-none-eabi-
+TCPREFIX = $(ARM_GCC)arm-none-eabi-
 </pre>
 
-And for the SW102 LCD the line:
+And for the 'SW102 LCD' the line:
 <pre style="color: silver; background: black;">
 GNU_INSTALL_ROOT := /path/to/the/toolchain/bin/
 TCPREFIX  = $(ARM_GCC)arm-none-eabi-
