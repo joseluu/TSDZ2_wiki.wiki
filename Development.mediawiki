@@ -8,7 +8,22 @@ See here technical notes about TSDZ2: https://opensourceebikefirmware.bitbucket.
 On this wiki page the development software for the OpenSource-EBike-firmware is discribed. Although the examples are shown for OSX these steps are also applicable for other operating systems like Linux and Windows.
 
 
-== Step 1 - Install ARM toolchain ==
+== Step 1 - Install the toolchain ==
+=== For STM8 ===
+Download and install the Small Device C Compiler (SDCC) toolchain ([http://sdcc.sourceforge.net/])
+For Windows use version 3.7 or 3.8 (NOTE: 3.9 has a bug which causes it to crash while building LCD3). Make sure to add it to your PATH (option in one of the last screens of the installer... )
+Install/unpack the package to a separate folder, I've put all my development tools in a folder in my HomeFolder called "Development".
+Use your command line tool of choice to go to this folder and dive into the "bin" folder, run the command "sdcc -v". If this shows the below code then the toolchain is working.
+<pre style="color: silver; background: black;">
+user@pc:~/Development/sdcc-3.9.0/bin$ ./sdcc -v
+SDCC : mcs51/z80/z180/r2k/r3ka/gbz80/tlcs90/ez80_z80/ds390/pic16/pic14/TININative/ds400/hc08/s08/stm8/pdk14/pdk15 3.9.0 #11195 (Mac OS X x86_64)
+published under GNU General Public License (GPL)
+</pre>
+
+For Linux user there is an alternative: 
+The stm8 eforth project is developed on linux ([https://github.com/TG9541/stm8ef/wiki/STM8S-Programming])
+
+=== For STM32 (ARM) ===
 Download and install the GNU ARM toolchain from the website [https://developer.arm.com/tools-and-software/open-source-software/developer-tools/gnu-toolchain/gnu-rm/downloads link].
 Move the package to a separate folder, I've put all my development tools in a folder in my HomeFolder called "Development".
 There you can unpack the package. Use your command line tool of choice to go to this folder and dive into the "bin" folder, run the command "arm-none-eabi-gcc --version". If this shows the below code then the toolchain is working.
@@ -133,15 +148,8 @@ TCPREFIX  = $(ARM_GCC)arm-none-eabi-
 </pre>
 in the Makefile.windows in the directory:"⁨./git⁩/OpenSource-EBike-firmware⁩/Color_LCD⁩/firmware⁩/SW102⁩/⁨nRF5_SDK_12.3.0⁩/⁨components⁩/toolchain⁩/gcc⁩" change it to reflect your GNU-ARM directory from Step 1.
 
-
 === On Windows ===
-# Install the Small Device C Compiler (SDCC) ([https://sourceforge.net/projects/sdcc/files/snapshot_builds/x86_64-w64-mingw32-setup]) version 3.7 or 3.8 (NOTE: 3.9 has a bug which causes it to crash while building LCD3). Make sure to add it to your PATH (option in one of the last screens of the installer... )
-# Git clone the project or download zip file: [https://github.com/OpenSource-EBike-firmware/TSDZ2-Smart-EBike] (make sure to get the master branch)
-# Use any text editor to make the desired firmware changes.
 # Double-click Start_Compiling.bat to compile the firmware. The resulting main.ihx can be programmed in the controller.
-
-=== On Linux ===
-The stm8 eforth project is developed on linux ([https://github.com/TG9541/stm8ef/wiki/STM8S-Programming])
 
 == Step 7 - Flashing ==
 === Graphical with Eclipse ===
