@@ -62,7 +62,7 @@ When the installation is done you can close the packs windows (on the right most
 [[images/Eclipse_Packages_Close.png]]
 
 === OSX - OpenOCD ===
-...info...
+Download the OpenOCD tools from ([https://gnu-mcu-eclipse.github.io/])
 
 === Linux - OpenOCD ===
 ...info...
