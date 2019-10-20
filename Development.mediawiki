@@ -7,11 +7,8 @@ See here technical notes about TSDZ2: https://opensourceebikefirmware.bitbucket.
 = Development Software =
 On this wiki page the development software for the OpenSource-EBike-firmware is discribed. Although the examples are shown for OSX these steps are also applicable for other operating systems like Linux and Windows.
 
-== Step 1 - Install JDK ==
-Download and install the most current version of jdk (Java Development Kit) from the Oracle website [https://www.oracle.com/technetwork/java/javase/downloads/index.html link].
 
-
-== Step 2 - Install ARM toolchain ==
+== Step 1 - Install ARM toolchain ==
 Download and install the GNU ARM toolchain from the website [https://developer.arm.com/tools-and-software/open-source-software/developer-tools/gnu-toolchain/gnu-rm/downloads link].
 Move the package to a separate folder, I've put all my development tools in a folder in my HomeFolder called "Development".
 There you can unpack the package. Use your command line tool of choice to go to this folder and dive into the "bin" folder, run the command "arm-none-eabi-gcc --version". If this shows the below code then the toolchain is working.
@@ -23,6 +20,10 @@ Copyright (C) 2018 Free Software Foundation, Inc.
 This is free software; see the source for copying conditions.  There is NO
 warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
 </pre>
+
+
+== Step 2 - Install JDK ==
+Download and install the most current version of jdk (Java Development Kit) from the Oracle website [https://www.oracle.com/technetwork/java/javase/downloads/index.html link].
 
 
 == Step 3 - Install Eclipse ==
