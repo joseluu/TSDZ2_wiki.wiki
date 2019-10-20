@@ -97,7 +97,42 @@ Now go to "Project" in the toolbar and click "Build All", if everything is set c
 [[images/Eclipse_Project_Compile.png]]
 
 === Command Line ===
-You don't need to use Eclipse, you can use any text editor you like. After editing the code to your needs, just open a terminal and change directory to the "firmware" folder. There you run "make all". This will make the "main.bin" file. This file can then by flashed to the hardware.
+You don't need to use Eclipse, you can use any text editor you like. After editing the code to your needs, just open a terminal and change directory to the "firmware" folder. There you run "make all". This will make the "main.bin" file. This file can then by flashed to the hardware. 
+
+If you receive an error that the arm tool chain can not be found:
+<pre style="color: silver; background: black;">
+user@pc:~/git/OpenSource-EBike-firmware/Color_LCD/firmware$ make all
+# cd SW102; make
+cd 850C/src; make clean; make
+rm -f main.lst main.elf main.bin
+rm ../../common/src/*.o
+find *.o | xargs rm
+find spl/src/*.o | xargs rm
+find spl/CMSIS/*.o | xargs rm
+.compiling
+arm-none-eabi-gcc -I./GD32F10x_standard_peripheral/Include -I./ -I./spl/CMSIS -I./spl/CMSIS/inc -I./spl/inc -DUSE_FULL_ASSERT -DSTM32F10X_MD -DUSE_STDPERIPH_DRIVER -c -fno-common -O0 -g -mcpu=cortex-m3 -mthumb -ffunction-sections -fdata-sections -l libgcc  -fno-builtin -std=c99 --specs=nano.specs --specs=nosys.specs -Wall -Werror -I../../common/include -DVERSION_STRING=\"0.19.17\" spl/CMSIS/system_stm32f10x.c -o spl/CMSIS/system_stm32f10x.o
+make[1]: arm-none-eabi-gcc: No such file or directory
+make[1]: *** [spl/CMSIS/system_stm32f10x.o] Error 1
+make: *** [all] Error 2
+</pre>
+
+This is caused be the make file, there the toolchain is expected to be in the firmware directory, this can be changed by editing the "Makefile", for the 850C search for this line in the "Makefile" of the 850C directory:
+<pre style="color: silver; background: black;">
+TCPREFIX  = arm-none-eabi-
+</pre>
+and change it to:
+<pre style="color: silver; background: black;">
+ARM_GCC = /path/to/your/arm-tool-chain/bin/
+TCPREFIX  = $(ARM_GCC)arm-none-eabi-
+</pre>
+
+And for the SW102 LCD the line:
+<pre style="color: silver; background: black;">
+GNU_INSTALL_ROOT := /path/to/the/toolchain/bin/
+TCPREFIX  = $(ARM_GCC)arm-none-eabi-
+</pre>
+in the Makefile.windows in the directory:"⁨./git⁩/OpenSource-EBike-firmware⁩/Color_LCD⁩/firmware⁩/SW102⁩/⁨nRF5_SDK_12.3.0⁩/⁨components⁩/toolchain⁩/gcc⁩" change it to reflect your GNU-ARM directory from Step 1.
+
 
 === On Windows ===
 # Install the Small Device C Compiler (SDCC) ([https://sourceforge.net/projects/sdcc/files/snapshot_builds/x86_64-w64-mingw32-setup]) version 3.7 or 3.8 (NOTE: 3.9 has a bug which causes it to crash while building LCD3). Make sure to add it to your PATH (option in one of the last screens of the installer... )
