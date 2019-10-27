@@ -4,7 +4,7 @@ __TOC__
 
 '''WARNING:''' There is no way to backup the original bootloader and firmware. Once you erase, booth original bootloader and firmware you will be erased forever.
 
-Download the firmware binary file from here: https://github.com/OpenSource-EBike-firmware/SW102_LCD_Bluetooth/releases
+Download the firmware binary file from here: https://github.com/OpenSource-EBike-firmware/Color_LCD/releases
 
 = How to open the SW102 and solder SWD wires =
 
