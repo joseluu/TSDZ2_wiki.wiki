@@ -3,7 +3,11 @@
 {|
 ! ......Feature...... !! ......850C...... !! ......SW102...... !! ......notes......
 |-
-| display resolution and size || 320*480 pixels, 3.2 inches || 64*128 pixels, 1.3 inches ||
+| active firmware development || yes and with room for new features and maintenance || yes and with room for new features and maintenance || no, we hit the memory limit of this display so we do not recommencement this display anymore
+|-
+| easy firmware install || the most easy, no need to open the display making the process less risky to damage the display itself as also keeping the original water/rain resistance || need to open the LCD (risky to damage and loose water/rain resistance); very small pads to solder the programming wires || need to open the LCD (risky to damage and loose water/rain resistance)
+|-
+| display resolution and size || 320*480 pixels, 3.2 inches || 64*128 pixels, 1.3 inches || fixed segment symbols
 |-
 | color display || yes || no ||
 |-
