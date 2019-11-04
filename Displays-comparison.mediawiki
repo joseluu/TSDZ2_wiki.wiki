@@ -3,11 +3,11 @@
 {|
 ! ......Feature...... !! ......850C...... !! ......SW102...... !! ......notes......
 |-
-| active firmware development || yes and with room for new features and maintenance || yes and with room for new features and maintenance || no, we hit the memory limit of this display so we do not recommencement this display anymore
+| active firmware development || yes and with room for new features and maintenance || yes and with room for new features and maintenance || 
 |-
-| easy firmware install || the most easy, no need to open the display making the process less risky to damage the display itself as also keeping the original water/rain resistance || need to open the LCD (risky to damage and loose water/rain resistance); very small pads to solder the programming wires || need to open the LCD (risky to damage and loose water/rain resistance)
+| easy firmware install || the most easy, no need to open the display making the process less risky to damage the display itself as also keeping the original water/rain resistance || need to open the LCD (risky to damage and loose water/rain resistance); very small pads to solder the programming wires || 
 |-
-| display resolution and size || 320*480 pixels, 3.2 inches || 64*128 pixels, 1.3 inches || fixed segment symbols
+| display resolution and size || 320*480 pixels, 3.2 inches || 64*128 pixels, 1.3 inches || 
 |-
 | color display || yes || no ||
 |-
@@ -19,7 +19,7 @@
 |-
 | key pad buttons || 3 || 4 || More buttons means easy access/more buttons combinations to access different menus on the display.
 |-
-| Bluetooth || no || yes || With Bluetooth is possible Strava integration and firmware update by wireless.
+| Bluetooth || no || yes || 
 |-
 | firmware update by wireless || no || yes || Once you open the display and flash our bootloader, you then can update the firmware by Bluetooth, using your mobile phone your PC.
 |-
