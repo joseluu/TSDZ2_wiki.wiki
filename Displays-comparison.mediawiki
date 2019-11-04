@@ -21,7 +21,7 @@
 |-
 | Bluetooth || no || yes || With Bluetooth is possible Strava integration and firmware update by wireless.
 |-
-| firmware update by wireless || no || yes || You can update the firmware by Bluetooth, using your mobile phone your PC.
+| firmware update by wireless || no || yes || Once you open the display and flash our bootloader, you then can update the firmware by Bluetooth, using your mobile phone your PC.
 |-
 | IP rating || ?? || IP65 || Somebody, please verify and add water-proofing details and experience here. Thanks.
 |}
