@@ -4,6 +4,8 @@ These notes will help you to install the Flexible Open Source firmware on the TS
 * KT-LCD3 (monochrome segment display)
 
 <u>The recommended display is the Bafang 850C</u> because our firmware can be installed without open it, making the process less risky to damage the display itself as also keeping the original water/rain resistance.<br>
+See [[Displays comparison | here a comparison table to help you decide what may be the best display for you]].
+
 <br>
 '''IMPORTANT NOTES:'''
 * Installing the open source firmware will void your warranty of the TSDZ2 and displays.
