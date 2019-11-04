@@ -21,8 +21,6 @@
 |-
 | Bluetooth || no || yes || With Bluetooth is possible Strava integration and firmware update by wireless.
 |-
-| Strava integration || no || yes || Strava mobile app pairs with SW102 "sensors" using Bluetooth and information as ebike wheel speed pedal, pedal cadence and pedal human power, can be recorded on Strava mobile app.
-|-
 | firmware update by wireless || no || yes || You can update the firmware by Bluetooth, using your mobile phone your PC.
 |-
 | IP rating || ?? || IP65 || Somebody, please verify and add water-proofing details and experience here. Thanks.
