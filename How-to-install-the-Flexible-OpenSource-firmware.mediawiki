@@ -3,7 +3,7 @@ These notes will help you to install the Flexible Open Source firmware on the TS
 * SW102 (64*128 pixels, 1.3 inches black and white LCD, with Bluetooth)
 * KT-LCD3 (monochrome segment display)
 
-The recommended displays are Bafang 850C and SW102 because they have much more memory compared to KT-LCD3 (and because of that they have more features) and flexibility in showing information.<br>
+<u>The recommended display is the Bafang 850C</u> because our firmware can be installed without open it, making the process less risky to damage the display itself as also keeping the original water/rain resistance.<br>
 <br>
 '''IMPORTANT NOTES:'''
 * Installing the open source firmware will void your warranty of the TSDZ2 and displays.
