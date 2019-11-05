@@ -1,4 +1,6 @@
-NOTE: KT-LCD3 display is not recommended anymore because we hit the memory limit of it and so we stopped the development to it. See the 850C and SW102 displays instead.
+<u>The recommended display is the Bafang 850C</u> because our firmware can be installed without open it, making the process less risky to damage the display itself as also keeping the original water/rain resistance.<br>
+
+NOTE: KT-LCD3 display is not recommended anymore because we hit the memory limit of it and so we stopped the development to it.
 
 850C and SW102 are very different displays, please see next table to help you decide what may be the best for you:
 
