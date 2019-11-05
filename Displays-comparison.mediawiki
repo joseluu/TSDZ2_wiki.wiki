@@ -1,6 +1,8 @@
+NOTE: KT-LCD3 display is not recommended anymore because we hit the memory limit of it and so we stopped the development to it. See the 850C and SW102 displays instead.
+
 850C and SW102 are very different displays, please see next table to help you decide what may be the best for you:
 
-{|
+{|so
 ! ......Feature...... !! ......850C...... !! ......SW102...... !! ......notes......
 |-
 | active firmware development || yes and with room for new features and maintenance || yes and with room for new features and maintenance || 
