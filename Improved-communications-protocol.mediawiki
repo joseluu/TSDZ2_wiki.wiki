@@ -1,0 +1,18 @@
+See discussion here: https://github.com/OpenSource-EBike-firmware/TSDZ2-Smart-EBike/issues/125
+
+Motor controller side limitations:
+
+- the memory is VERY limited (we have free only 6K bytes from total of 32 kbytes and there are other important features as full torque sensor calibration to be done and a wish for better high cadence mode). Let´s not forget that original firmware even uses only 16 kbytes of flash memory, that should be the official microcontroller memory amount.
+
+- it is very slow and has no interrupts when it sends data to the display so it hangs waiting for full send. The processing power should mainly be dedicated to the motor control and so keep a good energy efficiency for FOC / battery range
+
+= Needs =
+
+- configurations data will increase more at least 40 bytes for the torque sensor full calibration (10 points for each pedal, 2 bytes for each point) and so they need to be sent at least one at startup and every time they change, with a confirmation the motor controller received it. The motor controller should not start the motor until receive at least once the configurations.
+
+- motor controller firmware version
+
+= Protocol =
+packet + packet type byte + CRC
+a protocol version byte is optional if you just use new packet type #s when the version changes. Alternatively include the protocol version in a packet you send only occasionally. When a display first connects to a motor it will wait until it sees this packet.
+the link is far from saturated, so you can also include a packet length byte in the header which will make it easier to extend packets for new features without having to bump protocol version.
