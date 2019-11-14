@@ -2,7 +2,7 @@ Please follow the next steps to be able to flash the firmware.
 
 __TOC__
 
-'''WARNING:''' There is no way to backup the original bootloader and firmware. Once you erase, booth original bootloader and firmware you will erased forever.
+'''WARNING:''' There is no way to backup the original bootloader and firmware. Once you erase, both original bootloader and firmware you will erased forever.
 
 Download the firmware binary file (Bafang_LCD_850C_firmware-for_bootloader-vxxx) from here: https://github.com/OpenSource-EBike-firmware/Color_LCD/releases
 
