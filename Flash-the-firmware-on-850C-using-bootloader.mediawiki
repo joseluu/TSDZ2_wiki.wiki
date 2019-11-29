@@ -8,7 +8,7 @@ You can follow the guide written Eco Cycles (sorry, Windows software only) for h
 
 If you don't want to buy the original bootloader box from the manufacturer, you can always use any USB<->UART 3.3V, like the cheap ones used on Arduino. Also you will need to power the 850C (with the battery power for instance).
 
-User elfnino wrote on forum about his own DIY bootloader box that you can take as an example:
+User elfnino [[wrote on the forum|https://endless-sphere.com/forums/viewtopic.php?f=30&t=93818&start=3875#p1504093]] about his own DIY bootloader box that you can take as an example:
 
 [[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/raw/master/850C-bootloader_box-1.jpg]]
 
