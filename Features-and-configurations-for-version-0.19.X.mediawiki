@@ -9,19 +9,7 @@ __TOC__
 
 = Bafang 850C: information and configuration =
 
-'''NOTE:''' some 850C displays have a different LCD inside and one of them will make the image flipped, in this case, go to configurations, LCD vertical flip, and change from default to invert. Next time you power up the display, the image should not be flipped anymore.
-
-Please refer to the KT-LCD3 information of the configurations as they follow the same logic.
-
-Note that the street mode is not implemented yet on 850C display.
-
-Keys combinations:<br>
-* on main screen:
-** UP + DOWN buttons click to enter configurations screen. ON/OFF long click to leave.
-** ON/OFF + UP buttons click to enter max power configuration (motor power field will blink). ON/OFF long click to leave.
-** ON/OFF button click + long click to select graph data variable (graph title will blink) and UP or DOWN buttons to choose new graph data variable. ON/OFF long click to leave.
-* on configurations screen:
-** UP or DOWN buttons click to scroll. ON/OFF click to edit field and ON/OFF long click to apply. ON/OFF long click to leave.
+Please see here: [[Features and configurations on 850C display]]
 
 = KT-LCD3: information and configuration =
 <br>
