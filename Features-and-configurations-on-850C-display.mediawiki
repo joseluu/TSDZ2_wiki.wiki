@@ -16,9 +16,10 @@ Note that the street mode is not implemented yet on 850C display.
 * UP and DOWN click to enter configurations screen
 * ON/OFF quick click + long press to select which variable to show on the four numeric fields at center and on the graph.
 ** UP or DOWN click to choose a new variable
+** ON/OFF click to jump to next field
 ** ON/OFF long press to leave
 
-== configurations screen ==
+== Configurations screen ==
 * ON/OFF long press to go back
 * UP or DOWN click to scroll up or down
 * ON/OFF click select and edit item field
