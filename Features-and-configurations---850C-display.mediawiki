@@ -24,4 +24,5 @@ Note that the street mode is not implemented yet on 850C display.
 * ON/OFF click select and edit item field
 ** ON/OFF long press to apply
 
+<br>
 Please refer to the KT-LCD3 information of the configurations as they follow the same logic.
