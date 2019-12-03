@@ -1,6 +1,6 @@
 __TOC__
 
-'''The following only applies to TSDZ2 motor controller firmware version 0.19.X and 850C display firmware 850C_v0.5.0-beta.7'''
+The following only applies to TSDZ2 motor controller firmware version 0.19.X and 850C display firmware 850C_v0.5.0-beta.7.
 
 ''' CAUTION: '''<br>
 * Always use the same firmware version for both the motor controller and LCD unless otherwise specified!
