@@ -51,9 +51,9 @@ Solutions:
 
 === PAS sensor fail ===
 
-If you have no motor power when pedaling, it can be the PAS sensor not working. Please look at the display, at the pedal cadence to see if it is zero or some wrongly values even when you are pedaling.
+If you have no motor power when pedaling, it can be the PAS sensor not working. Please look at the pedal cadence value on the display while pedaling, it should not be zero or wrongly values.
 
-The PAS sensor is the small black piece that is screwed to the motor controller metal case, as seen on the following picture, on bottom right side. The sensor has 2 hall sensor has 4 wires with color black, red, blue and yellow. This hall sensors detect the 20 small magnets that are on the torque sensor out ring and pass in the front on the hall sensors when the torque sensor rotates due to pedal rotation. 
+The PAS sensor is the small black piece that is screwed to the motor controller metal case. It has 2 hall sensors has 4 wires with color black, red, blue and yellow. This hall sensors detect the 20 small magnets that are on the torque sensor out ring and pass in the front on the hall sensors when the torque sensor rotates due to pedal rotation. 
 
 After disassembling TSDZ2 motor controller to inspect the PAS sensor, I saw the following (left side is the sensor failing and on right side is new one):
 
