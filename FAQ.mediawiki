@@ -1,5 +1,37 @@
 __TOC__
 
+= Known issues, how to repair and possible causes =
+
+== Motor slipping, not transferring power to the chain wheel ==
+
+If you find the motor spinning quickly inside but not able to transfer the power properly to the chain wheel, like when for instance you are pedaling at startup with low cadence and start to ear a strange noise, feeling the lacking of motor power on the chain wheel and the motor runs suddenly at very high speeds (check the motor speed on the display), your blue gear is probably damaged.
+
+See here how to install the TSDZ2 gear: https://www.youtube.com/watch?v=CTbDKN2GzNE
+
+Possible causes for damaging the blue gear:
+
+# maybe something blocked the chain wheel (like applying brakes without using brake sensors or the chain left it´s place and blocked the chain wheel)
+# normal wear, that should depends on how much stress you put on the motor
+
+=== Blue gear damaged tooths ===
+
+Solutions:
+# exchange for a new blue gear
+
+=== Blue gear HF1216 bearing slipping ===
+
+Solutions:
+# exchange for a new blue gear
+# use loctite glue to fix the HF1216 bearing: ''I hammered out (very easy) the HF1216 bearing. I then used some loctite glue retaining compound and re-mounted it. After this I've had no slippage.''
+
+HF1216 bearing inside the blue gear:<br>
+[[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/TSDZ2_blue_gear_slipping_0.png]]
+
+HF1216 bearing almost removed from the blue gear:<br>
+[[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/TSDZ2_blue_gear_slipping_1.jpg]]
+
+[[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/TSDZ2_blue_gear_slipping_2.jpg]]
+
 = TSDZ2 different versions =
 
 == Voltage, power, throttle  ==
@@ -49,21 +81,19 @@ A: Yes, see here how to install: [[How to install brake sensors]].
 == Can I use "hidden wire brakes sensor" on TSDZ2 no throttle version? ==
 A: Yes, see here how to install: [[How to install brake sensors]].
 
-= Nylon gear and metal gear =
+= Nylon gear and metal gear =See here how to install the TSDZ2 gear: https://www.youtube.com/watch?v=CTbDKN2GzNE
 Nylon gear at left and metal gear at right:
-
-[[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/blue_nylon_and_brass_gear.png]]
 
 When you buy a TSDZ2 motor, it will come with the nylon gear. The metal gear is available as optional part on the online shops, you can buy it but you will need to install by yourself.
 
 == Should I install the metal gear? ==
-The nylon gear is more weak than the metal gear and many users report that it fails (but this depends on different factors). You can for instance, buy a metal gear and keep it as a spare part that you can use if nylon gear fails.
 
-The metal gear makes the motor a bit more noisy compared to the nylon gear.
+The nylon gear is more weak than the metal gear and many users report that it fails very soon as like on the first 20 kms of ride -- but this is probably faulty of the users, like not using brake sensors and apply brakes while the motor is rotating, etc.
 
-Our OpenSource firmware has a specific feature that is the current ramp and can be configured to a conservative value to help reduce the force on the Nylon gear and so protect it. Also, installing the brake sensors will help protect the nylon gear.
+The metal gear makes the motor a more noisy compared to the nylon gear. In general, users prefer to use the nylon gear to keep the motor noise at a lower possible value, and, using our OpenSource firmware, users are reporting they do not have issues with the nylon gear anymore (but sure, it will fail sometime because it is a wear piece).
+Our OpenSource firmware has a specific feature that is the current ramp, and, it can be configured to a conservative value to help reduce the force on the Nylon gear and so protect it. Also, installing the brake sensors will help protect the nylon gear.
 
-See here how to install the TSDZ2 gear: https://www.youtube.com/watch?v=CTbDKN2GzNE 
+See here how to install the TSDZ2 gear: https://www.youtube.com/watch?v=CTbDKN2GzNE
 
 = Clutch =
 
