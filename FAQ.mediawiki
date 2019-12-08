@@ -32,6 +32,41 @@ HF1216 bearing almost removed from the blue gear:<br>
 
 [[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/TSDZ2_blue_gear_slipping_2.jpg]]
 
+== Pedal slipping, not transferring power to the chain wheel ==
+
+=== Main gear clutch/bearing slipping ===
+
+The sprag clutch is a one way bearing in the tsdz2 ebike torque sensing motor that transfers your pedal torque to the main gear which is attached to the chain ring. After some time, this gear may began slipping/failing. Here is a video from jbalat showing how it happens when sprag clutch is failing: https://www.youtube.com/watch?v=PWlz4xw3pI8
+
+[[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/TSDZ2_main_gear_clutch.jpg]]
+
+Possible causes for damaging the main gear clutch/bearing:
+# no known reasons
+
+Solutions:
+# buy a new main gear: (includes the sprag clutch bearing): You can buy a new main gear, that includes the sprag clutch bearing, [http://www.pswpower.com/ven.php?cargo.2017-2s-mact on PSWPower(about 30 euros)] or in any other shop.
+# Install the new main gear: See this video from jbalat showing how to remove and install the main gear: https://www.youtube.com/watch?v=u-SY0rGMEMo
+
+== No motor power ==
+
+=== PAS sensor fail ===
+
+If you have no motor power when pedaling, it can be the PAS sensor not working. Please look at the display, at the pedal cadence to see if it is zero or some wrongly values even when you are pedaling.
+
+The PAS sensor is the small black piece that is screwed to the motor controller metal case, as seen on the following picture, on bottom right side. The sensor has 2 hall sensor has 4 wires with color black, red, blue and yellow. This hall sensors detect the 20 small magnets that are on the torque sensor out ring and pass in the front on the hall sensors when the torque sensor rotates due to pedal rotation. 
+
+After disassembling TSDZ2 motor controller to inspect the PAS sensor, I saw the following (left side is the sensor failing and on right side is new one):
+
+[[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/TSDZ2_PAS_sensor_fail.jpg]]
+
+Seems the failing sensor was sanded (about 1 millimeter) by the torque sensor part ring where the 20 small magnets are. Why did it happen? Maybe when I previously disassembled and assembled again the torque sensor I did not install a needed washer? Or maybe there is now some looseness of the axle where the torque sensor is due to wear after the many usage I did to the motor?
+
+Solutions:
+# exchange for a new motor controller that should have a working PAS sensor
+# exchange the PAS sensor for a new one:
+
+To repair, I exchanged the PAS sensor to a new one from a broken motor controller I had, by cutting the original 4 color wires of the old one to solder the wires of the new one. This time I put 2 little washers between the PAS sensor and the place it is screwed so it is now far way about 1 millimeter and with this I hope it will not be sanded enough, by the torque sensor, to fail. Other option to repair could be simple exchange for a new motor controller however I would need also to put that 2 little washers under the PAS sensor.
+
 = TSDZ2 different versions =
 
 == Voltage, power, throttle  ==
@@ -94,36 +129,6 @@ The metal gear makes the motor a more noisy compared to the nylon gear. In gener
 Our OpenSource firmware has a specific feature that is the current ramp, and, it can be configured to a conservative value to help reduce the force on the Nylon gear and so protect it. Also, installing the brake sensors will help protect the nylon gear.
 
 See here how to install the TSDZ2 gear: https://www.youtube.com/watch?v=CTbDKN2GzNE
-
-= Clutch =
-
-[[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/TSDZ2_main_gear_clutch.jpg]]
-
-The sprag clutch is a one way bearing in the tsdz2 ebike torque sensing motor that transfers your pedal torque to the main gear which is attached to the chain ring. After some time, this gear may began slipping/failing. Here is a video from jbalat showing how it happens when sprag clutch is failing: https://www.youtube.com/watch?v=PWlz4xw3pI8
-
-== How to repair clutch ==
-
-'''1. Buy a new main gear''' (includes the sprag clutch bearing)<br>
-You can buy a new main gear, that includes the sprag clutch bearing, [http://www.pswpower.com/ven.php?cargo.2017-2s-mact on PSWPower(about 30 euros)] or in any other shop.
-
-'''2. Install the new main gear<br>
-See this video from jbalat showing how to remove and install the main gear: https://www.youtube.com/watch?v=u-SY0rGMEMo
-
-= PAS sensor =
-
-The PAS sensor is the small black piece that is screwed to the motor controller metal case, as seen on the following picture, on bottom right side. The sensor has 2 hall sensor has 4 wires with color black, red, blue and yellow. This hall sensors detect the 20 small magnets that are on the torque sensor out ring and pass in the front on the hall sensors when the torque sensor rotates due to pedal rotation. 
-
-[[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/TSDZ2_motor_controller_without_throttle_wires.jpg]]
-
-== PAS sensor example fail and repair ==
-
-I got the PAS sensor working intermittently and after disassembling TSDZ2 motor controller to inspect, I saw the following (left side is the sensor failing and on right side is new one):
-
-[[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/TSDZ2_PAS_sensor_fail.jpg]]
-
-Seems the failing sensor was sanded (about 1 millimeter) by the torque sensor part ring where the 20 small magnets are. Why did it happen? Maybe when I previously disassembled and assembled again the torque sensor I did not install a needed washer? Or maybe there is now some looseness of the axle where the torque sensor is due to wear after the many usage I did to the motor?
-
-To repair, I exchanged the PAS sensor to a new one from a broken motor controller I had, by cutting the original 4 color wires of the old one to solder the wires of the new one. This time I put 2 little washers between the PAS sensor and the place it is screwed so it is now far way about 1 millimeter and with this I hope it will not be sanded enough, by the torque sensor, to fail. Other option to repair could be simple exchange for a new motor controller however I would need also to put that 2 little washers under the PAS sensor.
 
 = Bearings codes =
 
