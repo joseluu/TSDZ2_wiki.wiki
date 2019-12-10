@@ -30,7 +30,7 @@ Solutions:
 # exchange for a new blue gear
 # exchange the roller clutch by gently removing the old one: this is possible if you can recycle a good one from an old blue gear:
 
-HF1216 bearing almost removed from the blue gear:<br>
+Roller clutch almost removed from the blue gear:<br>
 [[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/TSDZ2_blue_gear_slipping_1.jpg]]
 
 [[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/TSDZ2_blue_gear_slipping_2.jpg]]
