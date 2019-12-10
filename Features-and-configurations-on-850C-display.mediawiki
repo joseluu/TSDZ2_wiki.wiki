@@ -31,14 +31,14 @@ Please refer to the KT-LCD3 information of the configurations as they follow the
 = Configurations =
 == Wheel ==
 {|
-| '''Name''' || '''Description'''
+| '''Name''' || '''Default value''' || '''Description'''
 |-
-| Max speed || Enter speed limit from where the motor will fade out power from.
+| Max speed || 50 || Enter speed limit from where the motor will fade out power from.
 
 Tip: If you setup Street Mode this will effectively be the speed limit when going offroad, i.e. when using the bike on non-public roads.
 <br><br>
 |-
-| Circumference || Enter your wheel circumference so that speed and distance are correctly calculated.
+| Circumference || 2050 || Enter your wheel circumference so that speed and distance are correctly calculated.
 <br><br>
 Tip: Search on Google how to measure the wheel circumference. Below are approximate values for a quick setup. Remember to calibrate with GPS for finer adjustments.
 <br><br>
@@ -54,4 +54,21 @@ Tip: Search on Google how to measure the wheel circumference. Below are approxim
 <br>
 29 inch wheel = 2300 mm
 <br><br>
+|}
+
+== Battery ==
+{|
+| '''Name''' || '''Default value''' || '''Description'''
+|-
+| Max current || 16 ampere || Set maximum allowable current to be pulled from the battery. This value is limited internally by the firmware to the safe value of 18 ampere (no point for you to setup a higher value than 18).
+|-
+| Current ramp || 5 amps per second || Set value after user preference. Higher value corresponds to faster acceleration but also greater forces on the mid drive. Be mindful not to select too fast acceleration.
+|-
+| Low cut-off || 39 volt || The controller will reduce power to stay over this limit! Calculate the limit by multiplying amount of cells in series with the safe cut-off-voltage per cell, which is usually between 2.8 - 3.0 volts. Example: 39.0 volts for: 13 cells in series * 3.0 volts = 39.0 volts.
+<br><br>
+Tip: The standard Samsung cells allow down to 2.75 V but you need some safety margin because not all cells have exactly the same capacity. But setting a too large value you loose range and power. I like to use the value of 29 V for a 36 V battery pack (= 10 cells in series).
+<br><br>
+
+
+
 |}
