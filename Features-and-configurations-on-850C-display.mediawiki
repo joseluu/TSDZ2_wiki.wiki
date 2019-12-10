@@ -90,5 +90,32 @@ Example for 10 amps current, R = U / I, R = 1.2 volts drop / 10 amps, R = 0.120 
 <br><br>
 Tip: Here you can evaluate and test how the set internal resistance of the battery affects the voltage reading.
 <br><br>
+|}
 
+== Battery SOC ==
+{|
+| '''Name''' || '''Default value''' || '''Description'''
+|-
+| Feature || disabled || Enable to show on main screen, top left, battery SOC (State Of Charge). If disabled, will show battery voltage instead.
+|-
+| Show || % full || % full will show 100% when battery is full and 0% wen battery is empty while % used will show the inverse.
+|-
+| Reset at voltage / Reset at || 54.2 || Threshold voltage to reset watt-hour meter: when powering on the display this value is compared to the battery voltage. If it is lower, the battery is expected to be fully charged and the watt-hour meter is reset.
+<br><br>
+Tip: To find a suitable value, fully charge the battery and measure the voltage on the KT-LCD3, use a slightly lower value for the threshold voltage. 
+<br><br>
+Example: my 48 V battery charges up to 54.6 volts, so I set the threshold to 54.2 volts.
+<br><br>
+|-
+| Battery total Wh / Battery total || 0 || Set the total capacity in watt-hours your battery has. 
+<br><br>
+Tip: fully charge the battery and then discharge it completely and use the measured value to input here. 
+<br><br>
+Tip: the capacities stated from suppliers are often too high, expect a value of around 80 % - 90 % of stated value. I use 350 Wh for my 386 Wh battery.
+<br><br>
+Tip: roughly calculate the capacity by multiplying the nominal voltage with the nominal ampere hours. Example: a 48 volt, 14.5 Ah battery has a nominal watt-hour capacity of 696 Wh.
+<br><br>
+|-
+| Used Wh || 0 || This value represents consumed watt-hours since last reset. It is reset automatically when you power on the LCD and the battery is fully charged, i.e. above the set threshold voltage.
+<br><br>
 |}
