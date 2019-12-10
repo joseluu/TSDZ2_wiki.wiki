@@ -27,3 +27,31 @@ Note that the street mode is not implemented yet on 850C display.
 
 <br>
 Please refer to the KT-LCD3 information of the configurations as they follow the same logic.
+
+= Configurations =
+== Wheel ==
+{|
+| '''Name''' || '''Description'''
+|-
+| Max speed || Enter speed limit from where the motor will fade out power from.
+
+Tip: If you setup Street Mode this will effectively be the speed limit when going offroad, i.e. when using the bike on non-public roads.
+<br><br>
+|-
+| Circumference || Enter your wheel circumference so that speed and distance are correctly calculated.
+<br><br>
+Tip: Search on Google how to measure the wheel circumference. Below are approximate values for a quick setup. Remember to calibrate with GPS for finer adjustments.
+<br><br>
+20 inch wheel = 1595 mm
+<br>
+26 inch wheel = 2050 mm
+<br>
+27 inch wheel = 2150 mm
+<br>
+27.5 inch wheel = 2215 mm
+<br>
+28 inch wheel = 2250 mm
+<br>
+29 inch wheel = 2300 mm
+<br><br>
+|}
