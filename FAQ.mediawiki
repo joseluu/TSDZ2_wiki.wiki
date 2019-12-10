@@ -15,17 +15,20 @@ Possible causes for damaging the blue gear:
 
 === Blue gear damaged tooths ===
 
-Solutions:
-# exchange for a new blue gear
-
-=== Blue gear HF1216 bearing slipping ===
+Here we can see the teeth damaged:<br>
+[[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/TSDZ2_blue_gear_broke.jpg]]
 
 Solutions:
 # exchange for a new blue gear
-# use loctite glue to fix the HF1216 bearing: ''I hammered out (very easy) the HF1216 bearing. I then used some loctite glue retaining compound and re-mounted it. After this I've had no slippage.''
 
-HF1216 bearing inside the blue gear:<br>
+=== Blue gear roller clutch slipping ===
+
+The blue gear has a roller clutch made of a HF1216 bearing and a metal splined shell. The roller clutch can be slipping:<br>
 [[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/TSDZ2_blue_gear_slipping_0.png]]
+
+Solutions:
+# exchange for a new blue gear
+# exchange the bearing by gently removing the old one: this is possible if you can recycle a good bearing from an old blue gear:
 
 HF1216 bearing almost removed from the blue gear:<br>
 [[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/TSDZ2_blue_gear_slipping_1.jpg]]
