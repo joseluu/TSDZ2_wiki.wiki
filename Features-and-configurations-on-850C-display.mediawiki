@@ -56,7 +56,6 @@ Tip: Search on Google how to measure the wheel circumference. Below are approxim
 28 inch wheel = 2250 mm
 <br>
 29 inch wheel = 2300 mm
-<br><br>
 |}
 
 == Battery ==
