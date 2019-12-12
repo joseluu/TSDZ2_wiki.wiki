@@ -121,6 +121,7 @@ Tip: roughly calculate the capacity by multiplying the nominal voltage with the 
 |}
 
 == Assist level / Assist ==
+
 Here you can configure how many assist levels you wish to be able to select and also their respective multipliers. The defaults should already work for most situations.
 
 The assist level sets the motor power as a factor of the power the rider is generating on the crankshaft. For instance, if assist level 3 is chosen and configured with a multiplier of 2.0, when the rider is generating a power of 100 watts, the motor power will assist another 200 watts.
@@ -135,5 +136,26 @@ The assist level sets the motor power as a factor of the power the rider is gene
 Example: 0.5 * 200 W (human power) = 100 W assist power. This results in 300 W total power.
 <br>
 |-
-| Level X || x|| The desired multiplier for assist level X.
+| Level X || x || The desired multiplier for assist level X.
+|}
+
+== Walk assist / Walk ==
+
+Here you can enable or disable the walk assist function. And also configure the motor duty cycle in each and every enabled assist level. The defaults should work for most situations.
+
+The walk assist PWM value sets the motor duty cycle. It is an open loop controller. A PWM value of 30 will set the target duty cycle to 30. Maximum settable PWM in the walk assist function is limited to a value of 100.
+
+'''NOTES:'''
+* There are only as many walk assist levels as there are assist levels. This is configured under 3: Assist Levels.
+* Carefully test and set appropriate values.
+* The function is only active in speeds below 8 km/h or around 5 mph.
+
+{|
+| '''Name''' || '''Default value''' || '''Description'''
+|-
+| Enable/disable walk assist function || disabled ||  Enable or disable the walk assist function.
+|-
+| Level 1 || 30 || The fixed PWM value applied to the motor.
+|-
+| Level X || x || The fixed PWM value applied to the motor.
 |}
