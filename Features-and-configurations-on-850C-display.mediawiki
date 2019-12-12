@@ -15,9 +15,12 @@ Note that the street mode is not implemented yet on 850C display.
 * UP or DOWN click to change assist level
 * ON/OFF quick click + long press to enter configurations screen
 * UP and DOWN long press to select which variable to show on the four numeric fields at center and on the graph.
+** ON/OFF long press to leave
 ** UP or DOWN click to choose a new variable
 ** ON/OFF click to jump to next field
-** ON/OFF long press to leave
+*** UP and DOWN long press to select on the graph the X axis scale from 15m, 1h, 4h or automatic 
+*** UP or DOWN click to change X axis scale
+*** ON/OFF long press to leave
 
 == Configurations screen ==
 * ON/OFF long press to go back
