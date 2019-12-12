@@ -71,14 +71,14 @@ Tip: Search on Google how to measure the wheel circumference. Below are approxim
 Tip: The standard Samsung cells allow down to 2.75 V but you need some safety margin because not all cells have exactly the same capacity. But setting a too large value you loose range and power. I like to use the value of 29 V for a 36 V battery pack (= 10 cells in series).
 <br><br>
 |-
-| Num cells || 13 || Set this value so the battery state indicator works properly. This value can be any integer from 7 to 14
+| Num cells || 13 || Set this value so the battery state indicator works properly. This value can be any integer from 7 to 15
 <br><br>
 Example values: 7 for 24 V battery; 10 for 36 V battery; 13 for 48 V battery; 14 for 52 V battery.
 <br><br>
 |-
 | Resistance || 130 milliohms || Set this value so the battery state indicator does not display a lower state of charge when pulling a lot of power from battery and the voltage sags.
 <br><br>
-Explanation: If you set the value to 0, you will see the battery state indicator fluctuating whenever the motor draws current from the battery. This is due to the internal resistance in the battery. The fluctuation will disappear and be filtered out with a correct value.
+Explanation: If you set the value to 0, you will see the battery state indicator fluctuating whenever the motor draws current from the battery (if the indicator is configured to show SOC based on voltage). This is due to the internal resistance in the battery. The fluctuation will disappear and be filtered out with a correct value.
 <br><br>
 How to calculate the battery pack resistance:<br>
 1. Limit the battery current to a known value, e.g. 10 amps<br>
