@@ -4,7 +4,7 @@ This OpenSource firmware adds advanced features and customization that are usual
 See [[Displays comparison | here a comparison table to help you decide what may be the best display for you]].
 
 Pictures of 850C color LCD main screen and configurations screen:<br>
-[[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/Bafang_850C_color_LCD_TSDZ2-wheel_speed-66.jpg]] [[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/Bafang_850C_color_LCD_TSDZ2-configurations-66.jpg]]
+[[https://user-images.githubusercontent.com/147128/70063742-38525980-15e0-11ea-8d0c-d843c89015f9.jpg]] [[https://user-images.githubusercontent.com/147128/70063741-38525980-15e0-11ea-9e75-54862b97fddd.jpg]]
 
 Pictures of SW102 Bluetooth display main screen and configurations screen:<br>
 [[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/SW102-01.jpg]] [[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/SW102-02.jpg]]
