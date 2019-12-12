@@ -1,6 +1,6 @@
 __TOC__
 
-The following only applies to TSDZ2 motor controller firmware version 0.19.X and 850C display firmware 850C_v0.5.0-beta.7.
+The following only applies to TSDZ2 motor controller firmware version 0.19.X and 850C display firmware 850C_v0.5.0-beta.8.
 
 ''' CAUTION: '''<br>
 * Always use the same firmware version for both the motor controller and LCD unless otherwise specified!
@@ -118,4 +118,22 @@ Tip: roughly calculate the capacity by multiplying the nominal voltage with the 
 |-
 | Used Wh || 0 || This value represents consumed watt-hours since last reset. It is reset automatically when you power on the LCD and the battery is fully charged, i.e. above the set threshold voltage.
 <br><br>
+|}
+
+== Assist level / Assist ==
+Here you can configure how many assist levels you wish to be able to select and also their respective multipliers. The defaults should already work for most situations.
+
+The assist level sets the motor power as a factor of the power the rider is generating on the crankshaft. For instance, if assist level 3 is chosen and configured with a multiplier of 2.0, when the rider is generating a power of 100 watts, the motor power will assist another 200 watts.
+
+{|
+| '''Name''' || '''Default value''' || '''Description'''
+|-
+| Number of assist levels / Num levels || 5 ||  Select the desired number of assist levels from a minimum of 1 to a maximum of 9.
+|-
+| Level 1 || 0.5 || The value with which the human pedaling power is multiplied with.
+<br><br>
+Example: 0.5 * 200 W (human power) = 100 W assist power. This results in 300 W total power.
+<br>
+|-
+| Level X || x|| The desired multiplier for assist level X.
 |}
