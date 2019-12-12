@@ -109,7 +109,7 @@ Tip: To find a suitable value, fully charge the battery and measure the voltage 
 Example: my 48 V battery charges up to 54.6 volts, so I set the threshold to 54.2 volts.
 <br><br>
 |-
-| Battery total Wh / Battery total || 0 || Set the total capacity in watt-hours your battery has. 
+| Battery total Wh / Battery total || 500 || Set the total capacity in watt-hours your battery has. 
 <br><br>
 Tip: fully charge the battery and then discharge it completely and use the measured value to input here. 
 <br><br>
