@@ -47,3 +47,17 @@ So this seems to be more or less the same just adding two bytes (2nd and 3rd byt
 |-
 | 4 || payload || xx || including CRC always at the end
 |}
+
+=== Display to motor controller ===
+
+{|
+! Byte number !! Name !! Value !! Notes
+|-
+| 1 || start byte || 0x59 || always the same
+|-
+| 2 || length of frame || xx || all following bytes
+|-
+| 3 || type of frame || xx || 
+|-
+| 4 || payload || xx || including CRC always at the end
+|}
