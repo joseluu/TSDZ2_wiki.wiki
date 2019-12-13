@@ -206,7 +206,7 @@ Enable or disable the throttle or the motor temperature protection function.
 |-
 | Feature || disabled || Disabled means that neither motor temperature limit function nor throttle is enabled. Set to temperature to enable the automatic motor temperature control limit or set to throttle to enable the throttle.  
 <br><br>
-NOTE: Do NOT enable the throttle if you have installed the [[How to install motor temperature sensor|motor temperature sensor]]. If you have the sensor installed you need to either have the motor temperature limit function enabled or everything disabled, i.e. set to either (1) or (0).
+NOTE: Do NOT enable the throttle if you have installed the [[How to install motor temperature sensor|motor temperature sensor]]. If you have the sensor installed you need to either have the motor temperature limit function enabled or everything disabled.
 |-
 | Min limit || 75 || Set the minimum motor temperature at which the power will start to be limited.
 |-
