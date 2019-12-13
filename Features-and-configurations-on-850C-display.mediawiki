@@ -161,3 +161,26 @@ The walk assist PWM value sets the motor duty cycle. It is an open loop controll
 |-
 | Level X || x || The fixed PWM value applied to the motor.
 |}
+
+== Startup BOOST / Start Pwr ==
+
+Here you can enable, disable and configure the BOOST feature. This feature helps from standstills where you might need greater assistance. It gives more power during a set time and then fades the power back to normal assistance. Configure the function after your own likening and preference.
+
+{|
+| '''Name''' || '''Default value''' || '''Description'''
+|-
+| Feature || disabled ||  Enable or disable the startup BOOST function.
+|-
+| Active on || startup || Set to startup to enable startup BOOST feature only when startup and bicycle wheel speed is equal to zero or set to enable to enable BOOST feature every time pedal cadence or torque sensor value are zero.
+|-
+| Limit to max-power || no || Yes to enable BOOST power limit to the maximum battery power value and no to disable.
+|-
+| Duration || 2.0 || Set time limit of BOOST in seconds.
+|-
+| Fade || 3.5 || Set time limit to transition of power from BOOST to regular power.
+|-
+| Level 1 || 4 || Set the BOOST multipler corresponding to assist level 1.
+Tip: See assist levels for more information about multipliers.
+|-
+| Level X || - || Set the BOOST multipler corresponding to assist level X.
+|}
