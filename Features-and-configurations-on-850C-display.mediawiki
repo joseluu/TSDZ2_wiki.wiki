@@ -66,6 +66,7 @@ Tip: Search on Google how to measure the wheel circumference. Below are approxim
 |}
 
 == Battery ==
+
 {|
 | '''Name''' || '''Default value''' || '''Description'''
 |-
@@ -192,7 +193,14 @@ Tip: See assist levels for more information about multipliers.
 | Level X || - || Set the BOOST multipler corresponding to assist level X.
 |}
 
-== Motor temperature / Motor temp == 
+== Motor temperature / Motor temp ==
+
+Enable or disable the throttle or the motor temperature protection function.
+
+'''NOTES:'''
+* The throttle and the motor temperature protection can not be active simultaneously. This is because they use the same hardware ports to operate. 
+* If the motor temperature sensor is installed it is not possible to use the throttle. Do NOT enable throttle if that is the case.
+
 {|
 | '''Name''' || '''Default value''' || '''Description'''
 |-
