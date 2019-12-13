@@ -16,3 +16,34 @@ Motor controller side limitations:
 packet + packet type byte + CRC
 a protocol version byte is optional if you just use new packet type #s when the version changes. Alternatively include the protocol version in a packet you send only occasionally. When a display first connects to a motor it will wait until it sees this packet.
 the link is far from saturated, so you can also include a packet length byte in the header which will make it easier to extend packets for new features without having to bump protocol version.
+
+My suggestion for a more versatile and yet simple protocol:
+1st Start Byte (always the same)
+2nd Lenght Of Frame (all following bytes)
+3rd Type Of Frame
+4th and following Payload (including CRC alway at the end)
+
+With this information it will be possible to:
+
+Low Level functions can receive (and CRC check) those frames just scanning for startbyte & receiving LengthOfFrame bytes.
+Higher Level functions can decode those frames dependent on TypeOfFrame
+Version of motorcontroller/protocol f.i. can be in a special "heartbeat" frame or just put it in the current data stream.
+
+So this seems to be more or less the same just adding two bytes (2nd and 3rd byte).
+
+
+== Schematic ==
+
+=== Motor controller to display ===
+
+{|
+! Byte number !! Name !! Value !! Notes
+|-
+| 1 || start byte || 0x43 || always the same
+|-
+| 2 || length of frame || xx || all following bytes
+|-
+| 3 || type of frame || xx || 
+|-
+| 4 || payload || xx || including CRC always at the end
+|}
