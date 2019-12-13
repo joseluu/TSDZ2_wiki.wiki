@@ -7,10 +7,17 @@ The following only applies to TSDZ2 motor controller firmware version 0.19.X and
 * Before using the mid drive with new firmware, you must correctly configure the options on the display. For instance, you should configure your battery low voltage cut off so as not to over discharge the battery. Do set all other parameters also to ensure proper operation.
 * When installing new firmware, always check that no unwanted functions have become enabled or disabled during the install process.
 
-Note that the street mode is not implemented yet on 850C display.
+Note that the street mode is not implemented yet.<br>
 
 = Keys combinations =
 == Main screen ==
+
+{|
+| 850C display main screen || SW102 display main screen
+|-
+| [[https://user-images.githubusercontent.com/147128/70063742-38525980-15e0-11ea-8d0c-d843c89015f9.jpg]] || [[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/SW102-01.jpg]]
+|}
+
 * ON/OFF long press to turn of
 * UP or DOWN click to change assist level
 * ON/OFF quick click + long press to enter configurations screen
