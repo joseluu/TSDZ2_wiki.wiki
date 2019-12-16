@@ -14,6 +14,33 @@ Motor controller side limitations:
 
 = Protocol =
 
+Display is the master and can send commands to the slave motor controller. Although, the slave sends periodically at every 100ms a package to master. When the slave sends the answer of a command, the next periodically package is not sent but is sent instead the answer package.
+
+== Commands ==
+
+{|
+! ID number<br>(type of the frame) !! Name !! description
+|-
+| 1 || configurations || full configurations stream
+|-
+| 2 || controller firmware version || get the motor controller firmware version
+|}
+
+== Answer ==
+
+{|
+! Answer ID<br>(type of the frame) !! Name !! Notes
+|-
+| 0 || periodically answer || [ 0 ]<br>
+[x] motor controller status<br>
+[xxxx] payload
+|-
+| 1 || configurations || [ 1 ] means the command was received, we should consider all went ok
+|-
+| 2 || controller firmware version || [ 2 ] means the command was received<br>
+[ x ] [ x ] [ x ] version, example 0.5.1.
+|}
+
 == Schematic ==
 
 === Motor controller to display ===
