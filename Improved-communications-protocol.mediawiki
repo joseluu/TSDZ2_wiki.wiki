@@ -67,7 +67,7 @@ When the slave sends the answer of a command, the next periodically package is n
 
 == Schematic ==
 
-=== Motor controller to display ===
+'''Motor controller to display'''
 
 {|
 ! Byte number !! Name !! Value !! Notes
@@ -81,7 +81,7 @@ When the slave sends the answer of a command, the next periodically package is n
 | 4 || payload || xx || including CRC always at the end
 |}
 
-=== Display to motor controller ===
+'''Display to motor controller'''
 
 {|
 ! Byte number !! Name !! Value !! Notes
