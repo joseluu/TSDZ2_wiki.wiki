@@ -22,7 +22,7 @@ When the slave sends the answer of a command, the next periodically package is n
 {|
 ! ID number<br>(type of the frame) !! Name !! description
 |-
-| 0 || periodically command || 
+| 0 || periodically command (sent only as answer to the received periodically answer!)|| 
 |-
 | 1 || configurations || full configurations stream
 |-
@@ -34,7 +34,7 @@ When the slave sends the answer of a command, the next periodically package is n
 {|
 ! Answer ID<br>(type of the frame) !! Name !! Notes
 |-
-| 0 || periodically answer || [ 0 ]<br>
+| 0 || periodically answer (sent automatically by the initiative of the slave!)|| [ 0 ]<br>
 [x] motor controller status (first 8 bits)<br>
 [x] motor controller status (last 8 bits)<br>
 [x] battery voltage 10 bits (first 8 bits)<br>
