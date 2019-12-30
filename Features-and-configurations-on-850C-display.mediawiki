@@ -133,6 +133,23 @@ Tip: roughly calculate the capacity by multiplying the nominal voltage with the 
 <br><br>
 |}
 
+== Torque sensor / Torque sen ==
+{|
+| '''Name''' || '''Default value''' || '''Description'''
+|-
+| Calibration || disabled || Enable the torque sensor full calibration.
+|-
+| Start pedal ground / Pedal ground || left || For the calibration to work, you need to power on the system while keeping the pedals in the vertical position and without touching them or moving the bicycle. One of the pedals must be near the ground, you can select here your preferred pedal.
+|-
+| Left weight 1 / L weight 1 || 0 || Set the first weight value for the left pedal.
+|-
+| Left ADC 1 || 304 || Set the first weight value for the left pedal.
+|-
+| Left weight x / L weight 1 || x || Set the x weight value for the left pedal.
+|-
+| Left ADC x || x || Set the x weight value for the left pedal.
+|}
+
 == Assist level / Assist ==
 
 Here you can configure how many assist levels you wish to be able to select and also their respective multipliers. The defaults should already work for most situations.
