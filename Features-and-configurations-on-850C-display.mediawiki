@@ -1,9 +1,9 @@
 __TOC__
 
-The following only applies to TSDZ2 motor controller firmware version 0.19.X and 850C display firmware 850C_v0.5.0-beta.8.
+The following only applies to TSDZ2 motor controller firmware version 0.50.0 and 850C display firmware 0.6.1.
 
 ''' CAUTION: '''<br>
-* Always use the same firmware version for both the motor controller and LCD unless otherwise specified!
+* Always use the mentioned firmware version for both the TSDZ2 motor controller and display!
 * Before using the mid drive with new firmware, you must correctly configure the options on the display. For instance, you should configure your battery low voltage cut off so as not to over discharge the battery. Do set all other parameters also to ensure proper operation.
 * When installing new firmware, always check that no unwanted functions have become enabled or disabled during the install process.
 
@@ -63,6 +63,9 @@ Tip: Search on Google how to measure the wheel circumference. Below are approxim
 28 inch wheel = 2250 mm
 <br>
 29 inch wheel = 2300 mm
+
+|-
+| Odometer || 0 || This field shows current odometer value. You can also edit the value, like set to 0 to reset the odometer.
 |}
 
 == Battery ==
