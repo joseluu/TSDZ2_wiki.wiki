@@ -20,6 +20,8 @@ Note that the street mode is not implemented yet.<br>
 
 * ON/OFF long press to turn of
 * UP or DOWN click to change assist level
+* UP long press to turn on/off the lights
+* DOWN long press to turn on the walk assist (walk assist is only on while DOWN button is pressed)
 * ON/OFF quick click + long press to enter configurations screen
 * UP and DOWN long press to select which variable to show on the four numeric fields at center and on the graph.
 ** ON/OFF long press to leave
