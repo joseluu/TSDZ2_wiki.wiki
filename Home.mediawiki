@@ -40,12 +40,12 @@ If you prefer to not install our Flexible OpenSource firmware yourself, you can 
 
 '''[[How to install the Flexible OpenSource firmware]]'''.
 
+= TSDZ2 FAQ: Known issues, how to repair and possible causes, etc =
+
+* If you have any questions please read the '''[[FAQ|FAQ]]'''.
+* If you are looking to build the firmware from the source code and/or contribute to the development, please take a look at [[Development]].
+
 = Support and development =
 
 * Join us on the official [https://endless-sphere.com/forums/viewtopic.php?f=28&t=79788 Endless Sphere thread for '''community support''']
 * Join us on the [https://gitter.im/OpenSource-EBike/community Gitter channel for '''development only!!''']
-
-= FAQ and others =
-
-* If you have any questions please read the '''[[FAQ|FAQ]]'''.
-* If you are looking to build the firmware from the source code and/or contribute to the development, please take a look at [[Development]].
