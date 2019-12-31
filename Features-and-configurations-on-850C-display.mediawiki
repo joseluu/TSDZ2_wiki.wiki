@@ -276,8 +276,8 @@ Set expert for the 48 or 36 V brushless motor, high cadence mode. Maybe not good
 |-
 | Clock minutes (850C only) || 0 || See current minutes value or set a different value.
 |-
-| Brightness on (850C only) || 0 || Set display back light brightness when lights are on.
+| Brightness on (850C only) || 100% || Set display back light brightness when lights are on.
 |-
-| Brightness off (850C only) || 0 || Set display back light brightness when lights are off.
+| Brightness off (850C only) || 30% || Set display back light brightness when lights are off.
 |}
 
