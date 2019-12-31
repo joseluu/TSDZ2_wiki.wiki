@@ -232,3 +232,27 @@ NOTE: Do NOT enable the throttle if you have installed the [[How to install moto
 |-
 | Max limit || 85 || Set the maximum motor temperature at which the power will be completely blocked, i.e. no motor assistance.
 |}
+
+== Variables (850C only) ==
+
+This configuration let you configure some options of the possible variables shown on the numeric field and on graph.
+
+Available variables: Speed, Trip distance, Odometer, Cadence, Human power, Battery power, Battery voltage, Battery current, Battery SOC, Motor temperature, Motor speed, Motor pwm dut-cycle, Motor FOC.
+
+{|
+| '''Name''' || '''Default value''' || '''Description'''
+|-
+| Graph auto max min || x || Should graph use an automatic values for max and min or use the following manual values.
+|-
+| Graph max || x || Set the graph max value. Will be set up to when a new value on the graph is lower than this value.
+|-
+| Graph min || x || Set the graph min value. Will be set up to when a new value on the graph is higher than this value.
+|-
+| Thresholds || x || Thresholds will make the graph or numeric field values fade to yellow or red color, depending on the variable value. For instance, as soon motor speed start to approach near his max value, the color will fade first to yellow and then to red.<br>
+You can disable, set to manual or automatic the thresholds.
+|-
+| Max threshold || x || Set the value for manual max threshold, for red color.
+|-
+| Min threshold || x || Set the value for manual max threshold, for yellow color.
+|}
+
