@@ -256,3 +256,14 @@ You can disable, set to manual or automatic the thresholds.
 | Min threshold || x || Set the value for manual max threshold, for yellow color.
 |}
 
+== Various ==
+
+{|
+| '''Name''' || '''Default value''' || '''Description'''
+|-
+| Motor voltage || 48V || Depending on type of motor, set appropriate value so that FOC calculations are correctly executed. The voltage of the battery does not matter, this value should always be set depending on type of motor. Set 48V for 48 V brushless motor (TSDZ2 52 V version has a 48 V brushless motor). Set 36V for 36 V brushless motor.
+Set expert for the 48 or 36 V brushless motor, high cadence mode. Maybe not good for the motor, use at your own risk. Probably only suitable for the 36 V motor.
+|-
+| Motor assist || disable || Enable to get motor assistance once you press the pedals even without rotating them. Recommended to keep disabled if you do not have brake sensors installed.
+|}
+
