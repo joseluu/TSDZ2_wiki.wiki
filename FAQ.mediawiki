@@ -35,6 +35,27 @@ Roller clutch almost removed from the blue gear:<br>
 
 [[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/TSDZ2_blue_gear_slipping_2.jpg]]
 
+=== Broken motor axle ===
+
+[[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/TSDZ2_motor_broken_axle.jpg]]
+
+Possible causes:
+# when installing the electric motor, for instance after doing maintenance, install it but let the motor body/axle slightly bent with reference to the TSDZ2 case where the bearing where the end of shaft connects.
+
+Solutions:
+# install a new motor
+# replace the motor axle from an old motor
+
+Notes from users on forum:<br>
+<br>
+knutselmaaster wrote: Motor shaft failure is often caused by bad alignment.<br>
+If a bearing is not well placed or at a slight angle, or if the axle isn't perfectly straight, this gives a small fluctuation in tangential force causing fatigue in the metal that leads to breakage of the weakest point. This can be caused by a badly made motor part but also by bad mounting.<br>
+If the motor cover (with the bearing in it) isn't 100% "flat mounted", in exactly 90° angle with the axle, or when the center of the bearing isn't perfectly in the center of the axle for example.<br>
+Generally it is noticeable if something like this is happening, the motor vibrates more than it should with the exact frequency of the axle.<br>
+<br>
+andrea_104kg wrote: I broke an engine in a similar way :-( Simply, in one of my 2 tsdz2 the engine did not want to disassemble and I beat it lightly with a hammer. I didn't notice anything but once reassembled, after 1km the engine broke exactly as in your photo.<br>
+I think it is a fragile alloy that does not allow the slightest decline.
+
 == Pedal slipping, not transferring power to the chain wheel ==
 
 === Main gear clutch/bearing slipping ===
