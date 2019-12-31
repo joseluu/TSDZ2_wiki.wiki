@@ -267,3 +267,17 @@ Set expert for the 48 or 36 V brushless motor, high cadence mode. Maybe not good
 | Motor assist || disable || Enable to get motor assistance once you press the pedals even without rotating them. Recommended to keep disabled if you do not have brake sensors installed.
 |}
 
+== Display ==
+
+{|
+| '''Name''' || '''Default value''' || '''Description'''
+|-
+| Clock hours (850C only) || 0 || See current hour value or set a different value.
+|-
+| Clock minutes (850C only) || 0 || See current minutes value or set a different value.
+|-
+| Brightness on (850C only) || 0 || Set display back light brightness when lights are on.
+|-
+| Brightness off (850C only) || 0 || Set display back light brightness when lights are off.
+|}
+
