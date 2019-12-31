@@ -284,5 +284,9 @@ Set expert for the 48 or 36 V brushless motor, high cadence mode. Maybe not good
 The auto power off timer counter is reset when wheel speed or battery current higher than 0, or, if brakes or buttons are active.
 |-
 | Units || SI || Set units to SI or Imperial.
+|-
+| LCD type (850C only) || x || This is read only and is the LCD type on the display and is relevant for developers. Actual options are ILI9481, ST7796 and unknown.
+|-
+| Reset to defaults || no || Set yes to reset all the configurations to default values.
 |}
 
