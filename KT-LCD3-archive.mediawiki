@@ -1,0 +1,9 @@
+KT-LCD3 (monochrome segment display)
+
+[[KT-LCD3|buy KT-LCD3]]
+
+[[How to flash the Flexible OpenSource firmware on KT LCD3|flash KT-LCD3]]
+
+[[Wire KT-LCD3 to TSDZ2|wire KT-LCD3]]
+
+[[Features and configurations for version 0.19.X]]
