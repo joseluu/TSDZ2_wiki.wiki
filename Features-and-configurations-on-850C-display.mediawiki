@@ -292,3 +292,32 @@ The auto power off timer counter is reset when wheel speed or battery current hi
 | Reset to defaults || no || Set yes to reset all the configurations to default values.
 |}
 
+== Technical ==
+
+Here you can see the values of some variables of the system. This can help debug issues on TSDZ2 or help you understand how the system works.
+
+{|
+| '''Name''' || '''Default value''' || '''Description'''
+|-
+| ADC throttle sensor || x || Current value of the input signal from throttle, from 0 to 255.
+|-
+| Throttle sensor || x || Current value of the input signal from throttle, without offset, from 0 to 255.
+|-
+| ADC torque sensor || x || Current value of the input signal from torque sensor, from 0 to 1023.
+|-
+| Pedal side || x || Current side of the pedal the firmware considers. This value depends on correct calibration at startup of the system: the pedals need to be vertical pointing to ground. You can select on Configurations to be left or right pedal to point to ground at startup, based on your preferences. This is needed to the system can know in which pedal are you doing the force with your legs, since the weight is measured differently on each pedal due to the torque sensor.
+|-
+| Weight with offset || x || Weight on the pedals and this value can have an offset representing a no zero value at startup when there are zero weight on pedals.
+|-
+| Weight without offset || x || Same as previous but with offset removed.
+|-
+| Pedal cadence || x || 
+|-
+| PWM duty-cycle || x || This values can fluctuate between 0 and 255 max. Where 0 means 0 battery voltage applied to motor coils while 255 means max battery voltage applied. This value should increase with increase of motor phase current, battery current and/or motor speed.
+|-
+| Motor speed || x || In ERPS (electric rotation per second) units. The motor has 8 pair of magnets inside, meaning each 1 ERPs equal to one RPS (rotation per second).
+|-
+| Motor FOC || x || Angle calculated by FOC algorithm, between 0 and 30. Higher motor phase current and/or higher motor speed, makes this value increase.
+|-
+| Hall sensors || x || Current value of the motor hall sensor. You can rotate very slow the bicycle wheel back backwards to see this value changing and it must always follow the next same sequence and values must be only the next ones: 4, 6, 2, 3, 1, 5.
+|}
