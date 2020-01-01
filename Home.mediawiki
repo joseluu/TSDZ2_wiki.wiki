@@ -9,7 +9,8 @@ Pictures of SW102 Bluetooth display main screen and configurations screen:<br>
 
 The displays show advanced information like battery voltage, rider pedal power in watts, motor temperature, etc. All configuration is available to the user via the display!
 
-See [[Displays comparison | here a comparison table to help you decide what may be the best display for you]].
+See [[Displays comparison | here a comparison table to help you decide what may be the best display for you]].<br>
+NOTE: if you are looking for information of the old display KT-LCD3, see [[KT-LCD3 archive|here]].
 
 This firmware development started on March 2018 by casainho and 6 months after, [https://www.youtube.com/watch?v=IrWn6e8bIuQ Jabalat an experienced user of TSDZ2 and ebikes, did a very positive review on his Youtube channel].
 The development is active and is being done for free by the community of users; some of these developers work professionally developing this type of technology for very well known companies.
