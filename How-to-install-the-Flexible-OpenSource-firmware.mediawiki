@@ -34,6 +34,6 @@ Note: before start, please first read all the steps to find the tools you will n
 # Flash the firmware on the display: [[Flash the firmware on Bafang 850C LCD|flash Bafang 850C]] or [[Flash the firmware on SW102|flash SW102]]
 # Wire display to TSDZ2: [[Wire 850C to TSDZ2|wire 850C]] or [[Wire SW102 to TSDZ2|wire SW102]]
 # [[Flash the firmware on TSDZ2]]
-# [[How to install brake sensors]] (optional but recommended)
+# [[How to install brake sensors]] (optional but highly recommended)
+# [[How to improve motor heat dissipation]] (optional but highly recommended)
 # [[How to install motor temperature sensor]] (optional but recommended)
-# [[How to improve motor heat dissipation]] (optional but recommended)
