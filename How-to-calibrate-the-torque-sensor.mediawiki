@@ -6,24 +6,24 @@ Some torque sensors on TSDZ2 were found to have low sensibility due to a bad cal
 
 =How to verify if my torque sensor is well calibrated=
 
-On LCD, go to configuration menu, advanced data, and look at torque sensor ADC value. With no force applied to pedals, the ADC value should be between 25 and 30 (any high value like 50 or 60 means a bad calibrated torque sensor). Here are values from my well calibrated torque sensor and measures while applying force to pedals and measuring the force using a digital fish scale (note that pedals must be horizontal and you should apply force on vertical):
+On LCD, go to configuration menu, advanced data, and look at torque sensor ADC value. With no force applied to pedals, the ADC value should be between 100 and 120 (any high value like 200 or 240 means a bad calibrated torque sensor). Here are values from my well calibrated torque sensor and measures while applying force to pedals and measuring the force using a digital fish scale (note that pedals must be horizontal and you should apply force on vertical):
 
 {|
 ! force on pedals !! torque sensor ADC value !! notes
 |-
-| 0 kgs || 30 || resting, no force on pedals
+| 0 kgs || 120 || resting, no force on pedals
 |-
-| 5 kgs || 33 || linear variation
+| 5 kgs || 132 || linear variation
 |-
-| 10 kgs || 37 || linear variation 
+| 10 kgs || 149 || linear variation 
 |-
-| 20 kgs || 43 || linear variation
+| 20 kgs || 172 || linear variation
 |-
-| 30 kgs || 49 || linear variation
+| 30 kgs || 197 || linear variation
 |-
-| 40 kgs || 55 || linear variation
+| 40 kgs || 220 || linear variation
 |-
-| 50 kgs || 57 || no linear variation!<br> maybe in future we can explore this and try improve this on firmware
+| 50 kgs || 228 || no linear variation!
 |-
 |}
 
@@ -43,7 +43,7 @@ Steps needed:
 * you will need to adjust the position of the sensor (that black part) and so you will need to loosen the two small screws, as seen on the following picture
 * move slightly the sensor (from right to left and keep it far from the little magnets) part until you read an ADC value of 25 up to 30 (note that a value under 20 means that probably the sensor is not detecting the little magnets, then you need to move it to left side)
 * now tighten the screws but you will see that probably the ADC value will change as the position of the sensor will change - you need to tighten the screws slowly while keep adjusting the sensor position
-* when the screws are finally tighten, you can test the sensor by doing some light force on the top part, like seen on the picture bellow, where I was using a screw driver (but place it on the right side and apply light force that will make that metal parts flex very little to left side). You should see the ADC values increasing and always go the value you calibrated before in the interval of 25 to 30
+* when the screws are finally tighten, you can test the sensor by doing some light force on the top part, like seen on the picture bellow, where I was using a screw driver (but place it on the right side and apply light force that will make that metal parts flex very little to left side). You should see the ADC values increasing and always go the value you calibrated before in the interval of 100 to 120
 * assemble the torque sensor
 ** when assembling the torque sensor, don't forget to install the 3 small springs under the coil, just like they were when you disassembled.
 ** maybe you can put your motor on horizontal so the springs are in place when you use the hammer to force the torque sensor to go to his place. Please do it in very small steps and make sure the coil, springs, wires, etc are in place. It is easy to damage the coil if it is out of the place.
