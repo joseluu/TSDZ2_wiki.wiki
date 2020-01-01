@@ -2,18 +2,20 @@ __TOC__
 
 = Why it is important to calibrate the torque sensor? =
 
-Some torque sensors on TSDZ2 were found to have low sensibility due to a bad calibration. On this case, the torque sensor could only measure up to 10 kgs of force on the pedals (and from that 10 kgs, my leg resting on pedal weights 5 kgs, so the only range left is 5 kgs, which that is tiny) while a good calibrated torque sensor can measure up to 40 kgs, which is 4x more! Why this is important? because if you do like Mountain Biking, when you stop you want a motor strong and fast response, you will put your max force on the pedals and with a calibrated torque sensor you will get 4x more assistance from the motor.
+Some torque sensors on TSDZ2 were found to have low sensitivity / very short kind of linear zone only up to 15 kgs while other up to 45 kgs, as also left pedal having relatively less sensitivity. As comparison, riders can do peaks of 40 or 60 kgs on my pedals without taking my butt from the saddle.<br>
+<br>
+Why this is important? because if you do like Mountain Biking, when you stop you want a motor strong and fast response, you will put your max force on the pedals and with a calibrated torque sensor you will get 4x more assistance from the motor.
 
-Here is my wife bicycle and my bicycle the torque sensors measurements - the torque sensor of my wife TSDZ2 is way better than my torque sensor, here the comparison:
+Here is TSDZ2 1 and TSDZ2 2 the torque sensors measurements - the torque sensor of TSDZ2 2 is way better!!, here the comparison:
 
-My TSDZ2 torque sensor:
+TSDZ2 1 torque sensor:
 [[https://i.postimg.cc/T2Zg4RFH/Screenshot-from-2019-12-28-10-33-41.png]]
 
-My wife TSDZ2 torque sensor:
+TSDZ2 2 torque sensor:
 [[https://i.postimg.cc/jjHXx2gc/Screenshot-from-2019-12-29-19-18-57.png]]
 
 Notes:
-#One torque sensor is kind of linear only up to 15 kgs while other up to 45 kgs. The rate/sensitivity are the same for both on this "linear" zone but clearly mine lacks resolution because this zone is very short. I can do peaks of 40 or 60 kgs on my pedals without taking my but from the saddle.
+#One torque sensor is kind of linear only up to 15 kgs while other up to 45 kgs. The rate/sensitivity are the same for both on this "linear" zone but clearly mine lacks resolution because this zone is very short. I can do peaks of 40 or 60 kgs on my pedals without taking my butt from the saddle.
 #One torque sensor seems to measure the similar values for both left and right pedals while the other does not (the left pedal has lower sensitivity).
 #The one that is worst on 1. is also worst on 2. So, clearly there are torque sensors that are worst than the others.
 
