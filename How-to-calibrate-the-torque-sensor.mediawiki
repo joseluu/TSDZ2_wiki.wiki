@@ -1,35 +1,43 @@
 __TOC__
 
-=Why it is important to calibrate the torque sensor?=
+= Why it is important to calibrate the torque sensor? =
 
 Some torque sensors on TSDZ2 were found to have low sensibility due to a bad calibration. On this case, the torque sensor could only measure up to 10 kgs of force on the pedals (and from that 10 kgs, my leg resting on pedal weights 5 kgs, so the only range left is 5 kgs, which that is tiny) while a good calibrated torque sensor can measure up to 40 kgs, which is 4x more! Why this is important? because if you do like Mountain Biking, when you stop you want a motor strong and fast response, you will put your max force on the pedals and with a calibrated torque sensor you will get 4x more assistance from the motor.
 
-=How to verify if my torque sensor is well calibrated=
+Here is my wife bicycle and my bicycle the torque sensors measurements - the torque sensor of my wife TSDZ2 is way better than my torque sensor, here the comparison:
 
-On LCD, go to configuration menu, advanced data, and look at torque sensor ADC value. With no force applied to pedals, the ADC value should be between 100 and 120 (any high value like 200 or 240 means a bad calibrated torque sensor). Here are values from my well calibrated torque sensor and measures while applying force to pedals and measuring the force using a digital fish scale (note that pedals must be horizontal and you should apply force on vertical):
+My TSDZ2 torque sensor:
+[[https://i.postimg.cc/T2Zg4RFH/Screenshot-from-2019-12-28-10-33-41.png]]
 
-{|
-! force on pedals !! torque sensor ADC value !! notes
-|-
-| 0 kgs || 120 || resting, no force on pedals
-|-
-| 5 kgs || 132 || linear variation
-|-
-| 10 kgs || 149 || linear variation 
-|-
-| 20 kgs || 172 || linear variation
-|-
-| 30 kgs || 197 || linear variation
-|-
-| 40 kgs || 220 || linear variation
-|-
-| 50 kgs || 228 || no linear variation!
-|-
-|}
+My wife TSDZ2 torque sensor:
+[[https://i.postimg.cc/jjHXx2gc/Screenshot-from-2019-12-29-19-18-57.png]]
 
-=How to calibrate your torque sensor=
+Notes:
+#One torque sensor is kind of linear only up to 15 kgs while other up to 45 kgs. The rate/sensitivity are the same for both on this "linear" zone but clearly mine lacks resolution because this zone is very short. I can do peaks of 40 or 60 kgs on my pedals without taking my but from the saddle.
+#One torque sensor seems to measure the similar values for both left and right pedals while the other does not (the left pedal has lower sensitivity).
+#The one that is worst on 1. is also worst on 2. So, clearly there are torque sensors that are worst than the others.
 
-Warning: the calibration involves disassembling part of the TSDZ2 motor and handle the torque sensor. The coils and the wires of the torque sensor are fragile and you must handle them with care (you can always buy a spare torque sensor on online shops like PSWPower).
+= How to calibrate your torque sensor =
+
+* go to Technical configuration menu to see torque sensor ADC value in real time
+* use weights, your own known weight, weight from other members of your family or friends (mainly others with different value), put them on each pedal only (the pedal must be parallel to the ground)
+* take note of each weight value and ADC value
+* choose 8 points, first one with 0 weight value and last one with your weight
+* [https://docs.google.com/spreadsheets/d/1OwM1yURzHkPsrL9uz8oNlX6FHGzw_nr2TolGgUH9oy4/edit?usp=sharing|use a copy of this calc sheet as seen on the next image]. Draw a graph and choose the other 6 points near the knee zone as seen on the graph and not on flat zones. You can extrapolate some points if you don´t have the weights, follow the curve on the graph but try to validate with real measurements:
+
+[[https://i.postimg.cc/T2Zg4RFH/Screenshot-from-2019-12-28-10-33-41.png]]<br>
+
+* go to Torque sensor configuration menu and input the data of each point: weight and ADC value
+
+Torque sensor calibration table:<br>
+[[https://user-images.githubusercontent.com/147128/71526681-e5fb1480-28cf-11ea-977d-ddf80a2db734.jpg]]
+
+Seeing and validating the pedal side as also the weight measured on the pedals:<br>
+[[https://user-images.githubusercontent.com/147128/71526680-e5fb1480-28cf-11ea-854b-c7a2b70390a0.jpg]]
+
+= How to adjust the torque sensor =
+
+'''Warning''': this is optional and is not advice since is a very delicate process and risky because it involves disassembling part of the TSDZ2 motor and handle the torque sensor. The coils and the wires of the torque sensor are fragile and you must handle them with care (you can always buy a spare torque sensor on online shops like PSWPower).
 
 Steps needed:
 * disassembly the torque sensor (follow the [https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki TSDZ2 Repair Manual.pdf file from here])
@@ -41,7 +49,7 @@ Steps needed:
 * connect the torque sensor wire to the motor controller but make sure the TSDZ2 motor is disabled with the brakes are pressed and motor assist at 0
 * turn on TSDZ2 on LCD and go to configuration menu, advanced data, and look at torque sensor ADC value
 * you will need to adjust the position of the sensor (that black part) and so you will need to loosen the two small screws, as seen on the following picture
-* move slightly the sensor (from right to left and keep it far from the little magnets) part until you read an ADC value of 25 up to 30 (note that a value under 20 means that probably the sensor is not detecting the little magnets, then you need to move it to left side)
+* move slightly the sensor (from right to left and keep it far from the little magnets) part until you read an ADC value of 100 up to 120 (note that a value under 100 means that probably the sensor is not detecting the little magnets, then you need to move it to left side)
 * now tighten the screws but you will see that probably the ADC value will change as the position of the sensor will change - you need to tighten the screws slowly while keep adjusting the sensor position
 * when the screws are finally tighten, you can test the sensor by doing some light force on the top part, like seen on the picture bellow, where I was using a screw driver (but place it on the right side and apply light force that will make that metal parts flex very little to left side). You should see the ADC values increasing and always go the value you calibrated before in the interval of 100 to 120
 * assemble the torque sensor
