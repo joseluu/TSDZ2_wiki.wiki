@@ -1,9 +1,8 @@
 These notes will help you to install the Flexible Open Source firmware on the TSDZ2 motor controller and on the following displays:
 * Bafang 850C (320*480 pixels, 3.2 inches color LCD)
 * SW102 (64*128 pixels, 1.3 inches black and white LCD, with Bluetooth)
-* KT-LCD3 (monochrome segment display)
 
-<u>The recommended display is the Bafang 850C</u> because our firmware can be installed without open it, making the process less risky to damage the display itself as also keeping the original water/rain resistance.<br>
+<u>The recommended display is the Bafang 850C</u> because our firmware can be installed without open it, making the process less risky to damage the display itself as also keeping the original water/rain resistance. Also, there is currently an issue on our firmware for SW102 and the available version is not as updated as compared to 850C version.<br>
 See [[Displays comparison | here a comparison table to help you decide what may be the best display for you]].
 
 <br>
@@ -22,7 +21,7 @@ Although this displays signals are compatible with TSDZ2 motor controller, they 
 
 If you are afraid to do the installation by yourself, you can ask at a local ebike shop as they should easily be able to do it, as the technical difficulty is small.
 
-'''[https://www.youtube.com/watch?v=nj8GxKHut3o Jbalat did a series of videos explaining how to install the firmware]''' (please note that some links on the video may be out of date).
+'''[https://www.youtube.com/watch?v=nj8GxKHut3o Jbalat did a series of videos explaining how to install the firmware]''' (please note that this video shows the old display that is not used anymore).
 
 '''NOTES:'''
 * '''Motor configurations:''' TSDZ2 motor configurations found on online shops (36V, 48V, 52V, whichever power in watts, with throttle or without) the motor controller is just the same. The only relevant difference is brushless motor inside, that there are only 2 different: 36V and 48V motor (52V systems use the 48V motor).
@@ -31,9 +30,9 @@ If you are afraid to do the installation by yourself, you can ask at a local ebi
 = Steps for the installation =
 Note: before start, please first read all the steps to find the tools you will need to have.
 
-# Buy the display of your preference: [[Bafang 850C LCD|buy Bafang 850C]], [[SW102|buy SW102]] or [[KT-LCD3|buy KT-LCD3]].
-# Flash the firmware on the display: [[Flash the firmware on Bafang 850C LCD|flash Bafang 850C]], [[Flash the firmware on SW102|flash SW102]] or [[How to flash the Flexible OpenSource firmware on KT LCD3|flash KT-LCD3]]
-# Wire display to TSDZ2: [[Wire 850C to TSDZ2|wire 850C]], [[Wire SW102 to TSDZ2|wire SW102]] or [[Wire KT-LCD3 to TSDZ2|wire KT-LCD3]]
+# Buy the display of your preference: [[Bafang 850C LCD|buy Bafang 850C]] or [[SW102|buy SW102]]
+# Flash the firmware on the display: [[Flash the firmware on Bafang 850C LCD|flash Bafang 850C]] or [[Flash the firmware on SW102|flash SW102]]
+# Wire display to TSDZ2: [[Wire 850C to TSDZ2|wire 850C]] or [[Wire SW102 to TSDZ2|wire SW102]]
 # [[Flash the firmware on TSDZ2]]
 # [[How to install brake sensors]] (optional but recommended)
 # [[How to install motor temperature sensor]] (optional but recommended)
