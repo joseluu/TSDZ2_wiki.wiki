@@ -136,6 +136,11 @@ Tip: roughly calculate the capacity by multiplying the nominal voltage with the 
 |}
 
 == Torque sensor / Torque sen ==
+
+Please follow this guide: [[How to calibrate the torque sensor]]
+
+'''How to use:''' everyime you startup the system, the pedals need to be vertical pointing to ground. You can select on Configurations to be left or right pedal to point to ground at startup, based on your preferences. This is needed done so the system can know in which pedal are you doing the force with your legs, since the weight is measured differently on each pedal due to the torque sensor.
+
 {|
 | '''Name''' || '''Default value''' || '''Description'''
 |-
