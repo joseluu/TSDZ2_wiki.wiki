@@ -164,6 +164,12 @@ See here how to install the TSDZ2 gear: https://www.youtube.com/watch?v=CTbDKN2G
 * Main pedal shaft: left side 6902RS (61902 2RS1) – right side on torque sensor HK 2212 (note: on left side it is beneficial to put two bearings instead of one)
 * Sprag clutch: 30 CSK-P bb30 o CSK30P
 
+= Torque sensor = 
+
+See:
+* [[How TSDZ2 torque sensor works]]
+* [[How to calibrate the torque sensor]]
+
 = Flexible OpenSource firmware =
 
 == Why stock LCDs VLCD5 and XH18 do not work ==
