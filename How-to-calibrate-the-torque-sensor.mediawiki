@@ -25,7 +25,7 @@ Notes:
 * use weights, your own known weight, weight from other members of your family or friends (mainly others with different value), put them on each pedal only (the pedal must be parallel to the ground)
 * take note of each weight value and ADC value
 * choose 8 points, first one with 0 weight value and last one with your weight
-* [https://docs.google.com/spreadsheets/d/1OwM1yURzHkPsrL9uz8oNlX6FHGzw_nr2TolGgUH9oy4/edit?usp=sharing|use a copy of this calc sheet as seen on the next image]. Draw a graph and choose the other 6 points near the knee zone as seen on the graph and not on flat zones. You can extrapolate some points if you don´t have the weights, follow the curve on the graph but try to validate with real measurements:
+* [https://docs.google.com/spreadsheets/d/1OwM1yURzHkPsrL9uz8oNlX6FHGzw_nr2TolGgUH9oy4/edit?usp=sharing|make a copy of this calc sheet as seen on the next image]. Edit the weight and ADC values on the table and the graph will update automatically, choose the other 6 points near the knee zone as seen on the graph and not on flat zones. You can extrapolate some points if you don´t have the weights, follow the curve on the graph but try to validate with real measurements:
 
 [[https://i.postimg.cc/T2Zg4RFH/Screenshot-from-2019-12-28-10-33-41.png]]<br>
 
