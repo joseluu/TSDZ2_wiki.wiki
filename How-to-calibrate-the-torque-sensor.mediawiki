@@ -39,7 +39,7 @@ Seeing and validating the pedal side as also the weight measured on the pedals:<
 
 = How to adjust the torque sensor =
 
-'''Warning''': this is optional and '''is not advised''' since is a very delicate process and risky because it involves disassembling part of the TSDZ2 motor and handle the torque sensor. The coils and the wires of the torque sensor are fragile and you must handle them with care (you can always buy a spare torque sensor on online shops like PSWPower).
+'''Warning''': this is optional and '''is not advised to do''' since is a very delicate process and risky because it involves disassembling part of the TSDZ2 motor and handle the torque sensor. The coils and the wires of the torque sensor are fragile and you must handle them with care (you can always buy a spare torque sensor on online shops like PSWPower).
 
 Steps needed:
 * disassembly the torque sensor (follow the [https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki TSDZ2 Repair Manual.pdf file from here])
