@@ -1,6 +1,6 @@
 __TOC__
 
-The following only applies to TSDZ2 motor controller firmware version 0.50.0 and 850C display firmware 0.6.1. The same information can be used to extrapolate the configurations of SW102 display as they are mostly common.
+The following only applies to TSDZ2 motor controller firmware version 0.51.0 and 850C display firmware 0.6.2. The same information can be used to extrapolate the configurations of SW102 display as they are mostly common.
 
 ''' CAUTION: '''<br>
 * Always use the mentioned firmware version for both the TSDZ2 motor controller and display!
