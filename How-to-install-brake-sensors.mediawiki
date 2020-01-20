@@ -4,6 +4,12 @@ You can buy brake sensors on online shops like BMSBattery or PSWPower, at prices
 
 NOTE: it is really important to make sure the brake sensor installation is complete and fully working before booting the display, otherwise it cannot be properly initialized and the full digit and symbols will be displayed.
 
+= Circuitry =
+
+The brake sensors are to be wired in an [https://endless-sphere.com/forums/viewtopic.php?p=1521439#p1521439 open circuit], where closing the circuit indicates to the controller that a lever has been pulled. This means that you can have one or more brake sensors wired in parallel, and when any given switch is triggered the controller will stop turning the motor. 
+
+If you're upgrading from the VLCD5, the brake sensors have plugs that at first glance appear to have three pins - but only two are actually molded into the plug. You can verify continuity with a multimeter when the lever is pulled.
+
 = Magnetic brake sensors =
 
 [[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/raw/master/magnetic_brake_sensor-01.jpg]]
