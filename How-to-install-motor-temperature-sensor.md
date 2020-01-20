@@ -4,7 +4,7 @@ You can see the installation process in the [JBalat Install Video for 6 Wire con
 
 The firmware shows on LCD3 the motor temperature (this is optional) and can also reduce linearly the motor current while the motor temperature increases (this is optional).
 
-NOTE: to use this motor temperature sensor _you will loose the possibility to use the throttle_. 
+NOTE: to use this motor temperature sensor _you will lose the ability to use the throttle_. 
 
 ## LM35 
 
