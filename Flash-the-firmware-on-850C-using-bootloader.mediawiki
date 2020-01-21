@@ -1,8 +1,8 @@
 Once you buy the 850C display, it should have a bootloader installed from the manufacturer so the firmware can be installed using the connector / wires of the display (no need to open the display and solder wires).
 
-You can download our firmware here: https://github.com/OpenSource-EBike-firmware/Color_LCD/releases
+1. download our most recent firmware here (850C_vx.x.x-bootloader.bin): https://github.com/OpenSource-EBike-firmware/Color_LCD/releases
 
-You can follow the guide written Eco Cycles (sorry, Windows software only) for how to install the firmware: https://www.eco-ebike.com/blogs/eco-cycles-instructionals/850c-tsdz2-open-source-firmware-bootloader-update-tutorial
+2. follow the guide written Eco Cycles (sorry, Windows software only) for how to install the firmware (use version you did download on 1.): https://www.eco-ebike.com/blogs/eco-cycles-instructionals/850c-tsdz2-open-source-firmware-bootloader-update-tutorial
 
 = DIY bootloader box =
 
