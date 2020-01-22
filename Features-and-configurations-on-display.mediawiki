@@ -171,19 +171,22 @@ Please follow this guide: [[How to calibrate the torque sensor]]
 
 == Assist level / Assist ==
 
-Here you can configure how many assist levels you wish to be able to select and also their respective multipliers. The defaults should already work for most situations.
+The firmware applies a motor current (motor torque) based on the pedal human power done by the rider and multiplied by the assist level factor. Please follow the next steps to adapt assist level factors for you:
 
-The assist level sets the motor power as a factor of the power the rider is generating on the crankshaft. For instance, if assist level 3 is chosen and configured with a multiplier of 2.0, when the rider is generating a power of 100 watts, the motor power will assist another 200 watts.
+1. calibrate the torque sensor
+
+2. ride with assist level 0 (motor will be disabled) for some minutes on a flat road and see on the display what is the average value of pedal human power - my average value is 100 watts
+
+3. as it is advised to not exceed 18 amps of motor current on TSDZ2, let's say I want to have a motor current of 12 amps for my average human power of 100 watts, so, the assist level factor should be 0.12 (divide motor current by human power: 12 / 100 = 0.12)
+
+4. you can choose an assist level factor like 0.05 for assist level 0 and increase next one by multiplying 1.33 (each level have +33% motor current from previous one), resulting in the following values: 0.05, 0.07, 0.09, 0.12, etc.
 
 {|
 | '''Name''' || '''Default value''' || '''Description'''
 |-
-| Number of assist levels / Num levels || 5 ||  Select the desired number of assist levels from a minimum of 1 to a maximum of 9.
+| Number of assist levels / Num levels || 9 ||  Select the desired number of assist levels from a minimum of 1 to a maximum of 9.
 |-
-| Level 1 || 0.5 || The value with which the human pedaling power is multiplied with.
-<br><br>
-Example: 0.5 * 200 W (human power) = 100 W assist power. This results in 300 W total power.
-<br>
+| Level 1 || 0.02 || The value with which the human pedal power is multiplied to obtain the motor current value.
 |-
 | Level X || x || The desired multiplier for assist level X.
 |}
