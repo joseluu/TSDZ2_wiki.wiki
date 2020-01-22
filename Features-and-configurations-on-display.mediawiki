@@ -1,8 +1,8 @@
 __TOC__
 
-If your are looking for previous version information: [[Features and configurations on display -- 850C_v0.6.2]].
+If your are looking for previous version information: [[Features and configurations on display -- 850C_v0.6.3]].
 
-The following only applies to TSDZ2 motor controller firmware version 0.52.0 and 850C display firmware 0.6.3. The same information can be used to extrapolate the configurations of SW102 display as they are mostly common.
+The following only applies to TSDZ2 motor controller firmware version 0.53.0 and 850C display firmware 0.6.4. The same information can be used to extrapolate the configurations of SW102 display as they are mostly common.
 
 ''' CAUTION: '''<br>
 * Always use the mentioned firmware version for both the TSDZ2 motor controller and display!
@@ -76,8 +76,6 @@ Tip: Search on Google how to measure the wheel circumference. Below are approxim
 |-
 | Max current || 16 ampere || Set maximum allowable current to be pulled from the battery. This value is limited internally by the firmware to the safe value of 18 ampere (no point for you to setup a higher value than 18).
 |-
-| Current ramp || 5 amps per second || Set value after user preference. Higher value corresponds to faster acceleration but also greater forces on the mid drive. Be mindful not to select too fast acceleration.
-|-
 | Low cut-off || 39 volt || The controller will reduce power to stay over this limit! Calculate the limit by multiplying amount of cells in series with the safe cut-off-voltage per cell, which is usually between 2.8 - 3.0 volts. Example: 39.0 volts for: 13 cells in series * 3.0 volts = 39.0 volts.
 <br><br>
 Tip: The standard Samsung cells allow down to 2.75 V but you need some safety margin because not all cells have exactly the same capacity. But setting a too large value you loose range and power. I like to use the value of 29 V for a 36 V battery pack (= 10 cells in series).
@@ -142,7 +140,11 @@ Tip: roughly calculate the capacity by multiplying the nominal voltage with the 
 | Motor voltage || 48V || Depending on type of motor, set appropriate value so that FOC calculations are correctly executed. The voltage of the battery does not matter, this value should always be set depending on type of motor. Set 48V for 48 V brushless motor (TSDZ2 52 V version has a 48 V brushless motor). Set 36V for 36 V brushless motor.
 Set exp 48V or exp 36V for the 48 or 36 V brushless motor, high cadence mode. Maybe not good for the motor, use at your own risk. Probably only suitable for the 36 V motor.
 |-
-| Max current || 25 || The more current the more torque the motor will do (will also put more stress on internal gears like the blue gear and make the motor heat faster). As example, a value of 10 amps can be used for a kid ebike, to reduce the amount of torque since he is small and light. For an adult, a value of 25 or 30 amps can be used.
+| Max current || 16 || The more current the more torque the motor will do (will also put more stress on internal gears like the blue gear and make the motor heat faster). As example, a value of 8 amps can be used for a kid ebike, to reduce the amount of torque since he is small and light. For an adult, a value of 18 amps can be used.
+|-
+| Current ramp || 5 amps per second || Set value after user preference. Higher value corresponds to faster acceleration but also greater forces on the mid drive. Be mindful not to select too fast acceleration.
+|-
+| Min current ADC step || 1 || - Min current value (in ADC steps) while pedaling, even if not pressing the pedals. This is nice to keep motor engaged and ready even if rotating pedals with minimal force that it is not even detected by the torque sensor.
 |}
 
 == Torque sensor / Torque sen ==
