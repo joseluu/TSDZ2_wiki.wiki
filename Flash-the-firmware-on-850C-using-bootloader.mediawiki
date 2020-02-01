@@ -6,7 +6,7 @@ Once you buy the 850C display, it should have a bootloader installed from the ma
 
 = DIY bootloader box =
 
-If you don't want to buy the original bootloader box from the manufacturer, you can always use any USB<->UART 3.3V, like the cheap ones used on Arduino. Also you will need to power the 850C (with the battery power for instance).
+If you don't want to buy the original bootloader box from the manufacturer, you can always use any USB<->UART 3.3V, like the cheap ones used on Arduino. Also you will need to power the 850C (with the battery power for instance). The power booster is rated to output 35V max, make sure you stay within the 27-35V range (unlike the picture below shows) for the output, or you'll most likely strain the on-board voltage regulator for the USB-TTL module and irreversibly damage it.
 
 User elfnino [[wrote on the forum|https://endless-sphere.com/forums/viewtopic.php?f=30&t=93818&start=3875#p1504093]] about his own DIY bootloader box that you can take as an example:
 
