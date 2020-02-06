@@ -20,7 +20,7 @@ You can find on online shops that sell this sensors as "BAFANG Hydraulic Brake S
 
 '''Connections between brake sensor and TSDZ2 LCD cable:'''
 {|
-| '''Brake sensor''' || '''[[Wire-KT-LCD3-to-TSDZ2|TSDZ2 controller wire function]]'''
+| '''Brake sensor''' || '''TSDZ2 controller wire function'''
 |-
 | color 1 || GND ground
 |-
@@ -43,7 +43,7 @@ This type of brake sensors come with 2 wires and they act like a mechanical swit
 
 '''Connections between brake sensor and TSDZ2 LCD cable:'''
 {|
-| '''Brake sensor''' || '''[[Wire-KT-LCD3-to-TSDZ2|TSDZ2 controller wire function]]'''
+| '''Brake sensor''' || '''TSDZ2 controller wire function'''
 |-
 | color 1 || GND ground
 |-
