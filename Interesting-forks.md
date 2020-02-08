@@ -2,4 +2,4 @@ Here developers can introduce their forks and their main motivation!
 
 [casainho:](https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki) Casainho, the founder of the flexible OpenSource firmware for TSDZ2, developed the firmware to be used with modern displays, yet the popular and cheap ones, (big color or smaller ones with Bluetooth and integration with Strava) so the user can have advanced features and customization that are usually only available on expensive motors from big brands. This displays can be bought ready to use or in alternative the users can install the firmware by themselves. 
 
-[Demion:](https://github.com/Demion/TSDZ2-Smart-EBike/tree/vlcd_v0.19.0) Using the TSDZ2 open firmware with the original Tongsheng displays. No need to buy, solder and flash extra displays, comfortable graphical user interface for use with Windows-laptop will be available soon.
+[mbrusa:](https://github.com/stancecoke/TSDZ2-Smart-EBike) Using the TSDZ2 open firmware v0.20 (buba version) with the original Tongsheng displays. No need to buy, solder and flash extra displays, Comfortable graphical user interface for use with Windows-laptop .
