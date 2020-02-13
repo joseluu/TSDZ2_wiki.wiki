@@ -103,7 +103,7 @@ For the TSDZ2 motor versions found on online shops (36V, 48V, 52V, whichever pow
 
 Other difference is the throttle or no throttle version, because with no throttle version there are no throttle wires available to connect it (also, if you plan to install the motor temperature sensor, a throttle version will make your life easier during on the installation).
 
-All motor versions are ready for you to use the brake sensors, you can always buy ebike standard brake sensors and wiring them by yourself.
+All motor versions are ready for you to use the brake sensors, you can always buy ebike standard brake sensors and wiring them by yourself. Do note that the OSF [has an option to not engage the motor if it can't sense pedal rotation](https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/wiki/Features-and-configurations-on-display#various). That means you can be stopped, have your foot pushing down on the pedal, and the brakes engaged without the motor engaging. This is not something that's possible with the stock firmware without brake sensors.
 
 With our flexible OpenSource firmware, you will able to make any TSDZ2 motor version working with any battery voltage from 24V up to 52V (7S up to 14S battery cells in series). Yes, the motor works well with 24V and there is a report of an user doing that because he wanted to use a very small battery pack. Please note that the brushless motor inside will work at the rated RPM and hence at the regular pedal cadence, if the battery voltage is near the motor voltage, for instance, choose a 36V battery for a 36V brushless motor and a 48V or 52V battery for the 48V brushless motor.
 
