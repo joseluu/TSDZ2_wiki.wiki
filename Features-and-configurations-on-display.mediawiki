@@ -14,15 +14,15 @@ Note that the street mode is not implemented yet.<br>
 = Keys combinations =
 == Main screen ==
 
+NOTE:
+* On 850C, you can change the information/variable shown on the graph as also on the four numeric fields
+* On SW102, you can change the information/variable shown on the numeric fields, on the second screen
+
 {|
 | 850C display main screen || SW102 display main screen
 |-
 | [[https://user-images.githubusercontent.com/147128/70063742-38525980-15e0-11ea-8d0c-d843c89015f9.jpg]] || [[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/SW102-01.jpg]]
 |}
-
-NOTE:
-* On 850C, you can change the information/variable shown on the graph as also on the four numeric fields
-* On SW102, you can change the information/variable shown on the numeric fields, on the second screen
 
 * ON/OFF long press to turn off
 * UP or DOWN click to change assist level
