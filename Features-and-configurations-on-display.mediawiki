@@ -2,7 +2,7 @@ __TOC__
 
 If your are looking for previous version information: [[Features and configurations on display -- 850C_v0.6.3]].
 
-The following only applies to TSDZ2 motor controller firmware version 0.53.0 and 850C display firmware 0.6.4. The same information can be used to extrapolate the configurations of SW102 display as they are mostly common.
+The following only applies to TSDZ2 motor controller firmware version 0.54.0, 850C display firmware 0.6.5 and SW102 display firmware 0.6.6.
 
 ''' CAUTION: '''<br>
 * Always use the mentioned firmware version for both the TSDZ2 motor controller and display!
@@ -20,7 +20,11 @@ Note that the street mode is not implemented yet.<br>
 | [[https://user-images.githubusercontent.com/147128/70063742-38525980-15e0-11ea-8d0c-d843c89015f9.jpg]] || [[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/SW102-01.jpg]]
 |}
 
-* ON/OFF long press to turn of
+NOTE:
+* On 850C, you can change the information/variable shown on the graph as also on the four numeric fields
+* On SW102, you can change the information/variable shown on the numeric fields, on the second screen
+
+* ON/OFF long press to turn off
 * UP or DOWN click to change assist level
 * UP long press to turn on/off the lights
 * DOWN long press to turn on the walk assist (walk assist is only on while DOWN button is pressed)
