@@ -45,9 +45,6 @@ NOTE:
 * 850C: ON/OFF click select and edit item field; SW102: menu click
 * 850C: ON/OFF long press to apply; SW102: menu click
 
-<br>
-Please refer to the KT-LCD3 information of the configurations as they follow the same logic.
-
 = Configurations =
 == Wheel ==
 {|
