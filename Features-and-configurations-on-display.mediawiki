@@ -24,24 +24,26 @@ NOTE:
 | [[https://user-images.githubusercontent.com/147128/70063742-38525980-15e0-11ea-8d0c-d843c89015f9.jpg]] || [[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/SW102-01.jpg]]
 |}
 
-* ON/OFF long press to turn off
-* UP or DOWN click to change assist level
-* UP long press to turn on/off the lights
-* DOWN long press to turn on the walk assist (walk assist is only on while DOWN button is pressed)
-* ON/OFF quick click + long press to enter configurations screen
-* UP and DOWN long press to select which variable to show on the four numeric fields at center and on the graph.
+* Turn on/off: ON/OFF long press
+* Change assist level: UP or DOWN click
+* Turn on/off the lights: UP long press
+* Walk assist: DOWN long press (walk assist is only enabled while DOWN button is pressed)
+* Alternate main screen (SW102 only): ON/OFF click
+* Enter configurations screen: ON/OFF quick click + long press
+* Change variable on numeric fields or graph (SW102 has no graph and numeric fields can only be customized on the second main screen)
+* UP and DOWN long press to select the variable
 ** ON/OFF long press to leave
 ** UP or DOWN click to choose a new variable
 ** ON/OFF click to jump to next field
-*** UP and DOWN long press to select on the graph the X axis scale from 15m, 1h, 4h or automatic 
-*** UP or DOWN click to change X axis scale
-*** ON/OFF long press to leave
+** (850C only) UP and DOWN long press to select on the graph the X axis scale from 15m, 1h, 4h or automatic 
+** (850C only) UP or DOWN click to change X axis scale
+** (850C only) ON/OFF long press to leave
 
 == Configurations screen ==
 * ON/OFF long press to go back
 * UP or DOWN click to scroll up or down
-* ON/OFF click select and edit item field
-** ON/OFF long press to apply
+* 850C: ON/OFF click select and edit item field; SW102: menu click
+* 850C: ON/OFF long press to apply; SW102: menu click
 
 <br>
 Please refer to the KT-LCD3 information of the configurations as they follow the same logic.
