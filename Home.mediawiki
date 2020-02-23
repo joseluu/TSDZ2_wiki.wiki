@@ -1,4 +1,4 @@
-= About the TSDZ2 Flexible OpenSource firmware/embedded software =
+= About the TSDZ2 Flexible OpenSource firmware =
 This OpenSource firmware adds advanced features and customization that are usually only available on expensive motors from big brands. The motor is driven more efficiently making it stronger and uses less battery energy, as also it is very responsive and fells soft. It also allows the use more advanced displays like the 850C color display and SW102 Bluetooth display.
 
 Pictures of 850C color display main screen and configurations screen:<br>
