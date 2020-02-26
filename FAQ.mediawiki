@@ -13,6 +13,11 @@ Possible causes for damaging the blue gear:
 # maybe something blocked the chain wheel (like applying brakes without using brake sensors or the chain left it´s place and blocked the chain wheel)
 # normal wear, that should depends on how much stress you put on the motor
 
+Some notes from users:
+# skestans wrote: In my opinion, the blue gear is a feature. I'd much rather have the blue gear fail with the nylon chewed through if anything happens and only have to replace that part (25$ straight from China, shipped) than having to replace much more expensive parts in the motor instead. The blue gear is an intentional point of failure and I like it that way. Same as a fuse, cheaper to swap the fuse than whatever it protected which is why you don't replace fuses with a nail (well, that and fire hazard)
+
+# casainho wrote: I replaced maybe 10 blue gears up to now on the 4 ebikes I have and ALWAYS it failed after I brake with motor running (and I had no brake sensors installed on that time) or recently when the chain suddenly blocked the chainring - something would brake on that situations if not the blue gear. Yes, I am also buying the Blue gear for 20 euros on Aliexpress straight to my door, the only thing is that it takes some time and hand dirty to replace it inside the motor :-)
+
 === Blue gear damaged tooths ===
 
 Here we can see the teeth damaged:<br>
@@ -28,6 +33,7 @@ The blue gear has a roller clutch made of a HF1216 bearing and a metal splined s
 
 Solutions:
 # exchange for a new blue gear
+# oil the roller clutch with something like the spray oil WD40, sometimes this fixes this issue
 # exchange the roller clutch by gently removing the old one: this is possible if you can recycle a good one from an old blue gear:
 
 Roller clutch almost removed from the blue gear:<br>
