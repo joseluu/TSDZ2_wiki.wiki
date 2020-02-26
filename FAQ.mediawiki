@@ -99,6 +99,17 @@ Solutions:
 
 To repair, I exchanged the PAS sensor to a new one from a broken motor controller I had, by cutting the original 4 color wires of the old one to solder the wires of the new one. This time I put 2 little washers between the PAS sensor and the place it is screwed so it is now far way about 1 millimeter and with this I hope it will not be sanded enough, by the torque sensor, to fail. Other option to repair could be simple exchange for a new motor controller however I would need also to put that 2 little washers under the PAS sensor.
 
+= Max speed =
+
+Casainho user says this: I go relatively easy to 45 km/h on flat roads in my city and to 50 km/h on slight descents, but, with me pedaling and giving about 150W myself. This is in the following conditions:
+# I weight 105 kgs
+# my ebike has relatively large tires and rear panniers, as shown on the following picture
+# I have a 52V battery and 48V TSDZ2 motor
+# I configure the battery max current to 18 amps and I have the motor temperature sensor installed
+# I have a chain ring of 50 teeth and 11T at rear, with 27.5 inches wheels
+
+[[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/casainho-ebike-2020.02.jpg]]
+
 = TSDZ2 different versions =
 
 == Voltage, power, throttle  ==
