@@ -1,8 +1,8 @@
 __TOC__
 
-If your are looking for previous version information: [[Features and configurations on display -- 850C_v0.6.3]].
+If your are looking for previous version information: [[Features and configurations on display -- 850C_v0.6.6]].
 
-The following only applies to TSDZ2 motor controller firmware version 0.54.0, 850C display firmware 0.6.5 and SW102 display firmware 0.6.6.
+The following only applies to TSDZ2 motor controller firmware version 0.55.0, 850C display firmware 0.6.7 and SW102 display firmware 0.6.7.
 
 ''' CAUTION: '''<br>
 * Always use the mentioned firmware version for both the TSDZ2 motor controller and display!
@@ -17,6 +17,7 @@ Note that the street mode is not implemented yet.<br>
 NOTE:
 * On 850C, you can change the information/variable shown on the graph as also on the four numeric fields
 * On SW102, you can change the information/variable shown on the numeric fields, on the second screen
+* Both displays have 3 different main screens and each one have his own customized numeric fields and 850C has also his own customized graph on each main screen.
 
 {|
 | 850C display main screen || SW102 display main screen
@@ -28,9 +29,9 @@ NOTE:
 * Change assist level: UP or DOWN click
 * Turn on/off the lights: UP long press
 * Walk assist: DOWN long press (walk assist is only enabled while DOWN button is pressed)
-* Alternate main screen (SW102 only): ON/OFF click
-* Enter configurations screen: ON/OFF quick click + long press
-* Change variable on numeric fields or graph (SW102 has no graph and numeric fields can only be customized on the second main screen)
+* Alternate main screen: ON/OFF click
+* Enter configurations screen: ON/OFF and UP and DOWN, long press
+* Change variable on numeric fields or graph
 * UP and DOWN long press to select the variable
 ** ON/OFF long press to leave
 ** UP or DOWN click to choose a new variable
