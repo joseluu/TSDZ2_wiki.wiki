@@ -7,9 +7,6 @@ This OpenSource firmware adds advanced features and customization that are usual
 [https://www.youtube.com/watch?v=q0N5W3Fgyjk Click here to see a video showing SW102]:<br>
 [[http://i3.ytimg.com/vi/q0N5W3Fgyjk/hqdefault.jpg]]
 
-Pictures of SW102 Bluetooth display main screen and configurations screen:<br>
-[[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/SW102-01.jpg]] [[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/SW102-02.jpg]]
-
 The displays show advanced information like battery voltage, rider pedal power in watts, motor temperature, etc. All configuration is available to the user via the display!
 
 See [[Displays comparison | here a comparison table to help you decide what may be the best display for you]].<br>
