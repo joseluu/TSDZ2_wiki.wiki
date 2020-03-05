@@ -1,8 +1,8 @@
 = About the TSDZ2 Flexible OpenSource firmware =
 This OpenSource firmware adds advanced features and customization that are usually only available on expensive motors from big brands. The motor is driven more efficiently making it stronger and uses less battery energy, as also it is very responsive and fells soft. It also allows the use more advanced displays like the 850C color display and SW102 Bluetooth display.
 
-Pictures of 850C color display main screen and configurations screen:<br>
-[[https://user-images.githubusercontent.com/147128/70063742-38525980-15e0-11ea-8d0c-d843c89015f9.jpg]] [[https://user-images.githubusercontent.com/147128/70063741-38525980-15e0-11ea-9e75-54862b97fddd.jpg]]
+[https://www.youtube.com/watch?v=q0N5W3Fgyjk Click here to see a video showing SW102]:<br>
+[[http://i3.ytimg.com/vi/q0N5W3Fgyjk/hqdefault.jpg]]
 
 Pictures of SW102 Bluetooth display main screen and configurations screen:<br>
 [[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/SW102-01.jpg]] [[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/SW102-02.jpg]]
