@@ -63,7 +63,7 @@ There are a few variables that can be selected to be shown on the customized num
 | human power || Pedal human power. This is calculated using the following formulas:<br>
 # torque sensor signal is linearized and the output ADC values are converted to weight is kgs
 # pedal torque in Nm is calculated as: <nowiki>pedal torque =  weight Kgs on pedals * 9.81 (gravity) * 0.17 (0.17  is the arm cranks size)</nowiki>
-# pedal power in watts is calculated as: pedal power = (pedal torque * pedal cadence * 2 * pi) / (60 * 10)
+# pedal power in watts is calculated as: pedal power = (pedal torque * pedal cadence * 2 * pi) / 60
 |-
 | motor power || This value is calculated by multiplying the battery current to the battery voltage.
 |-
