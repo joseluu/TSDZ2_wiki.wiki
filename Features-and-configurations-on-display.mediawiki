@@ -51,8 +51,6 @@ NOTE: Both displays have 3 different main screens and each one have his own cust
 | '''Name''' || '''Default value''' || '''Description'''
 |-
 | Max speed || 50 || Enter speed limit from where the motor will fade out power from.
-
-Tip: If you setup Street Mode this will effectively be the speed limit when going offroad, i.e. when using the bike on non-publAlternate main screen: ON/OFFic roads.
 <br><br>
 |-
 | Circumference || 2050 || Enter your wheel circumference so that speed and distance are correctly calculated.
@@ -77,37 +75,31 @@ Tip: Search on Google how to measure the wheel circumference. Below are approxim
 {|
 | '''Name''' || '''Default value''' || '''Description'''
 |-
-| Max current || 16 ampere || Set maximum allowable current to be pulled from the battery. This value is limited internally by the firmware to the safe value of 18 ampere (no point for you to setup a higher value than 18).
+| Max current || 16 ampere || Set maximum allowable current to be pulled from the battery - this value is a technical characteristic of your battery, you need to find it on your battery user manual or ask to the manufacturer. Also the TSDZ2 has his own limit of the max current it can pull from the battery that is 18 amps so the TSDZ2 firmware limits to this value (no point for you to setup a higher value than 18).
 |-
-| Low cut-off || 39 volt || The controller will reduce power to stay over this limit! Calculate the limit by multiplying amount of cells in series with the safe cut-off-voltage per cell, which is usually between 2.8 - 3.0 volts. Example: 39.0 volts for: 13 cells in series * 3.0 volts = 39.0 volts.
+| Low cut-off || 42 volts || The controller will reduce power to stay over this limit!<br><br>
+NOTE that is saffer and so highly suggested that your battery pack have BMS to protect against battery deep discharging, short circuit, etc and this way to avoid possible explosions of the battery pack.
 <br><br>
-Tip: The standard Samsung cells allow down to 2.75 V but you need some safety margin because not all cells have exactly the same capacity. But setting a too large value you loose range and power. I like to use the value of 29 V for a 36 V battery pack (= 10 cells in series).
+Calculate the Low cut-off limit by multiplying amount of cells in series with the safe cut-off-voltage per cell, which is usually between 2.8 - 3.0 volts. Example: 42.0 volts for: 14 cells in series * 3.0 volts = 42.0 volts.
 <br><br>
+Note that by setting a to high Low cut-off limit you will make less deep discharging cycles of your battery meaning the battery life will be increased AND you will then have less power available to use and so less range.
 |-
-| Num cells || 13 || Set this value so the battery state indicator works properly. This value can be any integer from 7 to 15
+| Num cells || 13 || This value can be any integer from 7 to 15.
 <br><br>
 Example values: 7 for 24 V battery; 10 for 36 V battery; 13 for 48 V battery; 14 for 52 V battery.
 <br><br>
 |-
-| Resistance || 130 milliohms || The battery SOC (State Of charge) indicator use the battery resistance  
-Set this value so the battery SOC state of charge indicator considers the ba
-<br><br>
-Explanation: If you set the value to 0, you will see the battery state indicator fluctuating whenever the motor draws current from the battery (if the indicator is configured to show SOC based on voltage). This is due to the internal resistance in the battery. The fluctuation will disappear and be filtered out with a correct value.
-<br><br>
+| Resistance || 300 milliohms || The battery SOC (State Of charge) indicator use the battery resistance to consider the power loss inside the battery resistance and also the resistance on the cables.<br>
+<br>
+<nowiki>Example of power loss: assuming the TSDZ2 is pulling 15 amps from the battery and that my battery of 350 Wh (watt / hour) has an internal resistance of 300 milliohms, P = R * I * I = 0.3 * 15 * 15 = 67.5 watts. As we can see, this power loss is equal to 19% of my battery Wh value!!</nowiki><br>
+<br>
 How to calculate the battery pack resistance:<br>
-1. Limit the battery current to a known value, e.g. 10 amps<br>
-2. Read the voltage drop when motor is pulling the 10 amps<br>
-3. Calculate the resistance value
-<br><br>
-Example for 10 amps current, R = U / I, R = 1.2 volts drop / 10 amps, R = 0.120 = 120 milliohms.
-<br><br>
+* look at the next configuration field "Voltage" when the motor is stopped (when battery current is zero) and keep it in your memory
+* now ride and make the motor pull near the max battery power / current
+* after 2 or 3 seconds at near the max battery power / current, look again at the voltage - the voltage must be near equal as when the battery current is zero. If this voltage is lower, then you need to increase the battery resistance and if this voltage is higher, then you need to decrease the battery resistance.
 |-
-| Voltage || - || Measured and continuously updated battery voltage State Of Charge (SOC). This value is filtered using the battery pack resistance. 
-<br><br>
-Tip: Here you can evaluate and test how the set internal resistance of the battery affects the voltage reading.
-<br><br>
+| Voltage || - || Real time battery voltage value that is filtered using the battery pack resistance. 
 |}
-
 == Battery SOC ==
 {|
 | '''Name''' || '''Default value''' || '''Description'''
