@@ -104,27 +104,25 @@ How to calculate the battery pack resistance:<br>
 {|
 | '''Name''' || '''Default value''' || '''Description'''
 |-
-| Feature || disabled || Enable to show on main screen, top left, battery SOC (State Of Charge). If disabled, will show battery voltage instead.
+| Text || SOC % || "SOC %" to show on the main screen, near the battery symbol, the value of SOC in percentage. "Volts" to show the battery voltage and "disable" to show nothing'
 |-
-| Show || % full || % full will show 100% when battery is full and 0% wen battery is empty while % used will show the inverse.
-|-
-| Reset at voltage / Reset at || 54.2 || Threshold voltage to reset watt-hour meter: when powering on the display this value is compared to the battery voltage. If it is lower, the battery is expected to be fully charged and the watt-hour meter is reset.
+| Reset at voltage / Reset at || 58.5 || Threshold voltage to reset the SOC watt-hour meter: when powering on the display this value is compared to the battery voltage. If the battery voltage is higher, then the battery is expected to be fully charged and the SOC watt-hour meter is reset, effectively resetting the SOC to 100%.
 <br><br>
-Tip: To find a suitable value, fully charge the battery and measure the voltage on the KT-LCD3, use a slightly lower value for the threshold voltage. 
+Tip: To find a suitable value, fully charge the battery and measure the voltage on the display, use a slightly lower value for the threshold voltage. 
 <br><br>
-Example: my 48 V battery charges up to 54.6 volts, so I set the threshold to 54.2 volts.
+Example: my 52V battery charges up to 58.8 volts, so I set the threshold to 58.5 volts.
 <br><br>
 |-
 | Battery total Wh / Battery total || 500 || Set the total capacity in watt-hours your battery has. 
 <br><br>
-Tip: fully charge the battery and then discharge it completely and use the measured value to input here. 
+Tip: fully charge the battery and then discharge it completely and use the measured value to input here. NOTE that you also need first to setup the correct value of your battery internal resistance as also the low cut-off voltage.
 <br><br>
 Tip: the capacities stated from suppliers are often too high, expect a value of around 80 % - 90 % of stated value. I use 350 Wh for my 386 Wh battery.
 <br><br>
-Tip: roughly calculate the capacity by multiplying the nominal voltage with the nominal ampere hours. Example: a 48 volt, 14.5 Ah battery has a nominal watt-hour capacity of 696 Wh.
+Tip: roughly calculate the capacity by multiplying the nominal voltage with the nominal ampere hours. Example: a 52 volt, 7 Ah battery has a nominal watt-hour capacity of 364 Wh.
 <br><br>
 |-
-| Used Wh || 0 || This value represents consumed watt-hours since last reset. It is reset automatically when you power on the LCD and the battery is fully charged, i.e. above the set threshold voltage.
+| Used Wh || 0 || This value shows the SOC watt-hour meter value. You can change this value if you need, like in the event that the battery was not fully charged and this value is not accurate anymore.
 <br><br>
 |}
 
