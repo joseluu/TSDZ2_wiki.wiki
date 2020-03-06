@@ -91,7 +91,7 @@ Example values: 7 for 24 V battery; 10 for 36 V battery; 13 for 48 V battery; 14
 |-
 | Resistance || 300 milliohms || The battery SOC (State Of charge) indicator use the battery resistance to consider the power loss inside the battery resistance and also the resistance on the cables.<br>
 <br>
-<nowiki>Example of power loss: assuming the TSDZ2 is pulling 15 amps from the battery and that my battery of 350 Wh (watt / hour) has an internal resistance of 300 milliohms, P = R * I * I = 0.3 * 15 * 15 = 67.5 watts. As we can see, this power loss is equal to 19% of my battery Wh value!!</nowiki><br>
+<nowiki>Example of power loss: assuming the TSDZ2 is pulling 15 amps from the battery and that my battery of 350 Wh (watt / hour) has an internal resistance of 300 milliohms, the power loss inside the battery is: P = R * I * I = 0.3 * 15 * 15 = 67.5 watts. As we can see, this power loss is equal to 19% of my battery Wh value!!</nowiki><br>
 <br>
 How to calculate the battery pack resistance:<br>
 * look at the next configuration field "Voltage" when the motor is stopped (when battery current is zero) and keep it in your memory
