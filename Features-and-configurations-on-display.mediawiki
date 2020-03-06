@@ -20,9 +20,9 @@ NOTE:
 * Both displays have 3 different main screens and each one have his own customized numeric fields and 850C has also his own customized graph on each main screen.
 
 {|
-| 850C display main screen || SW102 display main screen
+| [https://www.youtube.com/watch?v=eDENZS4pHvo Click here to see video showing 850C] || [https://www.youtube.com/watch?v=q0N5W3Fgyjk Click here to see video showing SW102]
 |-
-| [[https://user-images.githubusercontent.com/147128/70063742-38525980-15e0-11ea-8d0c-d843c89015f9.jpg]] || [[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/SW102-01.jpg]]
+| [[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/850C_video.jpg]] || [[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/SW102_video.jpg]]
 |}
 
 * Turn on/off: ON/OFF long press
@@ -90,7 +90,8 @@ Tip: The standard Samsung cells allow down to 2.75 V but you need some safety ma
 Example values: 7 for 24 V battery; 10 for 36 V battery; 13 for 48 V battery; 14 for 52 V battery.
 <br><br>
 |-
-| Resistance || 130 milliohms || Set this value so the battery state indicator does not display a lower state of charge when pulling a lot of power from battery and the voltage sags.
+| Resistance || 130 milliohms || The battery SOC (State Of charge) indicator use the battery resistance  
+Set this value so the battery SOC state of charge indicator considers the ba
 <br><br>
 Explanation: If you set the value to 0, you will see the battery state indicator fluctuating whenever the motor draws current from the battery (if the indicator is configured to show SOC based on voltage). This is due to the internal resistance in the battery. The fluctuation will disappear and be filtered out with a correct value.
 <br><br>
