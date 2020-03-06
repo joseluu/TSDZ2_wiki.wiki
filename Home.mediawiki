@@ -16,7 +16,7 @@ NOTE: if you are looking for information of the old display KT-LCD3, see [[KT-LC
 This firmware development started on March 2018 by casainho and 6 months after, [https://www.youtube.com/watch?v=IrWn6e8bIuQ Jabalat an experienced user of TSDZ2 and ebikes, did a very positive review on his Youtube channel].
 The development is active and is being done for free by the community of users; some of these developers work professionally developing this type of technology for very well known companies.
 
-= Why should you use it? =
+= Why you should use the OpenSource firmware =
 
 Feedback from users:
 * ''the TSDZ2 now feels more like the Bosch motor''
