@@ -37,7 +37,7 @@ See the more users feedback here: [[Why should you use the Flexible OpenSource f
 The TSDZ2 can be quickly and easily installed on different bicycle types, we have some notes and pictures for your reference, see this page: [[How to install TSDZ2 on your bicycle]]
 
 {|
-| '''MTB''' || '''Kit MTB 24<nowiki>''</nowiki>''' || '''Trike'''
+| '''MTB''' || '''Kid MTB''' || '''Trike'''
 |-
 | [[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/raw/master/install_TSDZ2/MTB.jpg]] || [[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/raw/master/install_TSDZ2/kid_ebike.jpg]] || 
 [[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/raw/master/install_TSDZ2/trike.jpg]]
