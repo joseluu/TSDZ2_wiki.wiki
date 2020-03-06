@@ -14,10 +14,7 @@ Note that the street mode is not implemented yet.<br>
 = Keys combinations =
 == Main screen ==
 
-NOTE:
-* On 850C, you can change the information/variable shown on the graph as also on the four numeric fields
-* On SW102, you can change the information/variable shown on the numeric fields, on the second screen
-* Both displays have 3 different main screens and each one have his own customized numeric fields and 850C has also his own customized graph on each main screen.
+NOTE: Both displays have 3 different main screens and each one have his own customized numeric fields and 850C has also his own customized graph field on each main screen. You can change the information/variable shown on this customized fields.
 
 {|
 | [https://www.youtube.com/watch?v=eDENZS4pHvo Click here to see video showing 850C] || [https://www.youtube.com/watch?v=q0N5W3Fgyjk Click here to see video showing SW102]
@@ -25,26 +22,29 @@ NOTE:
 | [[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/850C_video.jpg]] || [[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/SW102_video.jpg]]
 |}
 
+== Main screens ==
 * Turn on/off: ON/OFF long press
 * Change assist level: UP or DOWN click
 * Turn on/off the lights: UP long press
 * Walk assist: DOWN long press (walk assist is only enabled while DOWN button is pressed)
 * Alternate main screen: ON/OFF click
-* Enter configurations screen: ON/OFF and UP and DOWN, long press
-* Change variable on numeric fields or graph
-* UP and DOWN long press to select the variable
-** ON/OFF long press to leave
-** UP or DOWN click to choose a new variable
-** ON/OFF click to jump to next field
-** (850C only) UP and DOWN long press to select on the graph the X axis scale from 15m, 1h, 4h or automatic 
-** (850C only) UP or DOWN click to change X axis scale
-** (850C only) ON/OFF long press to leave
+* Show fields labels (SW102 only): M click
+* Enter configurations screen: simultaneous ON/OFF, UP and DOWN, long press
+
+=== Change variables on numeric fields or graph ===
+* Select the variable: simultaneous UP and DOWN, long press
+* Leave: ON/OFF long press
+* Choose new variable: UP or DOWN click
+* Jump to next field: ON/OFF click
+* (850C only) UP and DOWN long press to select on the graph the X axis scale from 15m, 1h, 4h or automatic 
+* (850C only) UP or DOWN click to change X axis scale
+* (850C only) ON/OFF long press to leave
 
 == Configurations screen ==
-* ON/OFF long press to go back
-* UP or DOWN click to scroll up or down
-* 850C: ON/OFF click select and edit item field; SW102: menu click
-* 850C: ON/OFF long press to apply; SW102: menu click
+* Leave: ON/OFF long press to go back
+* Scroll up or down: UP or DOWN click
+* Edit item: 850C: ON/OFF click; SW102: menu click
+* Apply: 850C: ON/OFF long press; SW102: menu click
 
 = Configurations =
 == Wheel ==
@@ -53,7 +53,7 @@ NOTE:
 |-
 | Max speed || 50 || Enter speed limit from where the motor will fade out power from.
 
-Tip: If you setup Street Mode this will effectively be the speed limit when going offroad, i.e. when using the bike on non-public roads.
+Tip: If you setup Street Mode this will effectively be the speed limit when going offroad, i.e. when using the bike on non-publAlternate main screen: ON/OFFic roads.
 <br><br>
 |-
 | Circumference || 2050 || Enter your wheel circumference so that speed and distance are correctly calculated.
