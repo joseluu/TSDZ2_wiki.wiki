@@ -12,7 +12,7 @@ The following only applies to TSDZ2 motor controller firmware version 0.55.0, 85
 Note that the street mode is not implemented yet.<br>
 
 = Keys combinations =
-== Main screen ==
+== Main screens ==
 
 NOTE: Both displays have 3 different main screens and each one have his own customized numeric fields and 850C has also his own customized graph field on each main screen. You can change the information/variable shown on this customized fields.
 
@@ -22,7 +22,6 @@ NOTE: Both displays have 3 different main screens and each one have his own cust
 | [[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/850C_video.jpg]] || [[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/SW102_video.jpg]]
 |}
 
-== Main screens ==
 * Turn on/off: ON/OFF long press
 * Change assist level: UP or DOWN click
 * Turn on/off the lights: UP long press
