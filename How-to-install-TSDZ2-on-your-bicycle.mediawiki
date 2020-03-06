@@ -1,6 +1,6 @@
 __TOC__
 
-== Full suspension MTB (MTB and city commuting) ==
+= Full suspension MTB (MTB and city commuting) =
 [[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/raw/master/install_TSDZ2/casainho_MTB/casainho_MTB-half.jpg]]
 * '''Confort''': full suspension and large 2.2 tires
 * '''Powerful''': 52V battery, peaks of 900W at startup
@@ -9,10 +9,10 @@ __TOC__
 
 [[Casainho full suspension MTB and city commuting | Read more here about Casainho full suspension ebike builds]].
 
-== MTB 24 wheel for kid ==
+= MTB 24 wheel for kid =
 
 [[Casainho son, kid 8 years old MTB 24'']]
 
-== Trike ==
+= Trike =
 
 [[fireflyer451 trike]]
