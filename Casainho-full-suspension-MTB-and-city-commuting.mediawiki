@@ -4,7 +4,8 @@ __TOC__
 
 This ebike was built by installing TSDZ2 on a Decathlon full suspension MTB model 540S. See more details about [[How to install TSDZ2 on a full suspension bicycle]] to understand the details about this Decathlon 540S model.
 
-I use this ebike for commuting on the city as also to do MTB on mountains. Sometimes I also do long travels in family.
+I use this ebike for commuting on the city as also to do MTB on mountains. Sometimes I also do long travels in family.<br>
+I have 3 bicycles of the same model. My bicycle have frame size L but the other two have frame size M, for my wife and son of 9 years old.
 
 As of 2020, I verified that the commercial electric MTBs has the same or higher weight of ebike, with a battery with similar Wh. This means the added weight on TSDZ2 to my original bicycle is small, which is very good on MTB.
 
@@ -37,7 +38,7 @@ I go relatively easy to 45 km/h on flat roads in my city, but, with me pedaling 
 
 After removing the original bottom bracket, the TSDZ2 fits almost well on this bicycle frame. For it to fit well, I had to use a file on the TSDZ2 case as also a bit on the bicycle frame. In the end everything worked well.
 
-NOTE that I have 3 bicycles of the same model. My bicycle have frame size L but the other 2 have frame size M, on this last ones I had to file a bit more the TSDZ2 case.
+NOTE that I have 3 bicycles of the same model. My bicycle have frame size L but the other two have frame size M, on this last ones I had to file a bit more the TSDZ2 case.
 
 On this picture is easy to see the pipe clamp and a metal bar I use to fix the motor to the frame. This solution works very well:<br>
 [[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/raw/master/install_TSDZ2/casainho_MTB/IMG_20191107_115908.jpg]]
