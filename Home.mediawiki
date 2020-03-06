@@ -1,4 +1,4 @@
-= About the TSDZ2 Flexible OpenSource firmware =
+= About the TSDZ2 OpenSource firmware =
 This OpenSource firmware adds advanced features and customization that are usually only available on expensive motors from big brands.
 
 The motor is driven more efficiently making it stronger and uses less battery energy, as also it is very responsive and feels soft.<br>
@@ -16,7 +16,7 @@ NOTE: if you are looking for information of the old display KT-LCD3, see [[KT-LC
 This firmware development started on March 2018 by casainho and 6 months after, [https://www.youtube.com/watch?v=IrWn6e8bIuQ Jabalat an experienced user of TSDZ2 and ebikes, did a very positive review on his Youtube channel].
 The development is active and is being done for free by the community of users; some of these developers work professionally developing this type of technology for very well known companies.
 
-= Why you should use the OpenSource firmware =
+= Why you should use this firmware =
 
 Feedback from users:
 * ''the TSDZ2 now feels more like the Bosch motor''
@@ -30,13 +30,20 @@ See this [https://www.youtube.com/watch?v=IrWn6e8bIuQ Youtube video review by us
 
 [[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/youtube_review_small.jpg]]
 
-See the more users feedback here: [[Why should you use the Flexible OpenSource firmware on your TSDZ2]]
+See the more users feedback here: [[Why should you use the Flexible OpenSource firmware on your TSDZ2]].
 
-= Features and configurations on the displays =
+= How to install TSDZ2 on your bicycle =
 
-[[Features and configurations on display| Information about the features and configurations done directly on the displays]].
+The TSDZ2 can be quickly and easily installed on different bicycle types, we have some notes and pictures for your reference, see this page: [[How to install TSDZ2 on your bicycle]]
 
-= How to install =
+{|
+| '''MTB''' || '''Kit MTB 24<nowiki>''</nowiki>''' || '''Trike'''
+|-
+| [[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/raw/master/install_TSDZ2/MTB.jpg]] || [[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/raw/master/install_TSDZ2/kid_ebike.jpg]] || 
+[[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/raw/master/install_TSDZ2/trike.jpg]]
+|}
+
+= How to install the firmware =
 
 If you prefer to not install our Flexible OpenSource firmware yourself, you can buy a TSDZ2 motor and display with the firmware pre-installed at [https://www.electrifybike.com/store/c37/TSDZ2_Flexible_Open_Source_Firmware_Products.html#/ Electrify Bike] or [https://www.eco-ebike.com/collections/tsdz2-open-source-firmware-osf-products Eco Cycles].
 
