@@ -45,6 +45,45 @@ NOTE: Both displays have 3 different main screens and each one have his own cust
 * Edit item: 850C: ON/OFF click; SW102: menu click
 * Apply: 850C: ON/OFF long press; SW102: menu click
 
+= Available information to show on display =
+
+There are a few variables that can be selected to be shown on the customized numeric fields or graph (850C only). Note that only some of them are available to be show on the graph.
+
+{|
+| '''Variable''' || '''Description'''
+|-
+| trip time || Amount of time from startup of the system.
+|-
+| trip distance || Amount of kms from counted from startup of the system.
+|-
+| odometer || Total amount of kms. This value can be edited on the configurations, for instance in the case you want to set a specific value.
+|-
+| cadence || Pedal cadence measured using the PAS sensor inside the TSDZ2 motor.
+|-
+| human power || Pedal human power. This is calculated using the following formulas:<br>
+# torque sensor signal is linearized and the output ADC values are converted to weight is kgs
+# pedal torque in Nm is calculated as: <nowiki>pedal torque =  weight Kgs on pedals * 9.81 (gravity) * 0.17 (0.17  is the arm cranks size)</nowiki>
+# pedal power in watts is calculated as: pedal power = (pedal torque * pedal cadence * 2 * pi) / (60 * 10)
+|-
+| motor power || This value is calculated by multiplying the battery current to the battery voltage.
+|-
+| batt voltage || Battery voltage measure by the TSDZ2 motor controller.
+|-
+| batt current || Battery current measure by the TSDZ2 motor controller.
+|-
+| motor current || Motor current. This value is calculated as: motor current = measured battery current / PWM duty-cycle. Note that PWM duty-cycle value varies between 0 and 1.
+|-
+| battery SOC || Battery state of charge, based on counting the amount power pulled from the battery to power the TSDZ2 motor.
+|-
+| motor temp || Motor temperature. Note that if the temperature sensor is not installed, this value has no meaning.
+|-
+| motor speed || In ERPS (electric rotation per second) units. The motor has 8 pair of magnets inside, meaning each 1 ERPs equal to one RPS (rotation per second).
+|-
+| motor pwm || Motor PWM duty-cycle. This value can fluctuate between 0% and 100% max. Where 0 means 0 battery voltage applied to motor coils while 100 means max battery voltage applied. When this value hits the max of 100, means that motor max power possible is being applied.
+|-
+| motor foc || Angle calculated by FOC algorithm, between 0 and 30. Higher motor phase current and/or higher motor speed, makes this value increase.
+|}
+
 = Configurations =
 == Wheel ==
 {|
@@ -187,9 +226,9 @@ The default twenty assist levels start at factor 0.005 and each next assist leve
 
 == Walk assist / Walk ==
 
-Here you can enable or disable the walk assist function. And also configure the motor duty cycle in each and every enabled assist level. The defaults should work for most situations.
+Here you can enable or disable the walk assist function. And also configure the motor duty-cycle in each and every enabled assist level. The defaults should work for most situations.
 
-The walk assist PWM value sets the motor duty cycle. It is an open loop controller. A PWM value of 30 will set the target duty cycle to 30. Maximum settable PWM in the walk assist function is limited to a value of 100.
+The walk assist PWM value sets the motor duty-cycle. It is an open loop controller. A PWM value of 30 will set the target duty-cycle to 30. Maximum settable PWM in the walk assist function is limited to a value of 100.
 
 '''NOTES:'''
 * There are only as many walk assist levels as there are assist levels.
@@ -324,7 +363,7 @@ Here you can see the values of some variables of the system. This can help debug
 |-
 | Pedal cadence || x || 
 |-
-| PWM duty-cycle || x || This values can fluctuate between 0 and 100 max. Where 0 means 0 battery voltage applied to motor coils while 100 means max battery voltage applied. When this value hits the max of 100, means that motor max power possible is applied.
+| PWM duty-cycle || x || This values can fluctuate between 0 and 100 max. Where 0 means 0 battery voltage applied to motor coils while 100 means max battery voltage applied. When this value hits the max of 100, means that motor max power possible is being applied.
 |-
 | Motor speed || x || In ERPS (electric rotation per second) units. The motor has 8 pair of magnets inside, meaning each 1 ERPs equal to one RPS (rotation per second).
 |-
