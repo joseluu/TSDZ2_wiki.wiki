@@ -11,7 +11,7 @@ The following only applies to TSDZ2 motor controller firmware version 0.55.0, 85
 
 Note that the street mode is not implemented yet.<br>
 
-= Keys combinations =
+= Navigation =
 == Main screens ==
 
 NOTE: Both displays have 3 different main screens and each one have his own customized numeric fields and 850C has also his own customized graph field on each main screen. You can change the information/variable shown on this customized fields.
