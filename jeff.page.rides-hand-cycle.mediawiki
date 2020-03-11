@@ -1,0 +1,7 @@
+This build was [https://endless-sphere.com/forums/viewtopic.php?p=1487352#p1487352 shared on forum].
+
+[https://www.youtube.com/watch?v=NP3uKfEMF_Q Click here to see video with more details of the build by jeff.page.rides user].<br>
+[[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/install_TSDZ2/jeff.page.rides_hand_cycle/NP3uKfEMF_Qhq.jpg]]
+
+[[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/install_TSDZ2/jeff.page.rides_hand_cycle/v0.20.0-Handcycle-Coaster-Brk.jpg]]
+
