@@ -1,11 +1,13 @@
-<u>The recommended display is the Bafang 850C</u> because our firmware can be installed without open it, making the process less risky to damage the display itself as also keeping the original water/rain resistance.<br>
+<u>The recommended display is the Bafang 860C/850C</u> because our firmware can be installed without open it, making the process less risky to damage the display itself as also keeping the original water/rain resistance.<br>
 
-NOTE: KT-LCD3 display is not recommended anymore because we hit the memory limit of it and so we stopped the development to it.
+860C/850C and SW102 are very different displays, please see next tables to help you decide what may be the best for you.
 
-850C and SW102 are very different displays, please see next table to help you decide what may be the best for you:
+__TOC__
 
-{|so
-! ......Feature...... !! ......850C...... !! ......SW102...... !! ......notes......
+= 860C/850C versus SW102 =
+
+{|
+! ......Feature...... !! ......860C/850C...... !! ......SW102...... !! ......notes......
 |-
 | active firmware development || yes and with room for new features and maintenance || yes and with room for new features and maintenance || 
 |-
@@ -17,15 +19,35 @@ NOTE: KT-LCD3 display is not recommended anymore because we hit the memory limit
 |-
 | battery voltage || 24V up to 52V (7S up to 14S) || 24V up to 52V (7S up to 14S) || TSDZ2 motor uses 24V up to 52V (7S up to 14S) battery packs so both 850C and SW102 work well with TSDZ2.
 |-
-| time clock || yes || no || This feature may be important if you ride against time, like if you ride daily on the city and want to keep track of the time to arrive at work, etc. 850C has a specific hardware to keep counting time even when it is disabled or when you remove the ebike battery.
+| time clock || yes || no || This feature may be important if you ride against time, like if you ride daily on the city and want to keep track of the time to arrive at work, etc. 860C/850C has a specific hardware to keep counting time even when it is disabled or when you remove the ebike battery.
 |-
 | USB charger || yes || no || Can be useful if you are on a long trip and want to charge your mobile phone, 4G wifi router, lights, etc.
 |-
-| key pad buttons || 3 || 4 || More buttons means easy access/more buttons combinations to access different menus on the display.
+| key pad buttons || 
+* 860C: 4<br>
+* 850C: 3 || 4 || More buttons means easy access/more buttons combinations to access different menus on the display.
 |-
 | Bluetooth || no || yes || 
 |-
 | firmware update by wireless || no || yes || Once you open the display and flash our bootloader, you then can update the firmware by Bluetooth, using your mobile phone your PC.
 |-
-| IP rating || ?? || IP65 || Somebody, please verify and add water-proofing details and experience here. Thanks.
+| IP rating || 
+* 860C: the construction is clearly better than 850C related to water resistance<br>
+* 850C: seems to resist very well to water || IP65 ||
+|}
+
+= 860C versus 850C =
+
+{|
+!  !! ......Advantages...... !! ......Disadvantages...... !!
+|-
+| 860C || 
+* better screen light/colors/gama that improves reading on outdoors<br>
+* buttons<br>
+** 4 buttons instead of 3 buttons, meaning easier navigation<br>
+** buttons are more robust<br>
+* water resistance is improved<br>
+* thinner and so it looks smaller<br> || for developers only: can not be opened without serious damage to the enclosure and risky to damage the board, that is needed to access to the JTAG debug connections ||
+|-
+| 850C || for developers only: relatively easy to open the enclosure and access to the JTAG debug connections ||  easy do damage the UP/DOWN buttons by pulling them from the back by accident ||
 |}
