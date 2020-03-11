@@ -31,9 +31,7 @@ __TOC__
 |-
 | firmware update by wireless || no || yes || Once you open the display and flash our bootloader, you then can update the firmware by Bluetooth, using your mobile phone your PC.
 |-
-| IP rating || 
-* 860C: the construction is clearly better than 850C related to water resistance<br>
-* 850C: seems to resist very well to water || IP65 ||
+| water resistance || yes || yes (IP65) ||
 |}
 
 = 860C versus 850C =
