@@ -39,14 +39,14 @@ __TOC__
 = 860C versus 850C =
 
 {|
-!  !! ......Advantages...... !! ......Disadvantages...... !!
+!  !! Advantages !! Disadvantages !!
 |-
 | 860C || 
 * better screen light/colors/gama that improves reading on outdoors<br>
 * buttons<br>
 ** 4 buttons instead of 3 buttons, meaning easier navigation<br>
 ** buttons are more robust<br>
-* water resistance is improved<br>
+* water resistance seems to be improved <br>
 * thinner and so it looks smaller<br> || for developers only: can not be opened without serious damage to the enclosure and risky to damage the board, that is needed to access to the JTAG debug connections ||
 |-
 | 850C || for developers only: relatively easy to open the enclosure and access to the JTAG debug connections ||  easy do damage the UP/DOWN buttons by pulling them from the back by accident ||
