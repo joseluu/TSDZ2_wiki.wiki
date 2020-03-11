@@ -7,7 +7,7 @@ __TOC__
 = 860C/850C versus SW102 =
 
 {|
-! ......Feature...... !! ......860C/850C...... !! ......SW102...... !! ......notes......
+! ......Feature...... !! ............860C/850C........... !! ....................SW102................... !! ............notes............
 |-
 | active firmware development || yes and with room for new features and maintenance || yes and with room for new features and maintenance || 
 |-
@@ -37,7 +37,7 @@ __TOC__
 = 860C versus 850C =
 
 {|
-!  !! Advantages !! Disadvantages !!
+!  !! ......................................Advantages...................................... !! ............Disadvantages............ !!
 |-
 | 860C || 
 * better screen light/colors/gama that improves reading on outdoors<br>
