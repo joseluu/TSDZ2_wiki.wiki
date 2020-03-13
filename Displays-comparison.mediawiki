@@ -40,7 +40,7 @@ __TOC__
 !  !! ......Advantages...... !! ......Disadvantages...... !!
 |-
 | 860C || 
-* better screen light/colors/gama that improves reading on outdoors<br>
+* clearly better screen light/colors/gama that improves reading on outdoors<br>
 * bigger screen of 3.5 inches (although the resolution is the same)<br>
 * buttons<br>
 ** 4 buttons instead of 3 buttons, meaning easier navigation<br>
@@ -49,5 +49,7 @@ __TOC__
 * the display is even bigger on width and height<br>
 * for developers only: can not be opened without serious damage to the enclosure and risky to damage the board, that is needed to access to the JTAG debug connections ||
 |-
-| 850C || * for developers only: relatively easy to open the enclosure and access to the JTAG debug connections || * easy to permanently damage the UP/DOWN buttons by pulling them from the side by accident ||
+| 850C || * for developers only: relatively easy to open the enclosure and access to the JTAG debug connections || 
+* the screen quality light/colors/gama seems somehow old technology 
+* easy to permanently damage the UP/DOWN buttons by pulling them from the side by accident ||
 |}
