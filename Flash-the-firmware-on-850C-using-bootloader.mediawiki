@@ -1,4 +1,6 @@
-Once you buy the 850C display, it should have a bootloader installed from the manufacturer so the firmware can be installed using the connector / wires of the display (no need to open the display and solder wires).
+__TOC__
+
+Once you buy the 860C/850C display, it should have a bootloader installed from the manufacturer so the firmware can be installed using the connector / wires of the display (no need to open the display and solder wires).
 
 1. download our most recent firmware here (850C_vx.x.x-bootloader.bin): https://github.com/OpenSource-EBike-firmware/Color_LCD/releases
 
@@ -6,7 +8,9 @@ Once you buy the 850C display, it should have a bootloader installed from the ma
 
 = DIY bootloader box =
 
-If you don't want to buy the original bootloader box from the manufacturer, you can always use any USB<->UART 3.3V, like the cheap ones used on Arduino. Also you will need to power the 850C (with the battery power for instance). The power booster is rated to output 35V max, make sure you stay within the 27-35V range (unlike the picture below shows) for the output, or you'll most likely strain the on-board voltage regulator for the USB-TTL module and irreversibly damage it.
+If you don't want to buy the original bootloader box from the manufacturer, you can always use any USB<->UART 3.3V, like the cheap ones used on Arduino. Also you will need to power the 860C/850C with your ebike battery or with a power booster board.
+
+If you decide to use a power booster board, please note that is probably rated to output 35V max, make sure you stay within the 27-35V range (unlike the picture below shows) for the output, or you'll most likely strain the on-board voltage regulator for the USB-TTL module and irreversibly damage it.
 
 User elfnino [[wrote on the forum|https://endless-sphere.com/forums/viewtopic.php?f=30&t=93818&start=3875#p1504093]] about his own DIY bootloader box that you can take as an example:
 
@@ -14,6 +18,27 @@ User elfnino [[wrote on the forum|https://endless-sphere.com/forums/viewtopic.ph
 
 [[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/raw/master/850C-bootloader_box-2.jpg]]
 
-* bafang extension cable - I recommend to get male to male version and use one connector for the bootloader box and other to connect 850C with TSDZ2: [https://www.aliexpress.com/item/32861639327.html]
-* USBtoUART adapter - there are more types available I recommend the one on the picture (CP2102 USB-TTL board) with diamond like chip placement. Other types might be more sensitive to AC power supply of your PC ore laptop: [https://www.aliexpress.com/item/32288431622.html]
-* Step Up buck - DC booster: - essential to power 850C directly from the USB 5V supply, make sure there is at least 27V available on the booster output.  [https://www.aliexpress.com/item/32807600304.html]
+* '''Bafang extension cable''': I recommend to get male to male version and use one connector for the bootloader box and other to connect 850C with TSDZ2: [https://www.aliexpress.com/item/32861639327.html]
+* '''USBtoUART adapter''': there are more types available (for instance, search on Ebay for Arduino FTDI cable) I recommend the one on the picture (CP2102 USB-TTL board) with diamond like chip placement. Other types might be more sensitive to AC power supply of your PC ore laptop: [https://www.aliexpress.com/item/32288431622.html]
+* '''power booster board (Step Up buck DC booster)''': (optional, only needed if your prefer to not use your ebike battery to power the display) needed to power 860C/850C directly from the USB 5V supply, make sure there is at least 27V available on the booster output: [https://www.aliexpress.com/item/32807600304.html]
+
+== Connector ==
+
+The connector on the display is the HIGO MINI B female, that you can find on Ebay or Aliexpress, as also on other many online shops.
+
+{|
+| '''Bafang 860C wires''' || ''' motor controller wire function'''
+|-
+| brown wire || (P+) battery voltage
+|-
+| orange wire || Vin
+|-
+| black wire || GND ground
+|-
+| green wire || UART TX motor controller
+|-
+| white wire || UART RX motor controller
+|}
+
+Note that "PL" label on the following image is the same as "Vin":<br>
+[[https://github.com/OpenSource-EBike-firmware/Color_LCD/raw/master/Bafang_color_LCD_860C/850C_860C_connector.jpg]]
