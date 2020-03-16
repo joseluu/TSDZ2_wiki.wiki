@@ -31,7 +31,7 @@ If you are afraid to do the installation by yourself, you can ask at a local ebi
 = Steps for the installation =
 Note: before start, please first read all the steps to find the tools you will need to have.
 
-# Buy the display of your preference: [[860 850C displays|buy 860C/850C]] or [[SW102|buy SW102]]
+# Buy the display of your preference: [[860C 850C displays|buy 860C/850C]] or [[SW102|buy SW102]]
 # Flash the firmware on the display: [[Flash the firmware on Bafang 850C LCD|flash 860C/850C]] or [[Flash the firmware on SW102|flash SW102]]
 # Wire display to TSDZ2: [[Wire 850C to TSDZ2|wire 860C/850C]] or [[Wire SW102 to TSDZ2|wire SW102]]
 # [[Flash the firmware on TSDZ2]]
