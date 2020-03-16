@@ -1,11 +1,7 @@
-These notes will help you to install the Flexible Open Source firmware on the TSDZ2 motor controller and on the following displays:
-* Bafang 860C/850C
-* SW102
+These notes will help you to install the Flexible Open Source firmware on the TSDZ2 motor controller and on the following displays 860C, 850C and SW102.
 
-<u>The recommended display is the 860C or 850C</u> because our firmware can be installed without open the
-, making the process less risky to damage the display itself as also keeping the original water/rain resistance.<br>
-See [[Displays comparison | here a comparison table to help you decide what may be the best display for you]].
-
+<u>The recommended display is the 860C or 850C</u> because our firmware can be installed without open them, making the process less risky to damage the display itself as also keeping the original water/rain resistance.<br>
+See [[Displays comparison | here a comparison table to help you decide what may be the best display for you]].<br>
 <br>
 '''IMPORTANT NOTES:'''
 * Installing the open source firmware will void your warranty of the TSDZ2 and displays.
@@ -13,7 +9,7 @@ See [[Displays comparison | here a comparison table to help you decide what may 
 * There is no guarantee of safety using this firmware, please use it at your own risk.
 * We advise you to consult the laws of your country and tailor the motor configuration accordingly.
 * Please be aware of your surroundings and maintain a safe riding style.
-
+<br>
 __TOC__
 
 = Introduction =
@@ -29,7 +25,7 @@ If you are afraid to do the installation by yourself, you can ask at a local ebi
 * '''Motor max power without damage by heating:''' the motor can handle only about 8 or 10 amps continuously (10 amps with a 52V battery is 520 watts) otherwise it will heat up fast and damage permanently the motor. Peaks of 18 amps can be used, like at startup or for short time but it is advised to install the motor temperature sensor so the firmware will be able to protect the motor, by reducing the motor current as soon the starts heating after a defined threshold.
 
 = Steps for the installation =
-Note: before start, please first read all the steps to find the tools you will need to have.
+Before start, please first read all the steps to find the tools you will need to have.
 
 # Buy the display of your preference: [[860C 850C displays|buy 860C/850C]] or [[SW102|buy SW102]]
 # Flash the firmware on the display: [[Flash the firmware on Bafang 850C LCD|flash 860C/850C]] or [[Flash the firmware on SW102|flash SW102]]
