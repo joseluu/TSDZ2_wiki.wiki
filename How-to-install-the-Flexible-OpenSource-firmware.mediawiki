@@ -1,8 +1,9 @@
 These notes will help you to install the Flexible Open Source firmware on the TSDZ2 motor controller and on the following displays:
-* Bafang 850C (320*480 pixels, 3.2 inches color LCD)
-* SW102 (64*128 pixels, 1.3 inches black and white LCD, with Bluetooth)
+* Bafang 860C/850C
+* SW102
 
-<u>The recommended display is the Bafang 850C</u> because our firmware can be installed without open it, making the process less risky to damage the display itself as also keeping the original water/rain resistance. Also, there is currently an issue on our firmware for SW102 and the available version is not as updated as compared to 850C version.<br>
+<u>The recommended display is the 860C or 850C</u> because our firmware can be installed without open the
+, making the process less risky to damage the display itself as also keeping the original water/rain resistance.<br>
 See [[Displays comparison | here a comparison table to help you decide what may be the best display for you]].
 
 <br>
@@ -30,9 +31,9 @@ If you are afraid to do the installation by yourself, you can ask at a local ebi
 = Steps for the installation =
 Note: before start, please first read all the steps to find the tools you will need to have.
 
-# Buy the display of your preference: [[Bafang 850C LCD|buy Bafang 850C]] or [[SW102|buy SW102]]
-# Flash the firmware on the display: [[Flash the firmware on Bafang 850C LCD|flash Bafang 850C]] or [[Flash the firmware on SW102|flash SW102]]
-# Wire display to TSDZ2: [[Wire 850C to TSDZ2|wire 850C]] or [[Wire SW102 to TSDZ2|wire SW102]]
+# Buy the display of your preference: [[Bafang 860C/850C LCD|buy Bafang 850C]] or [[SW102|buy SW102]]
+# Flash the firmware on the display: [[Flash the firmware on Bafang 850C LCD|flash 860C/850C]] or [[Flash the firmware on SW102|flash SW102]]
+# Wire display to TSDZ2: [[Wire 850C to TSDZ2|wire 860C/850C]] or [[Wire SW102 to TSDZ2|wire SW102]]
 # [[Flash the firmware on TSDZ2]]
 # [[How to install brake sensors]] (optional but '''highly recommended''')
 # [[How to calibrate the torque sensor]] (optional but '''highly recommended''')
