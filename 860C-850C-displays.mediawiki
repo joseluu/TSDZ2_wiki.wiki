@@ -1,0 +1,7 @@
+The 860C and 850C / DPC-14 display are color displays that are manufactured by http://aptdevelop.com/. You can buy them on many online shops like Ebay, Aliexpress, PSWPower, etc.
+
+This displays work from 24V up to 52V (7S up to 14S) battery packs.
+
+[[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/Bafang_850C.jpg]]
+
+If you are a developer and want to learn deep technical information about this display, [https://github.com/OpenSource-EBike-firmware/Color_LCD/wiki/Bafang-color-LCD-850C see this page for developers] and [https://github.com/OpenSource-EBike-firmware/Color_LCD/wiki/Ebike-860C-color-display see this page for developers]
