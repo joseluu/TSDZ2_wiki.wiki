@@ -46,7 +46,7 @@ The TSDZ2 can be quickly and easily installed on different bicycle types, we hav
 
 = Buy or install the firmware for free by yourself =
 
-If you prefer to not install our Flexible OpenSource firmware yourself, you can buy a TSDZ2 motor and display with the firmware pre-installed at [https://www.electrifybike.com/store/c37/TSDZ2_Flexible_Open_Source_Firmware_Products.html#/ Electrify Bike] or [https://www.eco-ebike.com/collections/tsdz2-open-source-firmware-osf-products Eco Cycles].
+If you prefer to not install our Flexible OpenSource firmware yourself, you can buy a TSDZ2 motor and display with the firmware pre-installed at [https://www.electrifybike.com/store/c37/TSDZ2_Flexible_Open_Source_Firmware_Products.html#/ Electrify Bike] or [https://www.eco-ebike.com/collections/tsdz2-open-source-firmware-osf-products Eco Cycles]. These stores made a fair amount of contributions to the project.
 
 '''[[How to install the Flexible OpenSource firmware]]'''.
 
