@@ -29,7 +29,7 @@ Before start, please first read all the steps to find the tools you will need to
 
 # Buy the display of your preference: [[860C 850C displays|buy 860C/850C]] or [[SW102|buy SW102]]
 # Flash the firmware on the display: [[Flash the firmware on Bafang 850C LCD|flash 860C/850C]] or [[Flash the firmware on SW102|flash SW102]]
-# Wire display to TSDZ2: [[Wire 850C to TSDZ2|wire 860C/850C]] or [[Wire SW102 to TSDZ2|wire SW102]]
+# Wire display to TSDZ2: [[Wire 860C 850C to TSDZ2|wire 860C/850C]] or [[Wire SW102 to TSDZ2|wire SW102]]
 # [[Flash the firmware on TSDZ2]]
 # [[How to install brake sensors]] (optional but '''highly recommended''')
 # [[How to calibrate the torque sensor]] (optional but '''highly recommended''')
