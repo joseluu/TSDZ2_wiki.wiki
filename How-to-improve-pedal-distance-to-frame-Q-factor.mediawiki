@@ -1,4 +1,4 @@
-The TSDZ2 right pedal crank has a big distance to the bicycle frame center ([https://en.wikipedia.org/wiki/Q_factor_(bicycles) Q-factor]) compared to the TSDZ2 right pedal crank and this makes an awkward feeling when you are pedaling. You can improve this (reducing 65%) by installing a right pedal crank from standard Bafang BSS mid drive motor, that you can buy online from many shops like Ebay.
+The TSDZ2 right pedal crank has a big distance to the bicycle frame center ([https://en.wikipedia.org/wiki/Q_factor_(bicycles) Q-factor]) compared to the left pedal crank and this makes an awkward feeling when you are pedaling. You can improve this (reducing 65%) by installing a right pedal crank from standard Bafang BSS mid drive motor, that you can buy online from many shops like Ebay.
 
 Here an example of TSDZ2 installed with original pedal cranks - left side:<br>
 [[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/qfactor_left_crank_arm-1.jpg]]
