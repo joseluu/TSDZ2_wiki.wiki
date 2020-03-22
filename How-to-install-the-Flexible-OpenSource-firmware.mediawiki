@@ -35,4 +35,5 @@ Before start, please first read all the steps to find the tools you will need to
 # [[How to calibrate the torque sensor]] (optional but '''highly recommended''')
 # [[How to install motor temperature sensor]] (optional but recommended)
 # [[How to improve motor heat dissipation]] (optional)
+# [[How to improve pedal distance to frame Q factor]] (optional and not firmware related)
 
