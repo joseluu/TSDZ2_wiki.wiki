@@ -1,0 +1,3 @@
+
+
+Another important consideration is the [https://en.wikipedia.org/wiki/Q_factor_(bicycles) Q-factor] – this is the distance between the pedal attachment points on the crank arms, when measured parallel to the bottom bracket axle. On the TSDZ2 the Q-factor is quite wide at 210mm – if this is a problem, it can be easily solved by fitting a pair off standard Bafang BBS  or Shimano Steps FC-E6000 cranks arms which should reduce the above figure by 28mm.
