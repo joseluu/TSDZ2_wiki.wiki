@@ -1,3 +1,25 @@
+The TSDZ2 right pedal crank has a big distance to the bicycle frame center ([https://en.wikipedia.org/wiki/Q_factor_(bicycles) Q-factor]) compared to the TSDZ2 right pedal crank and this makes an awkward feeling when you are pedaling. You can improve this (reducing 65%) by installing a right pedal crank from standard Bafang BSS mid drive motor, that you can buy online from many shops like Ebay.
 
+Here an example of TSDZ2 installed with original pedal cranks - left side:<br>
+[[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/qfactor_left_crank_arm-1.jpg]]
 
-Another important consideration is the [https://en.wikipedia.org/wiki/Q_factor_(bicycles) Q-factor] – this is the distance between the pedal attachment points on the crank arms, when measured parallel to the bottom bracket axle. On the TSDZ2 the Q-factor is quite wide at 210mm – if this is a problem, it can be easily solved by fitting a pair off standard Bafang BBS  or Shimano Steps FC-E6000 cranks arms which should reduce the above figure by 28mm.
+Right side:<br>
+[[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/qfactor_right_crank_arm-1.jpg]]
+
+Here is the distance from the TSDZ2 original pedal cranks to my bicycle frame:<br>
+* left side: 20mm
+* right side: 37mm
+
+TSDZ2 original pedal cranks are a bit curvy but the right pedal crank from standard Bafang BSS mid drive motor is less curvy and here are the different distances to my bicycle frame:<br>
+<br>
+* TSDZ2 original right pedal crank: 37mm
+* Bafang BSS right pedal crank: 26mm
+
+Left side with original TSDZ2 pedal crank:<br>
+[[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/qfactor_left_crank_arm-2.jpg]]<br>
+<br>
+Right side with original TSDZ2 pedal crank:<br>
+[[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/qfactor_right_crank_arm-2.jpg]]<br>
+<br>
+Right side with standard Bafang BSS pedal crank:<br>
+[[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/qfactor_right_crank_arm-3.jpg]]
