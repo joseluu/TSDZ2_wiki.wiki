@@ -50,6 +50,13 @@ If you prefer to not install our Flexible OpenSource firmware yourself, you can 
 
 '''[[How to install the Flexible OpenSource firmware]]'''.
 
+= Improvements =
+* [[How to install brake sensors]] (optional but '''highly recommended''')
+* [[How to calibrate the torque sensor]] (optional but '''highly recommended''')
+* [[How to improve pedal distance to frame Q factor]] (optional and not firmware related)
+* [[How to install motor temperature sensor]] (optional but recommended)
+* [[How to improve motor heat dissipation]] (optional)
+
 = TSDZ2 FAQ: Known issues, how to repair and possible causes, etc =
 
 * If you have any questions please read the '''[[FAQ|FAQ]]'''.
