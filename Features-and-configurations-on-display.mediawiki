@@ -1,8 +1,10 @@
 __TOC__
 
-If your are looking for previous version information: [[Features and configurations on display -- 850C_v0.6.6]].
+If your are looking for previous version information: [[Features and configurations on display 850C_SW102_v0.6.7]].
 
-The following only applies to TSDZ2 motor controller firmware version 0.55.0, 850C display firmware 0.6.7 and SW102 display firmware 0.6.7.
+The following only applies to TSDZ2 motor controller firmware version 0.56.0, 860C, 850C and SW102 displays firmware 0.7.0.
+
+''' CAUTION: ''' as the previous firmware version burn the motor controller and/or make unwanted motor rotating at max speed and power, please be very careful when installing this version by keep the back wheel on the air, have brake sensors installed and the possibility with easy access to quick cut the battery power like removing the battery connector to the TSDZ2.
 
 ''' CAUTION: '''<br>
 * Always use the mentioned firmware version for both the TSDZ2 motor controller and display!
@@ -14,7 +16,7 @@ Note that the street mode is not implemented yet.<br>
 = Navigation =
 == Main screens ==
 
-NOTE: Both displays have 3 different main screens and each one have his own customized numeric fields and 850C has also his own customized graph field on each main screen. You can change the information/variable shown on this customized fields.
+NOTE: Both displays have 3 different main screens and each one have his own customized numeric fields and 860C and 850C have also their own customized graph field on each main screen. You can change the information/variable shown on this customized fields.
 
 {|
 | [https://www.youtube.com/watch?v=eDENZS4pHvo Click here to see video showing 850C] || [https://www.youtube.com/watch?v=q0N5W3Fgyjk Click here to see video showing SW102]
@@ -123,11 +125,6 @@ Calculate the Low cut-off limit by multiplying amount of cells in series with th
 <br><br>
 Note that by setting a to high Low cut-off limit you will make less deep discharging cycles of your battery meaning the battery life will be increased AND you will then have less power available to use and so less range.
 |-
-| Num cells || 13 || This value can be any integer from 7 to 15.
-<br><br>
-Example values: 7 for 24 V battery; 10 for 36 V battery; 13 for 48 V battery; 14 for 52 V battery.
-<br><br>
-|-
 | Resistance || 300 milliohms || The battery SOC (State Of charge) indicator use the battery resistance to consider the power loss inside the battery resistance and also the resistance on the cables.<br>
 <br>
 <nowiki>Example of power loss: assuming the TSDZ2 is pulling 15 amps from the battery and that my battery of 350 Wh (watt / hour) has an internal resistance of 300 milliohms, the power loss inside the battery is: P = R * I * I = 0.3 * 15 * 15 = 67.5 watts. As we can see, this power loss is equal to 19% of my battery Wh value!!</nowiki><br>
@@ -184,9 +181,9 @@ As an example, a value of 8 amps can be used for a kid ebike, to reduce the amou
 
 == Torque sensor / Torque sen ==
 
-Before you enable the "calibration", you need to calibrate your torque sensor and you must follow this guide: [[How to calibrate the torque sensor]]
+Before you enable the "calibration", you MUST calibrate your torque sensor by following this guide: [[How to calibrate the torque sensor]]
 
-'''How to use:''' everyime you startup the system, the pedals need to be vertical pointing to ground. You can select on Configurations to be left or right pedal to point to ground at startup, based on your preferences. This is needed done so the system can know in which pedal are you doing the force with your legs, since the weight is measured differently on each pedal due to the torque sensor.
+'''How to use:''' everytime you startup the system, the pedals need to be vertical pointing to ground. You can select on Configurations to be left or right pedal to point to ground at startup, based on your preferences. This is needed done so the system can know in which pedal are you doing the force with your legs, since the weight is measured differently on each pedal due to the torque sensor.
 
 {|
 | '''Name''' || '''Default value''' || '''Description'''
