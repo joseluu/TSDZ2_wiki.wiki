@@ -31,4 +31,5 @@ Before start, please first read all the steps to find the tools you will need to
 # Flash the firmware on the display: [[Flash the firmware on Bafang 850C LCD|flash 860C/850C]] or [[Flash the firmware on SW102|flash SW102]]
 # Wire display to TSDZ2: [[Wire 860C 850C to TSDZ2|wire 860C/850C]] or [[Wire SW102 to TSDZ2|wire SW102]]
 # [[Flash the firmware on TSDZ2]]
+# [[Features and configurations on display|Configure the firmware on the display]]
 
