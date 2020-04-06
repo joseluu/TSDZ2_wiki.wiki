@@ -28,6 +28,8 @@ NOTE: Both displays have 3 different main screens and each one have his own cust
 * Change assist level: UP or DOWN click
 * Turn on/off the lights: UP long press
 * Walk assist: DOWN long press (walk assist is only enabled while DOWN button is pressed)
+* Street mode on/off: simultaneous DOWN and ON/OFF, long press
+* Motor max power: simultaneous UP and ON/OFF, long press
 * Alternate main screen: ON/OFF click
 * Show fields labels (SW102 only): M click
 * Enter configurations screen: simultaneous ON/OFF, UP and DOWN, long press
@@ -37,15 +39,15 @@ NOTE: Both displays have 3 different main screens and each one have his own cust
 * Leave: ON/OFF long press
 * Choose new variable: UP or DOWN click
 * Jump to next field: ON/OFF click
-* (850C only) UP and DOWN long press to select on the graph the X axis scale from 15m, 1h, 4h or automatic 
-* (850C only) UP or DOWN click to change X axis scale
-* (850C only) ON/OFF long press to leave
+* (860C/850C only) UP and DOWN long press to select on the graph the X axis scale from 15m, 1h, 4h or automatic 
+* (860C/850C only) UP or DOWN click to change X axis scale
+* (860C/850C only) ON/OFF long press to leave
 
 == Configurations screen ==
 * Leave: ON/OFF long press to go back
 * Scroll up or down: UP or DOWN click
-* Edit item: 850C: ON/OFF click; SW102: menu click
-* Apply: 850C: ON/OFF long press; SW102: menu click
+* Edit item: 850C: ON/OFF click; 860C/SW102: menu click
+* Apply: 850C: ON/OFF long press; 860C/SW102: menu click
 
 = Available information to show on display =
 
@@ -125,17 +127,21 @@ Calculate the Low cut-off limit by multiplying amount of cells in series with th
 <br><br>
 Note that by setting a to high Low cut-off limit you will make less deep discharging cycles of your battery meaning the battery life will be increased AND you will then have less power available to use and so less range.
 |-
-| Resistance || 300 milliohms || The battery SOC (State Of charge) indicator use the battery resistance to consider the power loss inside the battery resistance and also the resistance on the cables.<br>
-<br>
-<nowiki>Example of power loss: assuming the TSDZ2 is pulling 15 amps from the battery and that my battery of 350 Wh (watt / hour) has an internal resistance of 300 milliohms, the power loss inside the battery is: P = R * I * I = 0.3 * 15 * 15 = 67.5 watts. As we can see, this power loss is equal to 19% of my battery Wh value!!</nowiki><br>
-<br>
-How to calculate the battery pack resistance:<br>
-* look at the next configuration field "Voltage" when the motor is stopped (when battery current is zero) and keep it in your memory
-* now ride and make the motor pull near the max battery power / current
-* after 2 or 3 seconds at near the max battery power / current, look again at the voltage - the voltage must be near equal as when the battery current is zero. If this voltage is lower, then you need to increase the battery resistance and if this voltage is higher, then you need to decrease the battery resistance.
+| Resistance || 300 milliohms || The battery SOC (State Of charge) indicator use the battery resistance to consider the power loss inside the battery resistance and also the resistance on the cables. See Resistance est field instructions to know how you can get this value. 
 |-
-| Voltage || - || Real time battery voltage value that is filtered using the battery pack resistance. 
+| Voltage est || - || Real time battery voltage value that is filtered using the battery pack resistance. If the battery resistance value is correct, this voltage should almost not change when the motor is not running or when motor is running and pulling high current from the battery.
+|-
+| Resistance est || - || Battery resistance estimated value that is automatically calculated so you can assess his value and then configure the Resistance field.<br>
+<br>
+How start the automatic battery pack resistance estimation:<br>
+* start with battery already discharged, with any value between 75% and 25%
+* start pedaling for 10 consecutive seconds, make the motor pull high current value from the battery like 10 amps (use an high assist level). After the 10 seconds you should see a value on the field. For my battery pack of 14S3P 3500 mAh cells, I get a value near 200 milliohm.
+* repeat the previous step a few times to make sure you always get a similar value
+* set the measured value Resistance field (I always round up the value)
+|-
+| Power loss est || - || Power loss estimated value that happens inside the battery pack due to battery and cables resistance.
 |}
+
 == Battery SOC ==
 {|
 | '''Name''' || '''Default value''' || '''Description'''
@@ -283,6 +289,26 @@ NOTE: Do NOT enable the throttle if you have installed the [[How to install moto
 | Min limit || 75 || Set the minimum motor temperature at which the power will start to be limited.
 |-
 | Max limit || 85 || Set the maximum motor temperature at which the power will be completely blocked, i.e. no motor assistance.
+|}
+
+== Street mode / Street mod ==
+
+This feature enables user to limit speed and power when using the bike on public roads (useful in the case the local laws impose such limitations - YOU MUST CHECK YOUR OWN LOCAL LAWS AND COMPLY WITH THEM). It is also possible to disable the throttle function when in Street Mode.
+
+On 860C/850C display you will see the ASSIST label with orange color then street mode is disabled. On SW102, the 
+
+{|
+| '''Name''' || '''Default value''' || '''Description'''
+|-
+| Feature || disabled || When this feature is disabled, you can not activate if from the main screen.
+|-
+| Enable at startup / Enabl stup || no || Determines whether Street mode should be active on system startup. 
+|-
+| Speed limit / Speed limt || 25 km/h || Set speed limit for when Street Mode is active. The motor will fade out power from -0.5 km/h to +2,0 km/h to prevent overspeeding.
+|-
+| Motor power limit / Power limt || 250 W || The power limit in watts when Street Mode is active.
+|-
+| Throttle enable / Throt enab || no || Determines if throttle is enabled in Street Mode. 
 |}
 
 == Variables (850C only) ==
