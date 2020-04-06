@@ -11,8 +11,6 @@ The following only applies to TSDZ2 motor controller firmware version 0.57.0, 86
 * Before using the mid drive with new firmware, you must correctly configure the options on the display. For instance, you should configure your battery low voltage cut off so as not to over discharge the battery. Do set all other parameters also to ensure proper operation.
 * When installing new firmware, always check that no unwanted functions have become enabled or disabled during the install process.
 
-Note that the street mode is not implemented yet.<br>
-
 = Navigation =
 == Main screens ==
 
@@ -295,7 +293,7 @@ NOTE: Do NOT enable the throttle if you have installed the [[How to install moto
 
 This feature enables user to limit speed and power when using the bike on public roads (useful in the case the local laws impose such limitations - YOU MUST CHECK YOUR OWN LOCAL LAWS AND COMPLY WITH THEM). It is also possible to disable the throttle function when in Street Mode.
 
-On 860C/850C display you will see the ASSIST label with orange color then street mode is disabled. On SW102, the 
+On 860C/850C display you will see the ASSIST label with orange color when street mode is disabled. On SW102, the white lines around battery symbol, battery SOC and wheel speed will disappear when street mode is disabled.
 
 {|
 | '''Name''' || '''Default value''' || '''Description'''
