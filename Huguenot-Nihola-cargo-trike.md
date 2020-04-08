@@ -1,3 +1,5 @@
+[[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/raw/master/install_TSDZ2/Huguenot_Nihola_cargo_trike/TSDZ2_cargo1.jpg]]
+
 The Nihola is a reasonably light and well designed cargo trike, but while the steering is more sophisticated than a more standard (3 wheel) Bakfiets, these bikes still handle more like a wide plank when cornering. An off-camber turn at speed can be quite a thrill, especially if you are a tall guy.
 I have a fair amount of experience with the Bafang BBS02 and had originally intended to install that motor on it. A few weeks of riding in pedal mode made me rethink things, as my wife will be riding it the most with her only granddaughter aboard, and the moped mode we both love on our BBS02 equipped singles seemed like it could lead to some drama.
 
@@ -17,3 +19,11 @@ The balance of the installation is very easy, with tie wraps everywhere to match
 Note to Nihola -would it really hurt your profit margins if you added a few cable stops to a $3600 bike? Just asking.
 
 The boost feature of the firmware is especially nice with a (now) 40kg bike loaded with 30kg of dog.
+
+[[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/raw/master/install_TSDZ2/Huguenot_Nihola_cargo_trike/TSDZ2_cargo2.jpg]]
+
+[[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/raw/master/install_TSDZ2/Huguenot_Nihola_cargo_trike/TSDZ2_cargo3.jpg]]
+
+[[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/raw/master/install_TSDZ2/Huguenot_Nihola_cargo_trike/TSDZ2_cargo4.jpg]]
+
+[[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/raw/master/install_TSDZ2/Huguenot_Nihola_cargo_trike/TSDZ2_cargo5.jpg]]
