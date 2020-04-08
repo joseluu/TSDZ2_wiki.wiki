@@ -50,7 +50,7 @@ Download and install Eclipse prepared for C/C++ development: "Eclipse IDE for C/
 Start Eclipse and go to Help->Marketplace, wait for the marketplace to update. 
 [[images/Eclipse_Help_Marketplace.png]]
 
-Then type "GNU ARM" in the search field, the top result should show "GNU ARM Eclipse" press the install button. Wait for it to install, Eclipse will ask for a restart, you can do so.
+Then type "GNU ARM" in the search field, the top result should show "GNU MCU Eclipse" press the install button. Wait for it to install, Eclipse will ask for a restart, you can do so.
 [[images/Eclipse_Marketplace.png]]
 
 When Eclipse is restarted close the welcome screen and click in the toolbar on the icon "Packs".
