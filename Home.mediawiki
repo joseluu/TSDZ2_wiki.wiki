@@ -60,7 +60,7 @@ If you prefer to buy a motor and display ready to use with our OpenSource firmwa
 
 There are many online shops selling TSDZ2 motor and the parts for maintenance. You can find on popular ones like [https://www.aliexpress.com/ Aliexpress] or [https://www.ebay.com/ Ebay] but you may want to pay attention to the costs of shipping and custom taxes - for example in Portugal (may be similar in other EU countries), the shipping and handling at customs costs for DHL courier (usually very fast shipping like 5 days) can be a minimum value of 90€ for a part that costs only 15€. For the same part of 15€, you may choose shipping by regular post (usually slow shippinng like 30 days) and you will probably not pay anything for the handling at customs and not even custom taxes.
 
-There are shops that have local stock, and even if the prices are higher than buying directly from China on like Aliexpress, the final price can be lower because you will not have to pay extra costs for handling at customs and custom taxes. [http://www.pswpower.com/ PSWPower] is a popular shop to buy TSDZ2 motor and batteries and that usually have local stock for EU, US and Russia.
+There are shops that have local stock, and even if the prices are higher than buying directly from China on like Aliexpress, the final price can be lower because you will not have to pay extra costs for handling at customs and custom taxes. [http://www.pswpower.com/ PSWPower] is a popular shop and usually have local stock on EU, US and Russia of TSDZ2 motor and batteries.
 
 = Install or update the firmware by yourself =
 
