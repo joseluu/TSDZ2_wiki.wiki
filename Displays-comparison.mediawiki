@@ -40,7 +40,7 @@ __TOC__
 !  !! ......Advantages...... !! ......Disadvantages...... !!
 |-
 | 860C || 
-* clearly better screen light/colors/gama that improves reading on outdoors (even more important for when using sunglasses)<br>
+* much better screen light/colors/gama that improves reading on outdoors (even more important for when using sunglasses)<br>
 * bigger screen of 3.5 inches (although the resolution is the same)<br>
 * buttons<br>
 ** 4 buttons instead of 3 buttons, meaning easier navigation<br>
