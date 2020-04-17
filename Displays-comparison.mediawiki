@@ -1,4 +1,4 @@
-<u>The recommended display is the Bafang 860C/850C</u> because our firmware can be installed without open it, making the process less risky to damage the display itself as also keeping the original water/rain resistance.<br>
+<u>The recommended display is the 860C because our firmware can be installed without open it, has the best screen quality that improves reading on outdoors as also keeps the original water/rain resistance.<br>
 
 860C/850C and SW102 are very different displays, please see next tables to help you decide what may be the best for you.
 
