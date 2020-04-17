@@ -1,7 +1,6 @@
 These notes will help you to install or update the Flexible Open Source firmware on the TSDZ2 motor controller and on the following displays 860C, 850C and SW102.
 
-<u>The recommended display is the 860C</u> because our firmware can be installed without open it, has the best screen quality that improves reading on outdoors as also keeps the original water/rain resistance - [[Displays comparison|see here the displays comparison]]<br>
-See [[Displays comparison | here a comparison table to help you decide what may be the best display for you]].<br>
+<u>The recommended display is the 860C</u> because our firmware can be installed without open it, has the best screen quality that improves reading on outdoors as also keeps the original water/rain resistance.<br> See [[Displays comparison | here a comparison table to help you decide what may be the best display for you]].<br>
 <br>
 '''IMPORTANT NOTES:'''
 * Installing the open source firmware will void your warranty of the TSDZ2 and displays.
