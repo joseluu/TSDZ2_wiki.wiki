@@ -41,16 +41,17 @@ See this page: [[Features and configurations on display|features and configurati
 The TSDZ2 can be quickly and easily installed on different bicycle types, we have some notes and pictures for your reference, see this page: [[How to install TSDZ2 on your bicycle]]
 
 {|
-| '''MTB full suspension''' || '''MTB kid''' || '''Cargo bike'''
+| '''MTB full suspension''' || '''Fat bike''' || '''MTB kid'''
 |-
-| [[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/raw/master/install_TSDZ2/MTB.jpg]] || [[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/raw/master/install_TSDZ2/kid_ebike.jpg]] || 
-[[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/raw/master/install_TSDZ2/cargo_bike.jpg]]
+| [[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/raw/master/install_TSDZ2/MTB.jpg]] || [[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/raw/master/install_TSDZ2/fat_bike.jpg]] || 
+[[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/raw/master/install_TSDZ2/kid_ebike.jpg]]
 |}
 
 {|
-| '''Trike''' ||  '''Hand cycle'''
+| '''Cargo bike''' || '''Trike''' || '''Hand cycle'''
 |-
-| [[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/raw/master/install_TSDZ2/trike.jpg]] ||
+| [[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/raw/master/install_TSDZ2/cargo_bike.jpg]] ||
+[[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/raw/master/install_TSDZ2/trike.jpg]] || 
 [[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/raw/master/install_TSDZ2/hand_cycle.jpg]]
 |}
 
