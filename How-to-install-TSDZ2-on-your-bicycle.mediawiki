@@ -7,24 +7,34 @@ __TOC__
 * '''MTB''': light, TSDZ2 motor adds only 3.6 kgs and a battery of 350Wh adds only 2 kgs
 * '''City commuting''': 45 km/h on city plain roads (with rider of 105 kgs, rear panniers and large 2.2 tires)
 
-[[Casainho full suspension MTB and city commuting | Read more here about Casainho full suspension ebike builds]].
+[[Casainho full suspension MTB and city commuting | Casainho full suspension MTB]].
 
 = Fat bike =
+
+[[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/raw/master/install_TSDZ2/bikesnobyyc-fat_bike/907_Fat_Bike_2020_1-half.jpg]]
 
 [[bikesnobyyc fat bike]]
 
 = MTB 24 wheel for kid =
 
+[[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/raw/master/install_TSDZ2/casainho_kid_MTB_24/01-half.jpg]]
+
 [[Casainho son, kid 8 years old MTB 24'']]
 
 = Cargo bike =
+
+[[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/raw/master/install_TSDZ2/Huguenot_Nihola_cargo_trike/TSDZ2_cargo1-half.jpg]]
 
 [[Huguenot Nihola cargo trike]]
 
 = Trike =
 
+[[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/raw/master/install_TSDZ2/fireflyer451_trike/ICE-Adventure-4B-half.jpg]]
+
 [[fireflyer451 trike]]
 
 = Hand cycle =
+
+[[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/raw/master/install_TSDZ2/jeff.page.rides_hand_cycle/v0.20.0-Handcycle-Coaster-Brk-half.jpg]]
 
 [[jeff.page.rides hand cycle]]
