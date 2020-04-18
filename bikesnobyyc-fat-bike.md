@@ -1,3 +1,7 @@
+[[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/raw/master/install_TSDZ2/bikesnobyyc-fat_bike/907_Fat_Bike_2020_Nipika_Resort.jpg]]
+
+[[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/raw/master/install_TSDZ2/bikesnobyyc-fat_bike/907_Fat_Bike_2020_1.jpg]]
+
 A fat bike conversion with a TSDZ2 is entirely possible, but there are a few important considerations that need to be addressed. The discussion below relates to a conversion I did in 2020 on my 907 aluminum fat bike (2013 model) with 4.8” tires.
 1. First, I would recommend a 48V motor and 52V battery for this purpose. A fat bike will spend more time at lower RPM and will require more power and create greater loads when riding winter trails; by using a 48/52V setup, you can maximize power and minimize heat. Consider having a temperature sensor installed if you’re really worried about heat, but I just set mine up for 15A maximum battery draw and it hasn’t posed any problems – besides, I want the throttle (see below). I see short peaks of 700W+ on steep terrain, but for the most part my motor is running at 300-400W.
 2. You’ll need a fat bike extension and longer crank spindle to fit your bottom bracket (fat bike BBs are typically 100-120mm wide). You can find these online from a number of sellers, but you’ll need to tap threads into the motor’s spindle housing to thread the adapter onto the TSDZ2. Tapping these threads presents a problem without the necessary tools and an alignment jig. If you’re buying a new motor, I would highly recommend buying it from EcoCycles with their extension kit (https://www.eco-ebike.com/collections/tsdz2-accessories-parts/products/tsdz2-upgrade-bottom-bracket-axle-extension-in-92mm-100mm-120mm) – they will tap the threads for you and install the extension, saving you a lot of time and hassle. Their kit works perfectly and comes with all the hardware for fitting the TSDZ2 onto a fat bike.
@@ -11,3 +15,13 @@ The standard TSDZ2 crank arms result in the pedals being much too far apart. On 
 9. Finally, I changed my cassette on this build to a 10-speed 11-42T (SunRace). The bike started out as a 2x10 setup with an 11-36T cassette and 36/22T chainrings, but I lost some low-end gearing when I switched to the 30T single chainring. If you have a newer bike, this might not be an issue at all, but this bike is a 2013 model with Shimano XT parts from that year. I would say the gearing is now perfect and the bike can climb even the steepest snow-covered trails. Converting an older 10-speed to such a wide cassette can cause problems with reaching the large cog, and I used a longer B-screw for the derailleur to make it work. Another option is to buy a new rear derailleur to handle the extra teeth, or use a GoatLink (https://www.wolftoothcomponents.com/products/goatlink) to improve your existing derailleur capacity. This can be a bit hit and miss, but it should work. Make sure to keep enough chain in contact with the smaller cogs to avoid slippage under load.
 There you have it – a custom TSDZ2 fat bike that can handle anything you throw at it. I regularly ride this bike on winter trails in the mountains west of Calgary and it has performed extremely well. There were some minor teething problems at the start just keeping the motor from coming loose and moving around, but the custom bracket now keeps it all in place and I’ve had no further issues. The bike can handle the steepest terrain one would think of riding, and the top speed is still around 34kmh
 with the 30T chainring and 11T rear cog. I hope you find my experiences useful for your own fat bike conversion.
+
+[[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/raw/master/install_TSDZ2/bikesnobyyc-fat_bike/907_Fat_Bike_2020_2.jpg]]
+
+[[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/raw/master/install_TSDZ2/bikesnobyyc-fat_bike/907_Fat_Bike_2020_3.jpg]]
+
+[[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/raw/master/install_TSDZ2/bikesnobyyc-fat_bike/907_Fat_Bike_2020_mount_1.jpg]]
+
+[[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/raw/master/install_TSDZ2/bikesnobyyc-fat_bike/907_Fat_Bike_2020_mount_2.jpg]]
+
+[[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/raw/master/install_TSDZ2/bikesnobyyc-fat_bike/907_Fat_Bike_2020_mount_3.jpg]]
