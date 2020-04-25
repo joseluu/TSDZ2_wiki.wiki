@@ -2,7 +2,7 @@ __TOC__
 
 = Wire the STLinkV2 to the TSDZ2 wheel speed sensor cable =
 
-The microcontroller chip that need to be flashed with the firmware is the STM8S105. The needed wires from the STLinkV2 are GND, RST and SWIM, which are to be connected to pins on the plug for the wheel speed sensor cable.
+The microcontroller chip that need to be flashed with the firmware is the STM8S105. The needed wires from the STLinkV2 are GND, 5V and SWIM, which are to be connected to pins on the plug for the wheel speed sensor cable.
 
 You can either connect directly to those pins, or acquire and set up a plug to connect to that cable.
 
@@ -48,6 +48,8 @@ Example of my wiring:
 # [https://www.st.com/en/development-tools/stvp-stm32.html Download STVP for Windows here]. This software is from the STM8S105 manufacture for flashing the firmware. NOTE: if you are on Linux or MAC, you can use other alternative tool. For instance, [https://opensourceebikefirmware.bitbucket.io/development_tsdz2/Various--2018.04.18_-_original_firmware_and_debug_session_using_OpenOCD.html on Linux you can use stm8flash].
 # [https://github.com/OpenSource-EBike-firmware/TSDZ2-Smart-EBike/releases Download the firmware hex file from here]. Pick the file with name TSDZ2_xxxxxxx.hex.
 # Flash the firmware (Program Memory tab) with the motor controller powered on. Select the proper processor type, both the TSDZ2 controller and the LCD3 display use a stm8s105x6 processor.
+
+If flashing does not work, try turning on the display.
 
 == Flash firmware on Linux ==
 
