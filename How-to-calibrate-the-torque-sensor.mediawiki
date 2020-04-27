@@ -2,8 +2,9 @@ __TOC__
 
 = Why it is important to calibrate the torque sensor? =
 
-Some torque sensors on TSDZ2 were found to have low sensitivity / very short kind of linear zone only up to 15 kgs while other up to 45 kgs, as also left pedal having relatively less sensitivity. As comparison, riders can do peaks of 40 or 60 kgs on my pedals without taking my butt from the saddle.<br>
+Almost every torque sensors on TSDZ2 is different and reports different values for the same weight on the pedals. Some have low sensitivity / very short linear zone only up to 15 kgs while others up to 45 kgs, as also different sensitivity on left and right pedals. As comparison, riders like me can do peaks of 40 or 60 kgs on pedals without lift the butt from the saddle.<br>
 <br>
+
 Why this is important? because if you want the best motor response and natural feeling of a bicycle, the torque sensor needs to work/be linear the best possible. Also, this is the only way to trust on the measurements shown on display for the pedal human power.
 
 Here is TSDZ2 1 and TSDZ2 2 the torque sensors measurements - the torque sensor of TSDZ2 2 is way better!!, here the comparison:
@@ -19,10 +20,22 @@ Notes:
 #One torque sensor seems to measure the similar values for both left and right pedals while the other does not (the left pedal has lower sensitivity).
 #The one that is worst on 1. is also worst on 2. So, clearly there are torque sensors that are worst than the others.
 
+Explanation of torque sensor calibration done by an user on the forum:
+
+The basic idea is that the values the torque sensor reports (raw values) are different for almost every TSDZ2 out there. To normalize the values curve, you need to measure the value on the torque sensor for various known weights. This way the firmware can build a curve and map torque sensor values to actual weight on the pedals.
+
+So you need to have a set of known weights (or use a luggage scale as some have done) and put these weights on the pedals while pressing the brakes so the bike doesn’t move and with crank arms parallel to the ground.
+
+You then write down the torque sensor value and the weight that was on it. For both left and right (they have different values).
+
+Once done, enter them in the google docs to have the curve so you can see if you didn’t make a mistake (curve should not have drastic spikes or you probably made an error in measuring), and you can also use it to interpolate missing weights if you don’t have a good range of available weights.
+
+You then enter all this in the display configurations menu. The weight reported in the firmware after calibration should match the weight in kg of whatever is on the pedal with crank arm parallel to the ground at that moment. In my experience it’s not ultra accurate but should be within a kilo or two of the actual weight in kg.
+
 = How to calibrate your torque sensor =
 
 * go to Technical configuration menu to see torque sensor ADC value in real time
-* use weights, your own known weight, weight from other members of your family or friends (mainly others with different value), put them on each pedal only (the pedal must be parallel to the ground)
+* use weights, your own known weight, weight from other members of your family or friends (mainly others with different value), put them on each pedal only (the pedal crank arms must be parallel to the ground)
 * take note of each weight value and ADC value (for your own weight measurement, you can lean the bike against a wall, hold the brakes and stand on pedal)
 * choose 8 points, first one with 0 weight value and last one with your weight
 * [https://docs.google.com/spreadsheets/d/1OwM1yURzHkPsrL9uz8oNlX6FHGzw_nr2TolGgUH9oy4/edit?usp=sharing|make a copy of this calc sheet as seen on the next image]. Edit the weight and ADC values on the table and the graph will update automatically, choose the other 6 points near the knee zone as seen on the graph and not on flat zones. You can extrapolate some points if you don´t have the weights, follow the curve on the graph but try to validate with real measurements:
