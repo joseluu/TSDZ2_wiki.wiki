@@ -20,17 +20,17 @@ Notes:
 #One torque sensor seems to measure the similar values for both left and right pedals while the other does not (the left pedal has lower sensitivity).
 #The one that is worst on 1. is also worst on 2. So, clearly there are torque sensors that are worst than the others.
 
-Explanation of torque sensor calibration done by an user on the forum:
+Explanation of torque sensor calibration done by an user on the forum:<br>
+<br>
+''The basic idea is that the values the torque sensor reports (raw values) are different for almost every TSDZ2 out there. To normalize the values curve, you need to measure the value on the torque sensor for various known weights. This way the firmware can build a curve and map torque sensor values to actual weight on the pedals.''
 
-The basic idea is that the values the torque sensor reports (raw values) are different for almost every TSDZ2 out there. To normalize the values curve, you need to measure the value on the torque sensor for various known weights. This way the firmware can build a curve and map torque sensor values to actual weight on the pedals.
+''So you need to have a set of known weights (or use a luggage scale as some have done) and put these weights on the pedals while pressing the brakes so the bike doesn’t move and with crank arms parallel to the ground.''
 
-So you need to have a set of known weights (or use a luggage scale as some have done) and put these weights on the pedals while pressing the brakes so the bike doesn’t move and with crank arms parallel to the ground.
+''You then write down the torque sensor value and the weight that was on it. For both left and right (they have different values).''
 
-You then write down the torque sensor value and the weight that was on it. For both left and right (they have different values).
+''Once done, enter them in the google docs to have the curve so you can see if you didn’t make a mistake (curve should not have drastic spikes or you probably made an error in measuring), and you can also use it to interpolate missing weights if you don’t have a good range of available weights.''
 
-Once done, enter them in the google docs to have the curve so you can see if you didn’t make a mistake (curve should not have drastic spikes or you probably made an error in measuring), and you can also use it to interpolate missing weights if you don’t have a good range of available weights.
-
-You then enter all this in the display configurations menu. The weight reported in the firmware after calibration should match the weight in kg of whatever is on the pedal with crank arm parallel to the ground at that moment. In my experience it’s not ultra accurate but should be within a kilo or two of the actual weight in kg.
+''You then enter all this in the display configurations menu. The weight reported in the firmware after calibration should match the weight in kg of whatever is on the pedal with crank arm parallel to the ground at that moment. In my experience it’s not ultra accurate but should be within a kilo or two of the actual weight in kg.''
 
 = How to calibrate your torque sensor =
 
