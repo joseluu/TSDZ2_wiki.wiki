@@ -36,6 +36,19 @@ This is free software; see the source for copying conditions.  There is NO
 warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
 </pre>
 
+==== Install Toolchain on Windows ====
+Currently the build did not work for me on Windows (even after installing gnu make and find and placing them to the PATH). Easiest way to at least compile (not debug) on Windows for me was by using the [https://www.windowscentral.com/install-windows-subsystem-linux-windows-10 The Linux Subsystem].
+After install issue
+<pre style="color: silver; background: black;">
+apt update
+apt install wget bzip2 make
+wget "https://developer.arm.com/-/media/Files/downloads/gnu-rm/9-2019q4/gcc-arm-none-eabi-9-2019-q4-major-x86_64-linux.tar.bz2?revision=108bd959-44bd-4619-9c19-26187abf5225&la=en&hash=E788CE92E5DFD64B2A8C246BBA91A249CB8E2D2D" -O gcc-arm-none-eabi.tar.bz2
+tar xvf gcc-arm-none-eabi.tar.bz2
+mv gcc-arm-none-eabi-*-major /opt/gcc-arm-none-eabi
+echo "export PATH=/opt/gcc-arm-none-eabi/bin:$PATH" >> ~/.bashrc
+source ~/.bashrc
+</pre>
+you can now cd to the place where the sourcecode is located on your windows under /mnt/c/ and run make all or one of the release*.sh scripts.
 
 == Step 2 - Install JDK ==
 Download and install the most current version of jdk (Java Development Kit) from the Oracle  [https://www.oracle.com/technetwork/java/javase/downloads/index.html website].
