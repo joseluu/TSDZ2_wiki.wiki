@@ -101,6 +101,14 @@ Solutions:
 
 To repair, I exchanged the PAS sensor to a new one from a broken motor controller I had, by cutting the original 4 color wires of the old one to solder the wires of the new one. This time I put 2 little washers between the PAS sensor and the place it is screwed so it is now far way about 1 millimeter and with this I hope it will not be sanded enough, by the torque sensor, to fail. Other option to repair could be simple exchange for a new motor controller however I would need also to put that 2 little washers under the PAS sensor.
 
+== Rider max weight ==
+
+TSDZ2 should work well for riders up to 100 kgs. For higher values like 110 kgs, it will also work but it is recommended to avoid doing big impulses (put full rider weight on the pedals) and with high gear, at startup.
+
+Casainho wrote:  After using TSDZ2 for more than 2 years (since begin of 2018), on different bicycles and with different TSDZ2 motors, doing both MTB and city commuting, with my weight around 105 kgs, I never had a problem.<br>
+On 2020, my weight increased to 111 kgs and one day at city I did a big impulse at start pedaling, while I was standing on the pedals with a high gear, the central tubular shaft of the torque sensor broke doing a big cracking noise.
+Everything went back to normal after I exchanged for a new torque sensor and now I will avoid to do that big impulses on the pedals and with high gear.
+
 == Max speed ==
 
 Casainho wrote: I go relatively easy to 45 km/h on flat roads in my city and to 50 km/h on slight descents, but, with me pedaling and giving about 150W myself and with the following conditions:
