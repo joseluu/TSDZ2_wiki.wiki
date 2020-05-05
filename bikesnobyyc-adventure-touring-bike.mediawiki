@@ -1,8 +1,11 @@
+= Adventure Touring Bike =
+
 [[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/raw/master/install_TSDZ2/bikesnobyyc-adventure_touring_bike/Lynskey_Ridgeline_2.jpg]]
 
-= Adventure Touring Bike =
 In late 2019, I converted my adventure touring bike to electric using a TSDZ2 motor with open-source firmware. This bike was originally built for rougher touring trips and was my trusty companion on a lengthy trip from Victoria Falls to Cape Town in 2015. I’m quite attached to this bike because of that trip, but since it wasn’t seeing much use recently, I decided to convert it to electric to breath some new life into it. I now use it regularly as a heavy-duty commuter/winter bike, and plan to do some more touring with it in the future.<br>
-<br>
+
+[[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/raw/master/install_TSDZ2/bikesnobyyc-adventure_touring_bike/Lynskey_Ridgeline_1.jpg]]
+
 The bike is based on a 2015 Lynskey Ridgeline 29 hard-tail titanium frame with a 100mm travel fork. To make sure the bike
 worked for long-distance adventures, it needed to meet the following objectives:<br>
 <br>
