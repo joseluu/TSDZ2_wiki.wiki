@@ -38,3 +38,9 @@ __TOC__
 [[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/raw/master/install_TSDZ2/jeff.page.rides_hand_cycle/v0.20.0-Handcycle-Coaster-Brk-half.jpg]]
 
 [[jeff.page.rides hand cycle]]
+
+= Adventure Touring Bike =
+
+[[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/raw/master/install_TSDZ2/bikesnobyyc-adventure_touring_bike/Lynskey_Ridgeline_2_half.jpg]]
+
+[[bikesnobyyc adventure touring bike]]
