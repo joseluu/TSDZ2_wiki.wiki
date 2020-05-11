@@ -26,8 +26,9 @@ NOTE: Both displays have 3 different main screens and each one have his own cust
 * Change assist level: UP or DOWN click
 * Turn on/off the lights: UP long press
 * Walk assist: DOWN long press (walk assist is only enabled while DOWN button is pressed)
-* Street mode on/off: simultaneous DOWN and ON/OFF, long press
-* Motor max power: simultaneous UP and ON/OFF, long press
+* Street mode on/off: click first on DOWN and then ON/OFF long press
+* Motor max power: click first on UP and then ON/OFF long press
+* Virtual throttle: after enter on Motor max power, click again first on UP and then ON/OFF long press
 * Alternate main screen: ON/OFF click
 * Show fields labels (SW102 only): M click
 * Enter configurations screen: simultaneous ON/OFF, UP and DOWN, long press
