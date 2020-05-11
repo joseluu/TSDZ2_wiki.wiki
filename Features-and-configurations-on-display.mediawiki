@@ -199,6 +199,8 @@ Before you enable the "calibration", you MUST calibrate your torque sensor by fo
 |-
 | Calibration || disabled || Enable the torque sensor full calibration.
 |-
+| Torque sensor filter / Torq s fil || 20 || Amount of filtering of the torque sensor signal. 100 is max filtering but also a more delayed motor response. This filter is only applied if torque sensor calibration is enabled.
+|-
 | Start pedal ground / Pedal ground || left || For the calibration to work, you need to power on the system while keeping the pedals in the vertical position and without touching them or moving the bicycle. One of the pedals must be near the ground, you can select here your preferred pedal.
 |-
 | Left weight 1 / L weight 1 || 0 || Set the first weight value for the left pedal.
@@ -342,6 +344,14 @@ You can disable, set to manual or automatic the thresholds.
 |-
 | Cadence fast stop / Cadenc stp || enable || Enable for regular bicycles and disable for some full suspension bicycles, if you feel the motor stops while you are pedaling.
 |-
+| ADC lights offset / ADC lights || 1 || Amount of ADC steps of battery current - this value should help to avoid motor lack of power when lights are enabled and connected.
+|-
+| Virtual throttle step / V thr step || 10 || Amount steps for each increase and decrease of Virtual throttle.
+|-
+| Coast brake / Coast brak || disabled || Need to be enabled if you have a TSDZ2 coast brake version.
+|-
+| Coast brake ADC / Coa bk ADC || 25 || Sensibility of coast brake, in ADC steps to consider brake when pushing pedals backwards.
+|-
 | Odometer || 0 || This field shows current odometer value. You can also edit the value, like set to 0 to reset the odometer.
 |-
 | Assist w/o pedal rot || disable || Enable to get motor assistance once you press the pedals even without rotating them. Recommended to keep disabled if you do not have brake sensors installed.
@@ -366,6 +376,8 @@ The auto power off timer counter is reset when wheel speed or battery current hi
 | Units || SI || Set units to SI or Imperial.
 |-
 | LCD type (850C only) || x || This is read only and is the LCD type on the display and is relevant for developers. Actual options are ILI9481, ST7796 and unknown.
+|-
+| Reset BLE connections / Reset BLE || no || Set to yes to reset current Bluetooth pairing. Reset the system after reset the BLE connection.
 |-
 | Reset to defaults || no || Set yes to reset all the configurations to default values.
 |}
