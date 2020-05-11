@@ -1,8 +1,8 @@
 __TOC__
 
-If your are looking for previous version information: [[Features and configurations on display 850C_SW102_v0.7.0]].
+If your are looking for previous version information: [[Features and configurations on display 860C_850C_SW102_v0.8.0]].
 
-The following only applies to TSDZ2 motor controller firmware version 0.57.0, 860C, 850C and SW102 displays firmware 0.8.0.
+The following only applies to TSDZ2 motor controller firmware version 1.0.0-alpha.x and 860C, 850C and SW102 displays firmware 1.0.0-alpha.x.
 
 ''' CAUTION: ''' due to any possible existing bug on the firmware or user incorrect configuration, the motor controller may burn and/or the motor and bicycle wheel may start to run very fast at max power - please be very careful when installing the firmware and keep the bicycle back wheel on the air, have brake sensors installed and the possibility with easy access to quick cut the battery power like removing the battery connector to the TSDZ2.
 
