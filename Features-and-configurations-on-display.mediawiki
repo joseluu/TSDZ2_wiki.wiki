@@ -340,6 +340,8 @@ You can disable, set to manual or automatic the thresholds.
 {|
 | '''Name''' || '''Default value''' || '''Description'''
 |-
+| Cadence fast stop / Cadenc stp || enable || Enable for regular bicycles and disable for some full suspension bicycles, if you feel the motor stops while you are pedaling.
+|-
 | Odometer || 0 || This field shows current odometer value. You can also edit the value, like set to 0 to reset the odometer.
 |-
 | Assist w/o pedal rot || disable || Enable to get motor assistance once you press the pedals even without rotating them. Recommended to keep disabled if you do not have brake sensors installed.
