@@ -4,20 +4,21 @@ __TOC__
 
 '''WARNING:''' There is no way to backup the original bootloader and firmware. Once you erase, booth original bootloader and firmware you will be erased forever.
 
-Download the firmware binary file from here: https://github.com/OpenSource-EBike-firmware/Color_LCD/releases
-
-= How to open the SW102 and solder SWD wires =
+= Open the SW102 and solder SWD wires =
 
 There are 2 ways to open and the recommended one is by cutting a side part because in the end the SW102 will be same water resistant just like original. Also developers will be able to debug while use the keypad.
 
 # [[Open SW102 by cutting a side part and solder SWD wires]]
 # [[Open SW102 by cutting keypad base and solder SWD wires]]
 
-= Install the ST-LINK software =
-Before connecting the ST-LINK to your machine (Windows or Linux), download the driver [https://www.st.com/en/development-tools/stsw-link009.html]. Scroll down to the bottom of the page to the "GET SOFTWARE" section and download "STSW-LINK009".
+= Download the firmware =
+Download the latest version of the firmware from [[https://github.com/OpenSource-EBike-firmware/SW102_LCD_Bluetooth/releases|here]].  You will only need the `sw102-full-x.y.z.hex` file for now.  For any later updates you'll just use our bluetooth bootloader and update the software via your Android or iOS phone.
 
-= Stand Alone Programming for Windows =
-For Windows we packed a stand alone flash program. Download [https://github.com/OpenSource-EBike-firmware/Color_LCD/blob/master/Bafang_LCD_SW102/SW102_First_Install_Windows.zip?raw=true|this zip file] and unzip it somewhere on your computer. Download the latest full version hex file from [https://github.com/OpenSource-EBike-firmware/SW102_LCD_Bluetooth/releases] into the unzipped "SW102_First_Install_Windows" folder.<br>
+= ST-LINK driver (Windows only) =
+Before connecting the ST-LINK to your machine, download the driver [https://www.st.com/en/development-tools/stsw-link009.html]. Scroll down to the bottom of the page to the "GET SOFTWARE" section and download "STSW-LINK009".
+
+= Standalone flash method (Windows only) =
+For Windows we packed a stand alone flash program. Download [[https://github.com/OpenSource-EBike-firmware/Color_LCD/blob/master/Bafang_LCD_SW102/SW102_First_Install_Windows.zip?raw=true|this zip file]] and unzip it somewhere on your computer. Download the latest full version hex file from [https://github.com/OpenSource-EBike-firmware/SW102_LCD_Bluetooth/releases] into the unzipped "SW102_First_Install_Windows" folder.<br>
 Now you can hit "start.bat" and follow the instructions on the screen!<br>
 Common error message are:<br><br>
 No STLink connected at all (or no drivers installed):
@@ -29,184 +30,128 @@ Connection to the SW102 wrong or bad:
 If everything went well it should look like this:
 [[https://github.com/OpenSource-EBike-firmware/Color_LCD/blob/master/Bafang_LCD_SW102/STLink_FlashingOK.jpg]]
 
-== Done! ==
-If all went well you can now see the GUI running on our device (with a simulated motor).  If something doesn't work please capture any console output, and describe what happened in a [https://github.com/OpenSource-EBike-firmware/SW102_LCD_Bluetooth/issues|github bug report] - we will help.
-<br>
-<br>
+= Manual flash method (Windows/Linux/MacOS) =
 
-= Flashing on Linux =
+== Install OpenOCD ==
+OpenOCD is a great free tool that we will use to talk to the SW102 with the ST-LINK. 
 
-You will need the `openocd` program - e.g. on ubuntu/debian `sudo apt install openocd`.
+Windows: [http://gnutoolchains.com/arm-eabi/openocd/|download the binaries from here].
 
-If trying the solderless install option, the utility `run-one-until-success` is very helpful to wrap the command and have it perpetually retry until it succeeds.  Otherwise, you can omit that commands.
+Linux: e.g. on ubuntu/debian 
+```
+sudo apt install openocd
+```
 
-Adapt the following to your image filename and .cfg file locations:
+MacOS: e.g. with Homebrew
+```
+brew install open-ocd
+```
 
- IMG=~/Downloads/sw102-full-0.19.11.hex
- # Erase:
- run-one-until-success /usr/bin/openocd -f /usr/share/openocd/scripts/interface/stlink-v2.cfg -f /usr/share/openocd/scripts/target/nrf51.cfg -c "init; reset init; nrf51 mass_erase; shutdown"
- # Flash
- run-one-until-success /usr/bin/openocd -f /usr/share/openocd/scripts/interface/stlink-v2.cfg -f /usr/share/openocd/scripts/target/nrf51.cfg -c "init; reset init; flash write_image erase $IMG; verify_image $IMG; echo FLASHED; reset halt; resume; shutdown"
+== Test the electrical connection ==
 
-Example output from a successful erase:
+It's time to connect your ST-LINK, your SW102 and your machine! Your SW102 will turn on (it will take Windows a minute to install the drivers).  If you have the SW102 already connected to your battery pack, make sure the battery is **OFF** while doing this installation. The power for your SW102 will come from the ST-LINK **ONLY**.
 
- Open On-Chip Debugger 0.10.0   
- Licensed under GNU GPL v2                                
- For bug reports, read                                    
-         http://openocd.org/doc/doxygen/bugs.html
- Info : auto-selecting first available session transport "hla_swd". To override use 'transport select <transport>'.
- Info : The selected transport took over low-level target control. The results might differ compared to plain JTAG/SWD
- adapter speed: 1000 kHz     
- Info : Unable to match requested speed 1000 kHz, using 950 kHz
- Info : Unable to match requested speed 1000 kHz, using 950 kHz                                                    
- Info : clock speed 950 kHz                                                                                           
- Info : STLINK v2 JTAG v31 API v2 SWIM v7 VID 0x0483 PID 0x3748                                                       
- Info : using stlink api v2                                                                                           
- Info : Target voltage: 3.174902                               
- Info : nrf51.cpu: hardware has 4 breakpoints, 2 watchpoints   
- target halted due to debug-request, current mode: Thread      
- xPSR: 0xc1000000 pc: 0xfffffffe msp: 0xfffffffc               
- Info : nRF51822-QFAC(build code: A1) 256kB Flash              
- shutdown command invoked 
-
-Example output from a successful flash.
-
- Open On-Chip Debugger 0.10.0
- Licensed under GNU GPL v2
- For bug reports, read
-         http://openocd.org/doc/doxygen/bugs.html
- Info : auto-selecting first available session transport "hla_swd". To override use 'transport select <transport>'.
- Info : The selected transport took over low-level target control. The results might differ compared to plain JTAG/SWD
- adapter speed: 1000 kHz
- Info : Unable to match requested speed 1000 kHz, using 950 kHz
- Info : Unable to match requested speed 1000 kHz, using 950 kHz
- Info : clock speed 950 kHz
- Info : STLINK v2 JTAG v31 API v2 SWIM v7 VID 0x0483 PID 0x3748
- Info : using stlink api v2
- Info : Target voltage: 3.176471
- Info : nrf51.cpu: hardware has 4 breakpoints, 2 watchpoints
- target halted due to debug-request, current mode: Thread
- xPSR: 0xc1000000 pc: 0xfffffffe msp: 0xfffffffc
- auto erase enabled
- Info : nRF51822-QFAC(build code: A1) 256kB Flash
- Info : Padding image section 0 with 2112 bytes
- Info : Padding image section 1 with 32 bytes
- Info : Padding image section 2 with 17680 bytes
- Info : Padding image section 3 with 428 bytes
- Warn : using fast async flash loader. This is currently supported
- Warn : only with ST-Link and CMSIS-DAP. If you have issues, add
- Warn : "set WORKAREASIZE 0" before sourcing nrf51.cfg to disable it
- target halted due to breakpoint, current mode: Thread
- xPSR: 0x61000000 pc: 0x2000001e msp: 0xfffffffc
- Warn : Adding extra erase range, 00000000 to 0x00000013
- Warn : using fast async flash loader. This is currently supported
- Warn : only with ST-Link and CMSIS-DAP. If you have issues, add
- Warn : "set WORKAREASIZE 0" before sourcing nrf51.cfg to disable it
- target halted due to breakpoint, current mode: Thread
- xPSR: 0x61000000 pc: 0x2000001e msp: 0xfffffffc
- wrote 262380 bytes from file /home/james/sw102-full-0.19.11.hex in 11.533142s (22.217 KiB/s)
- target halted due to breakpoint, current mode: Thread
- xPSR: 0x61000000 pc: 0x2000002e msp: 0xfffffffc
- target halted due to breakpoint, current mode: Thread
- xPSR: 0x61000000 pc: 0x2000002e msp: 0xfffffffc
- target halted due to breakpoint, current mode: Thread
- xPSR: 0x61000000 pc: 0x2000002e msp: 0xfffffffc
- target halted due to breakpoint, current mode: Thread
- xPSR: 0x61000000 pc: 0x2000002e msp: 0xfffffffc
- target halted due to breakpoint, current mode: Thread
- xPSR: 0x61000000 pc: 0x2000002e msp: 0xfffffffc
- verified 240964 bytes in 1.640199s (143.468 KiB/s)
- FLASHED
- target halted due to debug-request, current mode: Thread
- xPSR: 0xc1000000 pc: 0x000006d0 msp: 0x000007c0
- shutdown command invoked
-
-
-= Legacy Manual Installation (Skip this if you use the tool above) =
-==  Install the OpenOCD software ==
-After installing the ST-LINK driver, we need OpenOCD. OpenOCD is a great free tool that we will use to talk to the SW102 with the ST-LINK. [http://gnutoolchains.com/arm-eabi/openocd/|Download the binaries here].
-
-We will use version 20190210, extract the files to a folder.
-
-== Download sw102-full-xxx.hex ==
-Of course, you need our firmware.  Download the latest version from [https://github.com/OpenSource-EBike-firmware/SW102_LCD_Bluetooth/releases|here] into your openocd/bin directory.  You will only need the sw102-full-0.19.xxx.hex file for now.  For any later updates you'll just use our bluetooth bootloader and update the software via your Android or iOS phone.
-
-== Test your electrical connection to the SW102 ==
-It's time to connect your ST-LINK, your SW102 and your machine! Your SW102 will turn on and it will take Windows a minute to install the drivers.  If you have the SW102 already connected to your battery pack, make sure the battery is **OFF** while doing this installation.  The power for your SW102 will come from the ST-LINK **ONLY**.
-
-Open a terminal and navigate to the openocd/bin/ folder (tip: open the folder from the explorer and in the path bar type "cmd", a command prompt opens located on the folder directly). Run the following command to start OpenOCD and connect the ST-LINK:
-
+Windows:
 ```
 openocd -f ..\share\openocd\scripts\interface\stlink.cfg -f ..\share\openocd\scripts\target\nrf51.cfg
+```
+Linux/MaxOS:
+```
+openocd -f $(dirname $(which openocd))/../share/openocd/scripts/interface/stlink-v2.cfg -f $(dirname $(which openocd))/../share/openocd/scripts/target/nrf51.cfg
 ```
 
 You should then see something like this:
 
 ``` 
-Open On-Chip Debugger 0.9.0 (2019-02-10)
+Open On-Chip Debugger 0.10.0
 [...]
-Info: STLINK V2J17S4 (API V2) VID:PID 0483:3748
-Info: Target voltage: 3.237541
-Info: nrf51.cpu: hardware has 4 breakpoints, 2 watchpoints
+Info : STLINK v2 JTAG v29 API v2 SWIM v7 VID 0x0483 PID 0x3748
+Info : using stlink api v2
+Info : Target voltage: 3.242857
+Info : nrf51.cpu: hardware has 4 breakpoints, 2 watchpoints
 ```
 
 If it instead says:
-
-> Error: open failed
+```
+Error: open failed
+```
 
 That means your ST-LINK is not found via USB
 
 If it says:
-
-> Error: init mode failed (unable to connect to the target)
+```
+Error: init mode failed (unable to connect to the target)
+```
 
 That means there is something wrong with the four wires from the ST-LINK to the SW-102.
 
 After confirming OpenOCD can see your board, press ctrl-C to exit.
 
-## Program the firmware into the SW102
+== Erase/flash ==
 
-Okay - you are now ready to paste in this long command line:
+Tip (Linux only): if trying the solderless install option, the utility `run-one-until-success` is very helpful to wrap the command and have it perpetually retry until it succeeds.
 
+Windows:
 ```
 openocd -f ..\share\openocd\scripts\interface\stlink.cfg -f ..\share\openocd\scripts\target\nrf51.cfg -c "init; reset init; nrf51 mass_erase; flash write_image sw102-full-0.19.xxx.hex; verify_image sw102-full-0.19.xxx.hex; echo FLASHED; reset halt; resume; shutdown"
 ```
 
-You should see output like the following.  
-
+Linux/MacOS:
 ```
-Open On-Chip Debugger 0.10.0+dev-00921-g263deb38 (2019-07-24-09:12)
+IMG=~/Downloads/sw102-full-0.19.11.hex
+openocd -f $(dirname $(which openocd))/../share/openocd/scripts/interface/stlink-v2.cfg -f $(dirname $(which openocd))/../share/openocd/scripts/target/nrf51.cfg -c "init; reset init; nrf51 mass_erase; flash write_image $IMG; verify_image $IMG; echo FLASHED; reset halt; resume; shutdown"
+```
+
+Example output from a successful erase/flash:
+```
+Open On-Chip Debugger 0.10.0
 Licensed under GNU GPL v2
 For bug reports, read
 	http://openocd.org/doc/doxygen/bugs.html
 Info : auto-selecting first available session transport "hla_swd". To override use 'transport select <transport>'.
 Info : The selected transport took over low-level target control. The results might differ compared to plain JTAG/SWD
-Info : clock speed 1000 kHz
-Info : STLINK V2J29S7 (API v2) VID:PID 0483:3748
-Info : Target voltage: 2.938277
+adapter speed: 1000 kHz
+Info : Unable to match requested speed 1000 kHz, using 950 kHz
+Info : Unable to match requested speed 1000 kHz, using 950 kHz
+Info : clock speed 950 kHz
+Info : STLINK v2 JTAG v29 API v2 SWIM v7 VID 0x0483 PID 0x3748
+Info : using stlink api v2
+Info : Target voltage: 3.254183
 Info : nrf51.cpu: hardware has 4 breakpoints, 2 watchpoints
-Info : Listening on port 3333 for gdb connections
 target halted due to debug-request, current mode: Thread 
-xPSR: 0xc1000000 pc: 0x000006d0 msp: 0x000007c0
-Info : nRF51822-QFAC(build code: A1) 256kB Flash
-Info : Flash write discontinued at 0x000007c0, next section at 0x00001000
+xPSR: 0xc1000000 pc: 0xfffffffe msp: 0xfffffffc
+Warn : Unknown device (HWID 0x000000d6)
+Info : Padding image section 0 with 2112 bytes
+Info : Padding image section 1 with 32 bytes
+Info : Padding image section 2 with 17680 bytes
+Info : Padding image section 3 with 428 bytes
 Warn : using fast async flash loader. This is currently supported
 Warn : only with ST-Link and CMSIS-DAP. If you have issues, add
-Warn : "set WORKAREASIZE 0" before sourcing nrf51.cfg/nrf52.cfg to disable it
-Info : Padding image section 1 at 0x0001afe0 with 32 bytes
-Info : Flash write discontinued at 0x000334d4, next section at 0x0003ac00
+Warn : "set WORKAREASIZE 0" before sourcing nrf51.cfg to disable it
+target halted due to breakpoint, current mode: Thread 
+xPSR: 0x61000000 pc: 0x2000001e msp: 0xfffffffc
 Warn : using fast async flash loader. This is currently supported
 Warn : only with ST-Link and CMSIS-DAP. If you have issues, add
-Warn : "set WORKAREASIZE 0" before sourcing nrf51.cfg/nrf52.cfg to disable it
-Info : Padding image section 3 at 0x0003fa54 with 428 bytes
-Warn : using fast async flash loader. This is currently supported
-Warn : only with ST-Link and CMSIS-DAP. If you have issues, add
-Warn : "set WORKAREASIZE 0" before sourcing nrf51.cfg/nrf52.cfg to disable it
-Warn : using fast async flash loader. This is currently supported
-Warn : only with ST-Link and CMSIS-DAP. If you have issues, add
-Warn : "set WORKAREASIZE 0" before sourcing nrf51.cfg/nrf52.cfg to disable it
+Warn : "set WORKAREASIZE 0" before sourcing nrf51.cfg to disable it
+target halted due to breakpoint, current mode: Thread 
+xPSR: 0x61000000 pc: 0x2000001e msp: 0xfffffffc
+wrote 261216 bytes from file ~/Downloads/sw102-full-0.19.11.hex in 5.122993s (49.794 KiB/s)
+target halted due to breakpoint, current mode: Thread 
+xPSR: 0x61000000 pc: 0x2000002e msp: 0xfffffffc
+target halted due to breakpoint, current mode: Thread 
+xPSR: 0x61000000 pc: 0x2000002e msp: 0xfffffffc
+target halted due to breakpoint, current mode: Thread 
+xPSR: 0x61000000 pc: 0x2000002e msp: 0xfffffffc
+target halted due to breakpoint, current mode: Thread 
+xPSR: 0x61000000 pc: 0x2000002e msp: 0xfffffffc
+target halted due to breakpoint, current mode: Thread 
+xPSR: 0x61000000 pc: 0x2000002e msp: 0xfffffffc
+verified 240964 bytes in 1.595816s (147.458 KiB/s)
 FLASHED
 target halted due to debug-request, current mode: Thread 
 xPSR: 0xc1000000 pc: 0x000006d0 msp: 0x000007c0
 shutdown command invoked
 ```
+
+= Done! =
+If all went well you can now see the GUI running on our device (with a simulated motor).  If something doesn't work please capture any console output, and describe what happened in a [https://github.com/OpenSource-EBike-firmware/SW102_LCD_Bluetooth/issues|github bug report] - we will help.
