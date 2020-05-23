@@ -2,7 +2,7 @@ The 860/850C displays are signal compatible with TSZD2 motor controller however 
 
 The simplest option is to cut your existing display cable at the display and splice it to the 850C cable. Obviously this renders your original display useless without splicing its cable back together. If you want either throttle or brake sensor functions, you will also need to connect those components to wires in the original cable (the 850C plays no part in those functions)
 
-*Important:*
+Important:
 You must disconnect both the battery and the motor when modifying the wiring loom. The motor contains capacitors which are likely to irreversibly damage the display if wired incorrectly, even if the battery is disconnected. Once you have modified the loom you must carefully recheck your work before reconnecting the display, motor and battery.
 
 To avoid cutting your original display cable, you would need to find the source of [https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/tsdz2-plug-dimensions.jpg Higo Mini-A dimension connector]
