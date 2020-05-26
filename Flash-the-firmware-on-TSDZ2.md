@@ -71,14 +71,16 @@ Flash firmware:<br>
 
 Restoring a backup
 
-`# Erasing protection`
-`echo "00 00 ff 20 df 00 ff 00 ff 00 ff 00 ff 00 ff" | xxd -r -p > option_bytes_$`
+<code>
+# Erasing protection
+echo "00 00 ff 20 df 00 ff 00 ff 00 ff 00 ff 00 ff" | xxd -r -p > option_bytes_$
 
-`# programming option bytes`
-`stm8flash -c stlinkv2 -p stm8s105?6 -s opt -w TSDZ_orig_opt.bin               `
+# programming option bytes
+stm8flash -c stlinkv2 -p stm8s105?6 -s opt -w TSDZ_orig_opt.bin               `
 
-`# programming eeprom`
-`stm8flash -c stlinkv2 -p stm8s105?6 -s eeprom -w TSDZ_orig_eeprom.bin`
+# programming eeprom
+stm8flash -c stlinkv2 -p stm8s105?6 -s eeprom -w TSDZ_orig_eeprom.bin
 
-`# Programming firmware`
-`stm8flash -c stlinkv2 -p stm8s105?6 -w TSDZ_orig.bin `
+# Programming firmware
+stm8flash -c stlinkv2 -p stm8s105?6 -w TSDZ_orig.bin
+</code>
