@@ -2,25 +2,19 @@ __TOC__
 
 If your are looking for previous version information: [[Features and configurations on display 860C_850C_SW102_v0.8.0]].
 
-The following only applies to TSDZ2 motor controller firmware version 1.0.0-alpha.x and 860C, 850C and SW102 displays firmware 1.0.0-alpha.x.
+The following only applies to TSDZ2 motor controller firmware version 1.0.0 and 860C, 850C and SW102 displays firmware 1.0.0.
 
 ''' CAUTION: ''' due to any possible existing bug on the firmware or user incorrect configuration, the motor controller may burn and/or the motor and bicycle wheel may start to run very fast at max power - please be very careful when installing the firmware and keep the bicycle back wheel on the air, have brake sensors installed and the possibility with easy access to quick cut the battery power like removing the battery connector to the TSDZ2.
 
 ''' CAUTION: '''<br>
 * Always use the mentioned firmware version for both the TSDZ2 motor controller and display!
-* Before using the mid drive with new firmware, you must correctly configure the options on the display. For instance, you should configure your battery low voltage cut off so as not to over discharge the battery. Do set all other parameters also to ensure proper operation.
+* Before using the TSDZ2 and display with new firmware, you must correctly configure the options on the display. For instance, you should configure your battery low voltage cut off so as not to over discharge the battery. Do set all other parameters also to ensure proper operation.
 * When installing new firmware, always check that no unwanted functions have become enabled or disabled during the install process.
 
 = Navigation =
 == Main screens ==
 
 NOTE: Both displays have 3 different main screens and each one have his own customized numeric fields and 860C and 850C have also their own customized graph field on each main screen. You can change the information/variable shown on this customized fields.
-
-{|
-| [https://www.youtube.com/watch?v=eDENZS4pHvo Click here to see video showing 850C] || [https://www.youtube.com/watch?v=q0N5W3Fgyjk Click here to see video showing SW102]
-|-
-| [[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/850C_video.jpg]] || [[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/SW102_video.jpg]]
-|}
 
 * Turn on/off: ON/OFF long press
 * Change assist level: UP or DOWN click
