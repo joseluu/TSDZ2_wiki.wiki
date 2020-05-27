@@ -193,6 +193,14 @@ Before you enable the "calibration", you MUST calibrate your torque sensor by fo
 {|
 | '''Name''' || '''Default value''' || '''Description'''
 |-
+| Torque s ADC thresho / Torq s thr || 20 || Threshold value for ADC torque sensor, for startup pedaling. This value can be adjusted if user want to rest his feet on the pedals while the bicycle is stopped.
+|-
+| Assist w/o pedal rot || disable || Enable to get motor assistance once you press the pedals even without rotating them. Recommended to keep disabled if you do not have brake sensors installed.
+|-
+| Coast brake / Coast brak || disabled || Need to be enabled if you have a TSDZ2 coast brake version.
+|-
+| Coast brake ADC / Coa bk ADC || 25 || Sensibility of coast brake, in ADC steps to consider brake when pushing pedals backwards.
+|-
 | Calibration || disabled || Enable the torque sensor full calibration.
 |-
 | Torque sensor filter / Torq s fil || 20 || Amount of filtering of the torque sensor signal. 100 is max filtering but also a more delayed motor response. This filter is only applied if torque sensor calibration is enabled.
@@ -344,13 +352,7 @@ You can disable, set to manual or automatic the thresholds.
 |-
 | Virtual throttle step / V thr step || 10 || Amount steps for each increase and decrease of Virtual throttle.
 |-
-| Coast brake / Coast brak || disabled || Need to be enabled if you have a TSDZ2 coast brake version.
-|-
-| Coast brake ADC / Coa bk ADC || 25 || Sensibility of coast brake, in ADC steps to consider brake when pushing pedals backwards.
-|-
 | Odometer || 0 || This field shows current odometer value. You can also edit the value, like set to 0 to reset the odometer.
-|-
-| Assist w/o pedal rot || disable || Enable to get motor assistance once you press the pedals even without rotating them. Recommended to keep disabled if you do not have brake sensors installed.
 |}
 
 == Display ==
