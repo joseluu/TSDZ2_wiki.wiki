@@ -177,6 +177,8 @@ As an example, a value of 8 amps can be used for a kid ebike, to reduce the amou
 |-
 | Current ramp || 5 amps per second || Set value after user preference. Higher value corresponds to faster acceleration but also greater forces on the mid drive. Be mindful not to select too fast acceleration.
 |-
+| Motor control / Motor ctrl || torque || If set to "torque", the motor current (torque) will be equal to: measured pedal torque * assist level factor. If set to "power", the motor current will be equal to: measured pedal power * assist level factor (the measured pedal power is equal to: pedal torque * pedal cadence).<br>
+|-
 | Min current ADC step || 1 || Min current value (in ADC steps) while pedaling, even if not pressing the pedals. This is nice to keep motor engaged and ready even if rotating pedals with minimal force that it is not even detected by the torque sensor.
 |-
 | Field weakening / Field weak || enable || Field Weakening feature increases motor cadence (up to 120 RPM when possible) but also has power loss of about 25% when Field Weakening is automatically activated (when PWM value is higher than 100).
