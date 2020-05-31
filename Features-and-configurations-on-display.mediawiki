@@ -19,10 +19,10 @@ NOTE: Both displays have 3 different main screens and each one have his own cust
 * Turn on/off: ON/OFF long press
 * Change assist level: UP or DOWN click
 * Turn on/off the lights: UP long press
-* Walk assist: DOWN long press (walk assist is only enabled while DOWN button is pressed)
-* Street mode on/off: click first on DOWN and then ON/OFF long press
-* Motor max power: click first on UP and then ON/OFF long press
-* Virtual throttle: after enter on Motor max power, click again first on UP and then ON/OFF long press
+* Walk assist: hold DOWN pressed (walk assist is only enabled while DOWN button is pressed)
+* Street mode on/off: While pressing DOWN, long press ON/OFF
+* Motor max power: while pressing UP, long press ON/OFF
+* Virtual throttle: in "Motor max power" mode, while pressing UP, long press ON/OFF
 * Alternate main screen: ON/OFF click
 * Show fields labels (SW102 only): M click
 * Enter configurations screen: simultaneous ON/OFF, UP and DOWN, long press
@@ -128,7 +128,7 @@ Note that by setting a to high Low cut-off limit you will make less deep dischar
 |-
 | Resistance est || - || Battery resistance estimated value that is automatically calculated so you can assess his value and then configure the Resistance field.<br>
 <br>
-How start the automatic battery pack resistance estimation:<br>
+How to start the automatic battery pack resistance estimation:<br>
 * start with battery already discharged, with any value between 75% and 25%
 * start pedaling for 10 consecutive seconds, make the motor pull high current value from the battery like 10 amps (use an high assist level). After the 10 seconds you should see a value on the field. For my battery pack of 14S3P 3500 mAh cells, I get a value near 200 milliohm.
 * repeat the previous step a few times to make sure you always get a similar value
