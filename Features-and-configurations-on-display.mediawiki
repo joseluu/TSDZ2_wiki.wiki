@@ -138,7 +138,12 @@ How to start the automatic battery pack resistance estimation:<br>
 |}
 
 == Battery SOC ==
-TEST
+For correct configuration of SOC:
+1. set battery Wh value
+2. set battery voltage to reset the SOC counter
+3. set the battery internal resistance
+
+The battery needs to be charged to at least the pre-defined battery voltage to reset the counter. You can set the reset voltage to any voltage you like.
 {|
 | '''Name''' || '''Default value''' || '''Description'''
 |-
