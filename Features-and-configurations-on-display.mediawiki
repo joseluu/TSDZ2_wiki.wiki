@@ -138,6 +138,7 @@ How to start the automatic battery pack resistance estimation:<br>
 |}
 
 == Battery SOC ==
+TEST
 {|
 | '''Name''' || '''Default value''' || '''Description'''
 |-
