@@ -207,7 +207,7 @@ Before you enable the "calibration", you MUST calibrate your torque sensor by fo
 |-
 | Coast brake ADC / Coa bk ADC || 25 || Sensibility of coast brake, in ADC steps to consider brake when pushing pedals backwards.
 |-
-| Calibration || disabled || Enable the torque sensor full calibration (enable only after doing the correct calibration by following this guide: [[How to calibrate the torque sensor]]).
+| Calibration || disabled || Enable the torque sensor full calibration (enable only after doing the correct calibration by following this guide, then leave enabled: [[How to calibrate the torque sensor]]).
 |-
 | Torque sensor filter / Torq s fil || 20 || Amount of filtering of the torque sensor signal. 100 is max filtering but also a more delayed motor response. This filter is only applied if torque sensor calibration is enabled.
 |-
