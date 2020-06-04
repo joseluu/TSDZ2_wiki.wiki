@@ -187,7 +187,9 @@ As an example, a value of 8 amps can be used for a kid ebike, to reduce the amou
 |-
 | Min current ADC step || 1 || Min current value (in ADC steps) while pedaling, even if not pressing the pedals. This is nice to keep motor engaged and ready even if rotating pedals with minimal force that it is not even detected by the torque sensor.
 |-
-| Field weakening / Field weak || enable || Field Weakening feature increases motor cadence (up to 120 RPM when possible) but also has power loss of about 25% when Field Weakening is automatically activated (when PWM value is higher than 100).
+| Field weakening / Field weak || enable || Field Weakening feature increases motor cadence (up to 120 RPM when possible) but also has power loss of about 25% when Field Weakening is automatically activated (when PWM value is higher than 100).<br><br>
+You can learn more about Field Weakening looking on Internet about [
+https://en.m.wikipedia.org/wiki/Brushed_DC_electric_motor#Field_weakening FOC and Field Weakening].
 |}
 
 == Torque sensor / Torque sen ==
