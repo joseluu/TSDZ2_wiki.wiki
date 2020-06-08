@@ -111,12 +111,10 @@ https://drive.google.com/drive/folders/1eGcBtTj8GrGQ4tDJAECr6ejMrpW2ZqvH
 Choose stockoptionbyte.s19 and flash it in the option byte section.
 ECO cycles have flashing instructions here 
 https://www.eco-ebike.com/blogs/eco-cycles-instructionals/tsdz2-motor-firmware-programming
-Flash stockoptionbyte.s19 in the options tab
- 
+1. Flash stockoptionbyte.s19 in the options tab
 
-Flash the OSF firmware normally in the program tab.
+2. Flash the OSF firmware normally in the program tab.
 
- 
 Now your controller is operational again. 
 Make sure you program the battery cutoff voltage in your display so the issue will not happen again.
 
