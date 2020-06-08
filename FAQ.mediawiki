@@ -101,6 +101,28 @@ Solutions:
 
 To repair, I exchanged the PAS sensor to a new one from a broken motor controller I had, by cutting the original 4 color wires of the old one to solder the wires of the new one. This time I put 2 little washers between the PAS sensor and the place it is screwed so it is now far way about 1 millimeter and with this I hope it will not be sanded enough, by the torque sensor, to fail. Other option to repair could be simple exchange for a new motor controller however I would need also to put that 2 little washers under the PAS sensor.
 
+
+== Motor controller is unresponsive, after completely discharging the battery ==
+Some users have reported that the motor controller dies and stops working normally. After investigation it was confirmed to be happening when the battery overdischarges below recommended limits and controller firmware gets corrupted due to low battery voltage. It is not recommended to use lower than 2.9V per cell cutoff voltage. For example, if you use 10S 36V battery the protection cutoff voltage should be 2.9x10 = 29V or more. Please make sure you configure it on your display before using your bike.
+If the voltage dropped too low and your controller firmware was corrupted then  you will need to reflash it. Depending on the corruption you may have to reupload option bytes too as OSF .hex does not contain all the option bytes.
+First you need to connect to motor controller via st link and make sure you still communicate with the MCU by reading the tabs. Make sure your reset is wired in the cable (see the wiring section of the wiki). If you can read the tabs from your controller it means your controller is not damaged and the firmware can be reflashed.  Sometimes when corruption is hard you need to try several times.
+First find the option bytes from the ECO cycles website
+https://drive.google.com/drive/folders/1eGcBtTj8GrGQ4tDJAECr6ejMrpW2ZqvH
+Choose stockoptionbyte.s19 and flash it in the option byte section.
+ECO cycles have flashing instructions here 
+https://www.eco-ebike.com/blogs/eco-cycles-instructionals/tsdz2-motor-firmware-programming
+Flash stockoptionbyte.s19 in the options tab
+ 
+
+Flash the OSF firmware normally in the program tab.
+
+ 
+Now your controller is operational again. 
+Make sure you program the battery cutoff voltage in your display so the issue will not happen again.
+
+
+
+
 == Rider max weight ==
 
 TSDZ2 should work well for riders up to 100 kgs. For higher values like 110 kgs, it will also work but it is recommended to avoid doing big impulses (put full rider weight on the pedals) and with high gear, at startup, to avoid the risk of broking the torque sensor.
