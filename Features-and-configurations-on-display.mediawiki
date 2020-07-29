@@ -307,7 +307,7 @@ NOTE: Do NOT enable the throttle if you have installed the [[How to install moto
 |-
 | Min limit || 75 || Set the minimum motor temperature at which the power will start to be limited.
 |-
-| Max limit || 85 || Set the maximum motor temperature at which the power will be completely blocked, i.e. no motor assistance.
+| Max limit || 85 || Set the maximum motor temperature at which the power will be completely blocked, i.e. no motor assistance. Max recommended value is 85 degrees Celsius.
 |}
 
 == Street mode / Street mod ==
