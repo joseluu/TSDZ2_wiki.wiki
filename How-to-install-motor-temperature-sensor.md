@@ -26,7 +26,11 @@ If you are getting your LM35 from Ali/ebay, then you might want to test them at 
 
 ## 8 Wire Throttle type. 
 
-I wired the wires to the existing motor controllers wires for throttle. I decided to no cut the throttle wires but leave them in place in the case in future I still want to use them and not the temperature sensor:
+I wired the wires to the existing motor controllers wires for throttle. I decided to not cut the throttle wires but leave them in place in the case in future I still want to use them and not the temperature sensor:
+
+For additional clarity - here are the wires labelled on a recent motor (2020). It appears the Black GND wire may have moved next to the White (5V) wire - earlier versions of the motor appear to have this Black GND wire attaching somewhere else, but as long as you use the Black wire in the 8 wire loom going to the screen (along with the Orange and White wires) shown in this photo, you should be fine. Please don't blindly use the wire colours - double check the wires going to the shown locations on the board, before you cut and splice.
+
+[[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/8wire_temp_sensor_labelled.jpg]]
 
 [[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/motor_temperature_sensor-04.jpg]]
 
