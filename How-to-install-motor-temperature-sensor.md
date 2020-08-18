@@ -30,6 +30,8 @@ I wired the wires to the existing motor controllers wires for throttle. I decide
 
 For additional clarity - here are the wires labelled on a recent motor (2020). It appears the Black GND wire may have moved next to the White (5V) wire - earlier versions of the motor appear to have this Black GND wire attaching somewhere else, but as long as you use the Black wire in the 8 wire loom going to the screen (along with the Orange and White wires) shown in this photo, you should be fine. Please don't blindly use the wire colours - double check the wires going to the shown locations on the board, before you cut and splice.
 
+So Throttle (Orange wire) is cut and soldered to the centre leg (Vout) of the temp sensor. 5V (White wire) is spliced to the Vs leg of the temp sensor. Gnd (Black wire) is spliced to the ground leg of the temp sensor
+
 [[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/8wire_temp_sensor_labelled.jpg]]
 
 [[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/motor_temperature_sensor-04.jpg]]
