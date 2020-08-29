@@ -269,7 +269,7 @@ Tip: See assist levels for more information about multipliers.
 | Level X || - || Set the BOOST multiplier corresponding to assist level X.
 |}
 
-== Motor temperature / Motor temp ==
+== Motor temperature / Motor temp [Throttle]==
 
 Here you can enable or disable the throttle or the motor temperature protection that will let you push the motor limits. Note that you must first install the [[How to install motor temperature sensor|motor temperature sensor]].
 
