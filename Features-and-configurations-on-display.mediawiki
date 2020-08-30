@@ -8,13 +8,13 @@ The following only applies to TSDZ2 motor controller firmware version 1.0.0 and 
 
 ''' CAUTION: '''<br>
 * Always use the mentioned firmware version for both the TSDZ2 motor controller and display!
-* Before using the TSDZ2 and display with new firmware, you must correctly configure the options on the display. For instance, you should configure your battery low voltage cut off so as not to over discharge the battery. Do set all other parameters also to ensure proper operation.
+* Before using the TSDZ2 and display with new firmware, you must correctly configure the options on the display. For instance, you should configure your battery low voltage cut off so as not to over discharge the battery. You should set as many of the other parameters as you can to ensure proper operation.
 * When installing new firmware, always check that no unwanted functions have become enabled or disabled during the install process.
 
 = Navigation =
 == Main screens ==
 
-NOTE: Both displays have 3 different main screens and each one have his own customized numeric fields and 860C and 850C have also their own customized graph field on each main screen. You can change the information/variable shown on this customized fields.
+NOTE: Both displays have 3 different main screens and each one has its own customized numeric fields and 860C and 850C have also their own customized graph field on each main screen. You can change the information/variable shown on this customized fields.
 
 * Turn on/off: ON/OFF long press
 * Change assist level: UP or DOWN click
@@ -196,7 +196,7 @@ https://en.m.wikipedia.org/wiki/Brushed_DC_electric_motor#Field_weakening FOC an
 
 Before you enable the "calibration", you MUST calibrate your torque sensor by following this guide: [[How to calibrate the torque sensor]].
 
-'''How to use:''' everytime you startup the system, the pedals need to be vertical pointing to ground. You can select on Configurations to be left or right pedal to point to ground at startup, based on your preferences. This is needed done so the system can know in which pedal are you doing the force with your legs, since the weight is measured differently on each pedal due to the torque sensor.
+'''How to use:''' everytime you startup the system, the pedals need to be vertical (within about 18º which is 1/20th revolution). You can select whether it is the left or right pedal that points to ground in the Confiuration at startup, based on your preferences. This is needed done so the system can know in which pedal are you doing the force with your legs, since the weight is measured differently on each pedal due to the torque sensor.
 
 {|
 | '''Name''' || '''Default value''' || '''Description'''
