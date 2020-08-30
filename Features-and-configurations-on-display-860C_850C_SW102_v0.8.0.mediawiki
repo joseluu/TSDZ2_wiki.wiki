@@ -280,7 +280,9 @@ Here you can enable or disable the throttle or the motor temperature protection 
 {|
 | '''Name''' || '''Default value''' || '''Description'''
 |-
-| Feature || disabled || "disabled" means that neither motor temperature limit function nor throttle is enabled. Set to "temperature" to enable the automatic motor temperature control limit or set to "throttle" to enable the throttle.  
+| Feature || disabled || "disabled" means that neither motor temperature limit function nor throttle is enabled. 
+"temperature" to enable the automatic motor temperature control limit. 
+"throttle" to enable the throttle.  
 <br><br>
 NOTE: Do NOT enable the throttle if you have installed the [[How to install motor temperature sensor|motor temperature sensor]]. If you have the sensor installed you need to either have the motor temperature limit function enabled or everything disabled.
 |-
