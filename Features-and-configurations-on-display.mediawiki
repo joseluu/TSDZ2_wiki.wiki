@@ -196,7 +196,7 @@ https://en.m.wikipedia.org/wiki/Brushed_DC_electric_motor#Field_weakening FOC an
 
 Before you enable the "calibration", you MUST calibrate your torque sensor by following this guide: [[How to calibrate the torque sensor]].
 
-'''How to use:''' everytime you startup the system, the pedals need to be vertical (within about 18º which is 1/20th revolution). You can select whether it is the left or right pedal that points to ground in the Confiuration at startup, based on your preferences. This is needed done so the system can know in which pedal are you doing the force with your legs, since the weight is measured differently on each pedal due to the torque sensor.
+'''How to use:''' everytime you startup the system, the crank arms need to be vertical (within about 18º which is 1/20th revolution). You can select whether it is the left or right pedal that points to ground in the 'Start pedal ground' field below, based on your preferences. This is because the torque sensor ADC values are different for the right and left pedals as you should have noticed when doing your initial calibration. For the system to know whether to use the value from the right or left table, the system needs to have a starting point from which it can use the crank sensor pulses to count whether it is the right or left pedal that is being pushed.
 
 {|
 | '''Name''' || '''Default value''' || '''Description'''
