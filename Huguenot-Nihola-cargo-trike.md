@@ -20,6 +20,8 @@ Note to Nihola -would it really hurt your profit margins if you added a few cabl
 
 The boost feature of the firmware is especially nice with a (now) 40kg bike loaded with 30kg of dog.
 
+[3D model for battery holder](https://www.thingiverse.com/thing:3915516)
+
 [[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/raw/master/install_TSDZ2/Huguenot_Nihola_cargo_trike/TSDZ2_cargo2.jpg]]
 
 [[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/raw/master/install_TSDZ2/Huguenot_Nihola_cargo_trike/TSDZ2_cargo3.jpg]]
