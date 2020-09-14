@@ -46,7 +46,7 @@ Example of my wiring:
 = Download and flash the firmware =
 
 # [https://www.st.com/en/development-tools/stvp-stm32.html Download STVP for Windows here]. This software is from the STM8S105 manufacture for flashing the firmware. NOTE: if you are on Linux or MAC, you can use other alternative tool. For instance, [https://opensourceebikefirmware.bitbucket.io/development_tsdz2/Various--2018.04.18_-_original_firmware_and_debug_session_using_OpenOCD.html on Linux you can use stm8flash].
-# [https://github.com/OpenSource-EBike-firmware/Color_LCD/releases]. Pick the file with name TSDZ2_xxxxxxx.hex.
+# [https://github.com/OpenSource-EBike-firmware/Color_LCD/releases Download the firmware hex file from here]. Pick the file with name TSDZ2_xxxxxxx.hex.
 # Flash the firmware (Program Memory tab) with the motor controller powered on. Select the proper processor type, both the TSDZ2 controller and the LCD3 display use a stm8s105x6 processor.
 
 If flashing does not work, try turning on the display.
