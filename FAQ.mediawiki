@@ -70,12 +70,18 @@ I think it is a fragile alloy that does not allow the slightest decline.
 
 ==== Main gear clutch/bearing slipping ====
 
-The sprag clutch is a one way bearing in the tsdz2 ebike torque sensing motor that transfers your pedal torque to the main gear which is attached to the chain ring. After some time, this gear may began slipping/failing. Here is a video from jbalat showing how it happens when sprag clutch is failing: https://www.youtube.com/watch?v=PWlz4xw3pI8
-
 [[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/TSDZ2_main_gear_clutch.jpg]]
 
+The sprag clutch is a one way bearing in the TSDZ2 ebike torque sensing motor that transfers your pedal torque to the main gear which is attached to the chain ring. After some time, this gear may began slipping/failing. Here is a video from jbalat showing how it happens when sprag clutch is failing: https://www.youtube.com/watch?v=PWlz4xw3pI8
+
+When you start feeling some pedal slipping with chain ring not moving when you pedal, or some cracking noise when you pedal harder and the chain ring does not move, be aware because this main gear clutch/bearing may be fail soon.
+
+Here is a picture showing at left the main gear clutch/bearing broken and in this case the pedal was always slipping:
+
+[[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/TSDZ2_v1_and_v2-main_gear-v2_broke_bearing.jpg]]
+
 Possible causes for damaging the main gear clutch/bearing:
-# no known reasons
+# maybe you are a heavy rider of like 110 kgs and you did a lot of torque on the pedals at a startup - TSDZ2 seems to fail for this rider weights.
 
 Solutions:
 # buy a new main gear: (includes the sprag clutch bearing): You can buy a new main gear, that includes the sprag clutch bearing, [http://www.pswpower.com/ven.php?cargo.2017-2s-mact on PSWPower(about 30 euros)] or in any other shop.
