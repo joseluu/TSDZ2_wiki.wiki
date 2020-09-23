@@ -74,7 +74,7 @@ I think it is a fragile alloy that does not allow the slightest decline.
 
 The sprag clutch is a one way bearing in the TSDZ2 ebike torque sensing motor that transfers your pedal torque to the main gear which is attached to the chain ring. After some time, this gear may began slipping/failing. Here is a video from jbalat showing how it happens when sprag clutch is failing: https://www.youtube.com/watch?v=PWlz4xw3pI8
 
-When you start feeling some pedal slipping with chain ring not moving when you pedal, or some cracking noise when you pedal harder and the chain ring does not move, be aware because this main gear clutch/bearing may be fail soon.
+When you start feeling some pedal slipping with chain ring not moving when you pedal, or some cracking noise when you pedal harder and the chain ring does not move, be aware because the main gear clutch/bearing may fail soon.
 
 Here is a picture showing at left the main gear clutch/bearing broken and in this case the pedal was always slipping:
 
