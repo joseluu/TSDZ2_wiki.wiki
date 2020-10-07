@@ -51,6 +51,8 @@ Example of my wiring:
 
 If flashing does not work, try turning on the display.
 
+NOTE: sometimes the microcontroller on the TSDZ2 motor controllers stops to working (this can happens when we disconnect the battery or something like that), we can´t program it anymore. The way to recover is by programming the option bytes to some default value.
+
 == Flash firmware on Linux ==
 
 Both the TSDZ2 and the LCD3 use a stm8s105x6 processor.<br>
