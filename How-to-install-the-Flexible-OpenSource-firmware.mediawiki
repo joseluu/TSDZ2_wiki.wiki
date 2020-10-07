@@ -26,7 +26,9 @@ If you are afraid to do the installation by yourself, you can ask at a local ebi
 = Steps for the installation or update =
 Before start, please first read all the steps to find the tools you will need to have.
 
-NOTE that when you install or update the firmware, you need to do it both for TSZD2 motor and display, as the display firmware expects a specific version of firmware installed on TSDZ2 motor.
+NOTE 1: when you install or update the firmware, you need to do it both for TSZD2 motor and display, as the display firmware expects a specific version of firmware installed on TSDZ2 motor.
+
+NOTE 2: when you need to install and use the various software tools, if they are not available to your computer operation system, you can try to use a virtual machine like [https://www.virtualbox.org/ Virtual Box] - this will be a lengthy and hard process because you will probably need to learn how to install and use a virtual machine as also how to install and use a different operation system.
 
 If you are updating the firmware, skip the steps 1 and 3.
 
