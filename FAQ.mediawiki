@@ -85,7 +85,8 @@ Possible causes for damaging the main gear clutch/bearing:
 
 Solutions:
 # buy a new main gear: (includes the sprag clutch bearing): You can buy a new main gear, that includes the sprag clutch bearing, [http://www.pswpower.com/ven.php?cargo.2017-2s-mact on PSWPower(about 30 euros)] or in any other shop.
-# Install the new main gear: See this video from jbalat showing how to remove and install the main gear: https://www.youtube.com/watch?v=u-SY0rGMEMo
+# alternatively you can buy only the bearing and exchange it by yourself, see this video: https://www.youtube.com/watch?v=Kn-GjeRA1Lw
+# install the new main gear: See this video from jbalat showing how to remove and install the main gear: https://www.youtube.com/watch?v=u-SY0rGMEMo
 
 === No motor power ===
 
