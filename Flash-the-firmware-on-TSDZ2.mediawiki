@@ -18,7 +18,7 @@ This is quite straightforward using female-ended jumper cables as are typically 
 # Connect them in as follows with the flat of the cable plug at the bottom:
 ## GND to the bottom left pin
 ## SWIM to the bottom right pin
-## 5V to the top pin
+## 5V to the top pin (note some users have found connecting to 3.3V output pin from ST Link to work if 5V does not)
 
 [[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/raw/master/TSDZ2_speed_Sensor_Pinout.jpg]]
 
