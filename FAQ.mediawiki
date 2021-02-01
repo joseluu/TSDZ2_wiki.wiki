@@ -2,6 +2,8 @@ __TOC__
 
 = TSDZ2 motor =
 
+See this video: https://www.youtube.com/watch?v=EsMlBj6ogVQ
+
 Pictures of inside TSDZ2 motor ([[thanks to Wapous|https://endless-sphere.com/forums/viewtopic.php?p=1614340#p1614340]]):
 
 [[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/mechanics/TSDZ2_Motor_Assembly_Inside_View_A.JPG]]
