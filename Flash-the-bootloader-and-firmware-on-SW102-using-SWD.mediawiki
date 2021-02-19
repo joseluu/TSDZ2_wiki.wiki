@@ -12,7 +12,7 @@ There are 2 ways to open and the recommended one is by cutting a side part becau
 # [[Open SW102 by cutting keypad base and solder SWD wires]]
 
 = Download the firmware =
-Download the latest version of the firmware from [[https://github.com/OpenSourceEBike/SW102_LCD_Bluetooth/releases|here]]. You will only need the `sw102-full-x.y.z.hex` file for now (the latest as of writing this line is `sw102-full-0.19.17.hex`).  For any later updates you'll just use our bluetooth bootloader and update the software via your Android or iOS phone.
+Download the latest version of the firmware from [https://github.com/OpenSourceEBike/SW102_LCD_Bluetooth/releases]. You will only need the `sw102-full-x.y.z.hex` file for now (the latest as of writing this line is `sw102-full-0.19.17.hex`).  For any later updates you'll just use our bluetooth bootloader and update the software via your Android or iOS phone.
 
 = ST-LINK driver (Windows only) =
 Before connecting the ST-LINK to your machine, download the driver [https://www.st.com/en/development-tools/stsw-link009.html]. Scroll down to the bottom of the page to the "GET SOFTWARE" section and download "STSW-LINK009".
