@@ -36,11 +36,11 @@ So Throttle (Orange wire) is cut and soldered to the centre leg (Vout) of the te
 
 [[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/motor_temperature_sensor-04.jpg]]
 
-I first glued one face of LM35 to a metal face off the motor (the part of the motor that get's hot first) with a tape and them start to put silicone (high temperature version of silicone) and let it dry up to put the final amount and make sure the LM35 face is in close connection to the motor metal part:
+I first glued one face of LM35 to a metal face of the motor (the part of the motor that gets hot first) with a tape and then started to put silicone (high temperature version of silicone) and let it dry up before putting the final amount. Make sure the LM35 face is in close contact with the motor metal part:
 
 [[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/motor_temperature_sensor-03.jpg]]
 
-## 6 Wire , No-Throttle type:
+## 6 Wire, No-Throttle type:
 
 The connection points are clear in the [JBalat Install Video for 6 Wire](https://www.youtube.com/watch?v=Wb8Omk6e7GI)
 
