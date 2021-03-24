@@ -14,13 +14,13 @@ User elfnino [[wrote on the forum|https://endless-sphere.com/forums/viewtopic.ph
 
 [[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/raw/master/850C-bootloader_box-2.jpg]]
 
-* '''Bafang extension cable''': I recommend to get male to male version and use one connector for the bootloader box and other to connect 860C/850C with TSDZ2: [https://www.aliexpress.com/item/32861639327.html]
-* '''USBtoUART adapter''': there are more types available (for instance, search on Ebay for Arduino FTDI cable) I recommend the one on the picture (CP2102 USB-TTL board) with diamond like chip placement. Other types might be more sensitive to AC power supply of your PC ore laptop: [https://www.aliexpress.com/item/32288431622.html]
+* '''Display connector''': I recommend to get male to male version of the Bafang display extension cable, and use one connector for the bootloader box and other to connect 860C/850C with TSDZ2: [https://www.aliexpress.com/item/32861639327.html]. See more detailed specification of the connector in the <a href="#Connector">next section</a>.
+* '''USBtoUART adapter''': there are more types available (for instance, search on Ebay for Arduino FTDI cable) I recommend the one on the picture (CP2102 USB-TTL board) with diamond like chip placement. Other types might be more sensitive to AC power supply of your PC or laptop: [https://www.aliexpress.com/item/32288431622.html]
 * '''power booster board (Step Up buck DC booster)''': (optional, only needed if your prefer to not use your ebike battery to power the display) needed to power 860C/850C directly from the USB 5V supply, make sure there is at least 27V available on the booster output: [https://www.aliexpress.com/item/32807600304.html]
 
 == Connector ==
 
-The connector on the display is the HIGO MINI B female, that you can find on Ebay or Aliexpress, as also on other many online shops.
+The connector on the display is the HIGO mini-B (also known as Julet Gen-1, or simply e-bike 6&thinsp;mm round waterproof connector) 5-pin  (green&mdash;this series of connectors is colour-coded according to the number of pins (both male and female are the same colour)). The display has a female connector, so you will need to buy a <b>male</b> connector. You can find one on Ebay or Aliexpress, and also on many other  online shops. 
 
 {|
 | '''Bafang 860C/850C wires''' || ''' motor controller wire function'''
