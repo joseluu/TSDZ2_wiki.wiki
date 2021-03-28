@@ -41,6 +41,8 @@ Note that "PL" label on the following image is the same as "Vin":<br>
 
 = Flash firmware =
 
+0. Your operating system may or may not have automatically installed a driver for the USB to UART adapter. If you are using the one recommended above, it is either the same or similar as the one used in the Eco Cycles box, so the driver download they recommend will also work for us (https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers).
+
 1. download our most recent firmware here (860C / 850C_vx.x.x-bootloader.bin): https://github.com/OpenSource-EBike-firmware/Color_LCD/releases
 
 2. follow the guide written Eco Cycles (sorry, Windows software only) for how to install the firmware (use version you did download on 1.): https://www.eco-ebike.com/blogs/eco-cycles-instructionals/850c-tsdz2-open-source-firmware-bootloader-update-tutorial
