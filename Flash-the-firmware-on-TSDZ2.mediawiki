@@ -15,6 +15,7 @@ This is quite straightforward using female-ended jumper cables as are typically 
 # Remove the black plastic ends from one end of the jumper leads by lifting the small retaining tab and gently slipping them off to leave the metal connector underneath
 # put heatshrink over the metal ends to prevent shorts (not essential, but wise)
 # slightly enlarge the holes since the motor plug pins are a little thicker than male jumper lead ends, e.g. by inserting a male jumper rotated 45 degrees.
+# '''Disconnect your battery before connecting'''.  At least some ST Link clones will be damaged otherwise and will then appear to work, but will not connect.
 # Connect them in as follows with the flat of the cable plug at the bottom:
 ## GND to the bottom left pin
 ## SWIM to the bottom right pin
