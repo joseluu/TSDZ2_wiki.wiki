@@ -98,6 +98,10 @@ Solutions:
 
 === No motor power ===
 
+==== Bad configuration ====
+
+Check the [[configuration settings|https://github.com/OpenSourceEBike/TSDZ2_wiki/wiki/Features-and-configurations-on-display#Configurations]] such as the battery low voltage. Also make sure you are in in assist level higher than 0.
+
 ==== PAS sensor fail ====
 
 If you have no motor power when pedaling, it can be the PAS sensor not working. Please look at the pedal cadence value on the display while pedaling, it should not be zero or wrongly values.
