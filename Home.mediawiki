@@ -9,7 +9,11 @@ The advanced displays (860C/850C color and SW102 Bluetooth) makes the firmware m
 |-
 | [[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/850C_video.jpg]] || [[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/SW102_video.jpg]]
 |}
-
+<br>
+'''NOTE:'''<br>
+1. '''EBike TSDZ2 wireless controller''': we now have an EBike TSDZ2 wireless controller, with a mobile app, fully wireless remote with brake sensors and wireless connection to cycling GPS display like Garmin Edge, see here: https://opensourceebike.github.io/<br>
+2. '''display issues''': the firmware for SW102 display has some issues on configuration menus. As for 860C display, seems there are new recent hardware versions and this firmware will not work on them.<br>
+<br>
 See [[Displays comparison | here a comparison table to help you decide what may be the best display for you]].<br>
 Looking for the old display KT-LCD3?, see [[KT-LCD3 archive|here]].
 
