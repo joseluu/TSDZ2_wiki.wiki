@@ -254,6 +254,9 @@ Here a feedback from an user:<br>
 When I received my TSDZ2 it come with VLCD5. This LCD is very limited, for instance it can't show basic information like battery voltage.
 Because our Flexible OpenSource firmware has advanced features it was found desirable to have a display that we can develop firmware for and that way we get the flexibility we need. On May 2018, a research was done and was selected LCD KT-LCD3. In 2019, the project moved to even more advanced displays: the Bafang 850C big color display and the small SW102 Bluetooth display.
 
+== Brakes error  ==
+If you have a brake error at display startup (and you have no brakes and/or are sure the cables are OK) reload the Option Byte backup to the controller via STLink
+
 == Are there plans to make the firmware compatible with stock LCDs VLCD5 and XH18 ==
 
 Would be possible but that way the advanced features would not be available and this firmware would have small advantages over the original firmware. We are not trying to save money, users that want the advanced features of our firmware will need to spend some money.
