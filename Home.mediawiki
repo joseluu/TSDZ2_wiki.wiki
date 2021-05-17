@@ -12,10 +12,9 @@ The advanced displays (860C/850C color and SW102 Bluetooth) makes the firmware m
 <br>
 '''NOTE:'''<br>
 1. '''EBike TSDZ2 wireless controller''': we now have an EBike TSDZ2 wireless controller, with a mobile app, fully wireless remote with brake sensors and wireless connection to cycling GPS display like Garmin Edge, see here: https://opensourceebike.github.io/<br>
-2. '''display issues''': the firmware for SW102 display has some issues on configuration menus. As for 860C display, seems there are new recent hardware versions and this firmware will not work on them.<br>
+2. '''display issues''': the firmware for SW102 display has some issues on configuration menus. As for 860C display, there are users feedback that sometimes 860C display stops to work suddenly. Also seems there are new recent hardware versions and this firmware will not work on them.<br>
 <br>
 See [[Displays comparison | here a comparison table to help you decide what may be the best display for you]].<br>
-Looking for the old display KT-LCD3?, see [[KT-LCD3 archive|here]].
 
 This firmware development started on March 2018 by casainho and 6 months after, [https://www.youtube.com/watch?v=IrWn6e8bIuQ Jabalat an experienced user of TSDZ2 and ebikes, did a very positive review on his Youtube channel].
 The development is active and is being done for free by the community of users; some of these developers work professionally developing this type of technology for very well known companies.
@@ -28,11 +27,6 @@ Feedback from users:
 * ''the bike feels very responsive and is very fast and agile whenever you need it to''
 * ''the info which is shown on LCD makes the total package way better''
 * ''this is GOLD. I still have a smile on my face''
-
-NOTE: the following video is outdated, we are using now more advanced displays.<br>
-See this [https://www.youtube.com/watch?v=IrWn6e8bIuQ Youtube video review by user Jbalat]:
-
-[[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/youtube_review_small.jpg]]
 
 See the more users feedback here: [[Why should you use the Flexible OpenSource firmware on your TSDZ2]].
 
