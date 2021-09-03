@@ -101,7 +101,7 @@ I needed to convert the hex formatted file above ([https://en.wikipedia.org/wiki
 
 <code>objcopy -I ihex -O binary TSDZ2-vx.y.z.hex TSDZ2-vx.y.z.hex.bin</code><br>
 
-You can now take this newly created file (TSDZ2-vx.y.z.hex.bin) and use that to flash the microcontroller instead:
+You can now take this newly created file (TSDZ2-vx.y.z.hex'''.bin''') and use that to flash the microcontroller instead:
 
 <code>stm8flash -c stlinkv2 -p stm8s105?6 -v TSDZ2-vx.y.z.hex.bin</code><br>
 
