@@ -60,6 +60,17 @@ Both the TSDZ2 and the LCD3 use a stm8s105x6 processor.<br>
 
 NOTE: when running stm8flash and if you are using for instance Linux Ubuntu, you may need to run it using 'sudo stm8flash xxx' to get the stm8flash working.
 
+=== Installing stm8flash on linux ===
+
+I found that there was no package available to install stm8flash using ubuntu. Instead I installed stm8flash from source. Do something like the following:
+<code>
+xx
+xx
+xx
+</code>
+
+
+
 First backup everything (just to be sure):<br>
 <code>stm8flash -c stlinkv2 -p stm8s105?6 -s opt -r TSDZ_orig_opt.bin</code><br>
 <code>stm8flash -c stlinkv2 -p stm8s105?6 -r TSDZ_orig.bin</code><br>
