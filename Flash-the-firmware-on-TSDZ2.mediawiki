@@ -89,7 +89,21 @@ Erase protection:<br>
 
 <code>stm8flash -c stlinkv2 -p stm8s105?6 -w TSDZ2-vxxx.hex</code><br>
 
-NB: This did not work for me (linux ubuntu buster/sid). I needed to convert the hex formatted file above [https://en.wikipedia.org/wiki/Intel_HEX intel hex format] to a binary file with the following command:
+NB: This did not work for me on linux ubuntu (buster/sid). I got the following error:
+
+<code>% stm8flash -c stlinkv2 -p stm8s105?6 -w TSDZ2-v1.1.1.hex</code><br>
+<code>Determine FLASH area</code><br>
+<code>Due to its file extension (or lack thereof), "TSDZ2-v1.1.1.hex" is considered as INTEL HEX format!</code><br>
+<code>30555 bytes at 0x8000... Tries exceeded</code><br>
+<code>%</code><br>
+
+I needed to convert the hex formatted file above ([https://en.wikipedia.org/wiki/Intel_HEX intel hex format]) to a binary file with the following command:
+
+<code>objcopy -I ihex -O binary TSDZ2-vx.y.z.hex TSDZ2-vx.y.z.hex.bin</code><br>
+
+You can now take this newly created file (TSDZ2-vx.y.z.hex.bin) and use that to flash the microcontroller instead:
+
+<code>stm8flash -c stlinkv2 -p stm8s105?6 -v TSDZ2-vx.y.z.hex.bin</code><br>
 
 
 === Restoring a backup ===
