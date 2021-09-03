@@ -64,15 +64,14 @@ NOTE: when running stm8flash and if you are using for instance Linux Ubuntu, you
 
 I found that there was no package available to install stm8flash using ubuntu. Instead I installed stm8flash from source. Do something like the following:
 
-<code>apt install git</code><br>
-<code>git clone https://github.com/vdudouyt/stm8flash.git</code><br>
-<code>cd stm8flash</code><br>
-<code>make</code><br>
-<code>make install</code><br>
+<code>% git clone https://github.com/vdudouyt/stm8flash.git</code><br>
+<code>% cd stm8flash</code><br>
+<code>% make</code><br>
+<code>% make install</code><br>
 
 You should then find that the smt8flash command is available:
 
-<code>stm8flash</code><br>
+<code>% stm8flash</code><br>
 <code>Usage: stm8flash [-c programmer] [-S serialno] [-p partno] [-s memtype] [-b bytes] [-r|-w|-v] <filename>...</code><br>
 
 
