@@ -74,8 +74,7 @@ You should then find that the smt8flash command is available:
 <code>% stm8flash</code><br>
 <code>Usage: stm8flash [-c programmer] [-S serialno] [-p partno] [-s memtype] [-b bytes] [-r|-w|-v] <filename>...</code><br>
 
-
-
+=== Backup existing firmware ===
 
 First backup everything (just to be sure):<br>
 <code>stm8flash -c stlinkv2 -p stm8s105?6 -s opt -r TSDZ_orig_opt.bin</code><br>
@@ -86,10 +85,14 @@ Erase protection:<br>
 <code>echo "00 00 ff 20 df 00 ff 00 ff 00 ff 00 ff 00 ff" | xxd -r -p > option_bytes_pwm_n_channels_enabled.bin</code><br>
 <code>stm8flash -c stlinkv2 -p stm8s105?6 -s opt -w option_bytes_pwm_n_channels_enabled.bin</code><br>
 
-Flash firmware:<br>
+=== Flash firmware ===
+
 <code>stm8flash -c stlinkv2 -p stm8s105?6 -w TSDZ2-vxxx.hex</code><br>
 
-Restoring a backup
+NB: This did not work for me (linux ubuntu buster/sid). I needed to convert the hex formatted file above [https://en.wikipedia.org/wiki/Intel_HEX intel hex format] to a binary file with the following command:
+
+
+=== Restoring a backup ===
 
 
     # Erasing protection
