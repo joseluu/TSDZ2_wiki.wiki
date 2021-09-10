@@ -1,4 +1,4 @@
-The 860/850C display are signal compatible with TSZD2 motor controller. Motors sold in a bundle with the 850C display can be used with 860C interchangeably. Other motors, while signal compatible, use different connectors/pinouts, so you will need to manage the wiring connection yourself.
+The 860/850C display are signal compatible with TSZD2 motor controller. Motors sold in a bundle with the 850C display can be used with 860C interchangeably (the 850C stock firmware works with the TSDZ2 stock firmware, but the 860C doesn't). Other motors, while signal compatible, use different connectors/pinouts, so you will need to manage the wiring connection yourself.
 
 One option is to cut your existing display cable at the display and splice it to the 850C cable. Obviously this renders your original display useless without splicing its cable back together. If you want either throttle or brake sensor functions, you will also need to connect those components to wires in the original cable (the 850C plays no part in those functions)
 
