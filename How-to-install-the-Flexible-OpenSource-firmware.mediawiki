@@ -13,6 +13,8 @@ __TOC__
 
 = Introduction =
 
+Note: TSDZ2 motors bundled with the 850C display uniquely use the standard Bafang pinout on their main cable, and can connect interchangeably to 850C, 860C, and SW102 (only 850C's stock firmware works with the stock TSDZ2 firmware).
+
 Although this displays signals are compatible with TSDZ2 motor controller, they have different connectors so you will have to connect this display cable wires to the original TSDZ2 display cable by yourself, but this is a simple soldering task.
 
 If you are afraid to do the installation by yourself, you can ask at a local ebike shop as they should easily be able to do it, as the technical difficulty is small.
