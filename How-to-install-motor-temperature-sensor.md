@@ -51,8 +51,3 @@ The connection points are clear in the [JBalat Install Video for 6 Wire](https:/
 A useful diagnostic is the [non-reversible temperature label](https://nz.rs-online.com/web/p/temperature-sensitive-labels/7799772/). This permanently changes color showing the maximum temperature *ever* reached. 
 
 <img src="https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/Temperature_Label_on_Motor1.jpg" width="300"> 
-
-## Resealing the motor
-
-The hole through which wires exit the motor compartment is sealed with [703 silicone rubber](https://a.aliexpress.com/_mMORqQX).
-
