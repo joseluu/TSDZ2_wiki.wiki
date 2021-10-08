@@ -12,7 +12,7 @@ The advanced displays (860C/850C color and SW102 Bluetooth) makes the firmware m
 <br>
 '''NOTE:'''<br>
 1. '''EBike TSDZ2 wireless controller''': we now have an EBike TSDZ2 wireless controller, with a mobile app, fully wireless remote with brake sensors and wireless connection to cycling GPS display like Garmin Edge, see here: https://opensourceebike.github.io/<br>
-2. '''display issues''': the firmware for SW102 display has some issues on configuration menus. As for 860C display, there are users feedback that sometimes 860C display stops to work suddenly. Also seems there are new recent hardware versions and this firmware will not work on them.<br>
+2. '''display issues''': there are different versions of SW102 and to be able to install the firmware, you may destroy the display if you do not buy the version our documentation refers to. As for 860C display, there are users feedback that sometimes 860C display stops to work suddenly. Also seems there are some different displays versions and this firmware will not work on them.<br>
 <br>
 See [[Displays comparison | here a comparison table to help you decide what may be the best display for you]].<br>
 
