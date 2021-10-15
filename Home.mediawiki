@@ -90,4 +90,5 @@ You can install or update the firmware by yourself, for free: '''[[How to instal
 * If you are looking to build the firmware from the source code and/or contribute to the development, please take a look at [[Development]].
 * Join us on the [https://gitter.im/OpenSource-EBike/community Gitter channel for '''development only!!''']
 
-* [[Interesting forks and projects]]
+= Other TSDZ2 projects =
+* [https://www.avdweb.nl/solar-bike/hub-motor/tongsheng/tongsheng-tsdz2-weight-reduction avdweb - TSDZ2 weight reduction]
