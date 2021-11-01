@@ -1,3 +1,5 @@
+Video illustration on how the torque sensor works: https://www.youtube.com/watch?v=mK3fbxvDF3I
+
 sysrq wrote: ↑Mar 11 2019 12:20pm
 Does anybody know how the tsdz2 torque sensor rotary transformer can work only with two wires?
 https://www.omega.com/literature/transa ... orce3.html
