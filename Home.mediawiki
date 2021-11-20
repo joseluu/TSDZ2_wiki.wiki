@@ -1,8 +1,12 @@
 = About the TSDZ2 Flexible OpenSource firmware =
-This OpenSource firmware adds advanced features and customization that are usually only available on expensive motors from big brands.
+This OpenSource firmware adds advanced features and customization that are usually only available on expensive motors from big brands.<br>
+The motor is driven more efficiently making it stronger and uses less battery energy, as also it is very responsive and feels soft.
+<br><br>
+'''[https://opensourceebike.github.io/ Our OpenSource and DIY advanced display]''' makes the firmware more user friendly, more customizable as also show more relevant information to the user.
 
-The motor is driven more efficiently making it stronger and uses less battery energy, as also it is very responsive and feels soft.<br>
-Our OpenSource and DIY advanced display makes the firmware more user friendly, more customizable as also show more relevant information to the user.
+[[https://opensourceebike.github.io/display-1-small.jpg]]
+
+[[https://opensourceebike.github.io/display-2-small.jpg]]
 
 NOTE that previously we were using the 860C/850C color and SW102 but we moved on to our own display.
 
