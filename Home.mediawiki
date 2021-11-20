@@ -2,19 +2,9 @@
 This OpenSource firmware adds advanced features and customization that are usually only available on expensive motors from big brands.
 
 The motor is driven more efficiently making it stronger and uses less battery energy, as also it is very responsive and feels soft.<br>
-The advanced displays (860C/850C color and SW102 Bluetooth) makes the firmware more user friendly, more customizable as also show more relevant information to the user.
+Our OpenSource and DIY advanced display makes the firmware more user friendly, more customizable as also show more relevant information to the user.
 
-{|
-| [https://www.youtube.com/watch?v=eDENZS4pHvo Click here to see video showing 850C] || [https://www.youtube.com/watch?v=q0N5W3Fgyjk Click here to see video showing SW102]
-|-
-| [[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/850C_video.jpg]] || [[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/SW102_video.jpg]]
-|}
-<br>
-'''NOTE:'''<br>
-1. '''EBike TSDZ2 wireless controller''': we now have an EBike TSDZ2 wireless controller, with a mobile app, fully wireless remote with brake sensors and wireless connection to cycling GPS display like Garmin Edge, see here: https://opensourceebike.github.io/<br>
-2. '''display issues''': there are different versions of SW102 and to be able to install the firmware, you may destroy the display if you do not buy the version our documentation refers to. As for 860C display, there are users feedback that sometimes 860C display stops to work suddenly. Also seems there are some different displays versions and this firmware will not work on them.<br>
-<br>
-See [[Displays comparison | here a comparison table to help you decide what may be the best display for you]].<br>
+NOTE that previously we were using the 860C/850C color and SW102 but we moved on to our own display.
 
 This firmware development started on March 2018 by casainho and 6 months after, [https://www.youtube.com/watch?v=IrWn6e8bIuQ Jabalat an experienced user of TSDZ2 and ebikes, did a very positive review on his Youtube channel].
 The development is active and is being done for free by the community of users; some of these developers work professionally developing this type of technology for very well known companies.
@@ -92,5 +82,7 @@ You can install or update the firmware by yourself, for free: '''[[How to instal
 
 = Other TSDZ2 projects =
 * [https://github.com/anszom/SW102_LCD SW102 display firmware by Andrzej Szombierski]
+* [https://github.com/TSDZ2-ESP32 TSDZ2 firmware as also ESP32 wireless controller with a mobile app]
+* [https://github.com/emmebrusa emmebrusa firmware for various displays]
 * [https://www.avdweb.nl/solar-bike/hub-motor/tongsheng/tongsheng-tsdz2-weight-reduction avdweb - TSDZ2 weight reduction]
 * [https://endless-sphere.com/forums/download/file.php?id=306314 Cap for protect the second plug of the speed sensor, that remains exposed to environment] (note: print at 98% scale, or smaller, for  tighter fit) [https://endless-sphere.com/forums/viewtopic.php?f=28&t=79788&e=1&view=unread#p1686790 original message post here]
