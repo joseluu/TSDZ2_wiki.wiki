@@ -91,5 +91,6 @@ You can install or update the firmware by yourself, for free: '''[[How to instal
 * Join us on the [https://gitter.im/OpenSource-EBike/community Gitter channel for '''development only!!''']
 
 = Other TSDZ2 projects =
+* [https://github.com/anszom/SW102_LCD SW102 display firmware by Andrzej Szombierski]
 * [https://www.avdweb.nl/solar-bike/hub-motor/tongsheng/tongsheng-tsdz2-weight-reduction avdweb - TSDZ2 weight reduction]
 * [https://endless-sphere.com/forums/download/file.php?id=306314 Cap for protect the second plug of the speed sensor, that remains exposed to environment] (note: print at 98% scale, or smaller, for  tighter fit) [https://endless-sphere.com/forums/viewtopic.php?f=28&t=79788&e=1&view=unread#p1686790 original message post here]
