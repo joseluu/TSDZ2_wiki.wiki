@@ -20,6 +20,7 @@ This is quite straightforward using female-ended jumper cables as are typically 
 ## GND to the bottom left pin
 ## SWIM to the bottom right pin
 ## 5V to the top pin (note some users have found connecting to 3.3V output pin from ST Link to work if 5V does not)
+## SWIM_RST to bottom center pin (optional, can help in case flashing does not succeed)
 
 [[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/raw/master/TSDZ2_speed_Sensor_Pinout.jpg]]
 
@@ -120,3 +121,13 @@ You can now take this newly created file (TSDZ2-vx.y.z.hex'''.bin''') and use th
 
     # Programming firmware
     stm8flash -c stlinkv2 -p stm8s105?6 -w TSDZ_orig.bin
+
+=== Troubleshooting ===
+
+==== SWIM error 0x05 ====
+
+Make sure you have the SWIM_RST (reset) pin connected between controller and STLINKv2.
+
+==== SWIM error 0x04 ====
+
+Check the connection between controller and STLINKv2. A cable might be loose or have bad connection.
