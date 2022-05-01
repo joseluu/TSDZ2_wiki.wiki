@@ -73,10 +73,10 @@ Steps needed:
 * after assembly again the torque sensor on the TSDZ2, finally apply force with your feet on the pedals and verify that ADC torque sensor values are the same you expect - please refer to the values on table top.
 <img src="https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/TSDZ2_torque_Sensor_calibration.jpg" width = 800>
 
+<br>
 
 = Add on: How to repair a torque sensor =
 
-<br>
 * If your Torque Sensor is not working, it could be due to a faulty Hall Sensor. Here is how I replaced it:
 * Peel off the black stuff to investigate (in my case the Hall Sensor pins / solder pads were torn off.)
 ** Be extra careful to not harm any of the tiny SMD parts underneath.
@@ -84,7 +84,7 @@ Steps needed:
 * Just solder it back on - for details, see linked picture below:
 
 
-(https://user-images.githubusercontent.com/37367314/166138472-73190bc6-7703-4c78-a698-4b12fde4f269.jpg)
+https://user-images.githubusercontent.com/37367314/166138472-73190bc6-7703-4c78-a698-4b12fde4f269.jpg
 
 
 
