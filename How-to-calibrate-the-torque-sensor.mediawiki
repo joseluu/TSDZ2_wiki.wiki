@@ -76,11 +76,12 @@ Steps needed:
 
 = Add on: How to repair a torque sensor =
 
-# If your Torque Sensor is not working, it could be due to a faulty Hall Sensor. Here is how I replaced it:
-Peel off the black stuff to investigate (in my case the Hall Sensor pins / solder pads were torn off.)
-Be extra careful to not harm any of the tiny SMD parts underneath.
-The Hall Sensor is a std "49E / OH49E / SS49E" Hall sensor as found on ebay.
-Just solder it back on - for details, see linked picture below:
+<br>
+* If your Torque Sensor is not working, it could be due to a faulty Hall Sensor. Here is how I replaced it:
+* Peel off the black stuff to investigate (in my case the Hall Sensor pins / solder pads were torn off.)
+** Be extra careful to not harm any of the tiny SMD parts underneath.
+* The Hall Sensor is a std "49E / OH49E / SS49E" Hall sensor as found on ebay.
+* Just solder it back on - for details, see linked picture below:
 
 
 (https://user-images.githubusercontent.com/37367314/166138472-73190bc6-7703-4c78-a698-4b12fde4f269.jpg)
