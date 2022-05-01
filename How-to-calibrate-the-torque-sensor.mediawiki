@@ -82,7 +82,7 @@ The Hall Sensor is a std "49E / OH49E / SS49E" Hall sensor as found on ebay.
 Just solder it back on - for details, see linked picture below:
 
 
-![TorqueSensor](https://user-images.githubusercontent.com/37367314/166138472-73190bc6-7703-4c78-a698-4b12fde4f269.jpg)
+(https://user-images.githubusercontent.com/37367314/166138472-73190bc6-7703-4c78-a698-4b12fde4f269.jpg)
 
 
 
