@@ -74,6 +74,14 @@ Steps needed:
 <img src="https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/blob/master/TSDZ2_torque_Sensor_calibration.jpg" width = 800>
 
 
+= Add on: How to repair a torque sensor =
 
-![image](https://user-images.githubusercontent.com/37367314/166137447-81c4bcaf-9860-4987-9da4-9c932170a667.png)
+If your Torque Sensor is not working, it could be due to a faulty Hall Sensor. Here is how I replaced it:
+Peel off the black stuff to investigate (in my case the Hall Sensor pins / solder pads were torn off.)
+The Hall Sensor is a std "49E / OH49E / SS49E" Hall sensor as found on ebay.
+Just solder it back on - for details, see linked picture below:
+
+
+<img src="https://user-images.githubusercontent.com/37367314/166138382-c7acb3ba-5716-4fa8-8544-38bec061b7f1.jpg width = 800>
+
 
