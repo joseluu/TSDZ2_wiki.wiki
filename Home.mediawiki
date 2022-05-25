@@ -52,7 +52,7 @@ The TSDZ2 can be quickly and easily installed on different bicycle types, we hav
 | '''Adventure touring bike''' || '''Road bike'''
 |-
 | [[https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/raw/master/install_TSDZ2/adventure_touring_bike.jpg]] || 
- TODO
+[[https://user-images.githubusercontent.com/105815170/170384279-da68944c-ad4f-4dba-8b72-06b61be60cb9.jpg]]
 |}
 
 = Buy TSDZ2 motor, display and battery =
