@@ -50,5 +50,5 @@ I am glad that I ordered the temperature sensor as I need to climb some hills. T
 
 I ride 13 miles to work and it takes 50 minutes. Without the e-bike kit, it would take ~ 70 minutes. I need to recharge the battery after each ride, as only ~ 30% remains. However, my ride includes hills. I much enjoy the ride.
 
-**Please ride very carefully!**
+**Please ride carefully! Please mind others**
 
