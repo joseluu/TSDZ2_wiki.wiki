@@ -2,9 +2,9 @@
 
 # Converting a Road-bike 
 
-I did not find good examples of converting a Road-bike to an e-bike but still keeping the road bike handlebar. 
-I am pleased and enjoy commuting to work ~ 13 miles by the converted e-bike.
+Please ride very carefully!
 
+I did not find good examples of converting a Road-bike to an e-bike but still keeping the road bike handlebar. But it is possible as I describe below.
 None of the e-bike kits are designed for bikes with a road-bike handlebar. Using a mid-motor kit with Torque-Sensing Pedal Assist and without the Throttle, one does not need to convert the brakes.
 
 Below were the choices I ordered from EcoCycles
@@ -44,3 +44,10 @@ In order to mount the 860C onto the Roadbike handlebar, I bought for $20 a handl
 
 **Internal Temperature Sensor and Cooling Modification** 
 I am glad that I ordered the temperature sensor as I need to climb some hills. The motor gets hot!
+
+**Riding**
+
+I ride 13 miles to work and it takes 50 minutes. Without the e-bike kit, it would take ~ 70 minutes. I need to recharge the battery after each ride, as only ~ 30% remains. However, my ride includes hills. I much enjoy the ride.
+
+**Please ride very carefully!**
+
