@@ -43,6 +43,7 @@ In order to mount the 860C onto the Roadbike handlebar, I bought for $20 a handl
 [[https://user-images.githubusercontent.com/105815170/170430148-4b3ad65e-9266-46d0-a0f4-6d6fe4bdc92f.png]]
 
 **Internal Temperature Sensor and Cooling Modification** 
+
 I am glad that I ordered the temperature sensor as I need to climb some hills. The motor gets hot!
 
 **Riding**
