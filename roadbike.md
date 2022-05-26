@@ -27,5 +27,20 @@ In my case of the TSDZ2 it came with the Anderson and XT90 connector, while the 
 **Chainring**
 If your bike already has a 52T chainring, one does not need to order another one. I mounted both the 42t chainring and the 52t chainring. So far I did not install the front derailleur and only use the 52t chainring when riding. However, this is not ideal and I will later reinstall the front derailleur. However, some modifications are needed in this case as the current front derailleur will not work with the chainrings pushed outward.
 
+**Brake cable**
+
+The brake cables had enough space between the motor and the frame as shown. 
+However there was not enough space to keep the screws for the derailleur cable.
+
+[[https://user-images.githubusercontent.com/105815170/170428543-e8f02718-52c2-47c0-b50c-deaae373cbcf.png]]
 
 
+
+**Handlebar**
+
+In order to mount the 860C onto the Roadbike handlebar, I bought for $20 a handlebar extender. The diameter for the bike handle is larger than the so-called selector.
+
+[[https://user-images.githubusercontent.com/105815170/170430148-4b3ad65e-9266-46d0-a0f4-6d6fe4bdc92f.png]]
+
+**Internal Temperature Sensor and Cooling Modification** 
+I am glad that I ordered the temperature sensor as I need to climb some hills. The motor gets hot!
