@@ -45,6 +45,10 @@ In order to mount the 860C onto the Roadbike handlebar, I bought for $20 a handl
 **Internal Temperature Sensor and Cooling Modification** 
 
 I am glad that I ordered the temperature sensor as I need to climb some hills. The motor gets hot!
+In the graph below, one can see what happens. The max power was set to 700 W. The graph shows the motor power when riding. Please notice how the power does not stay at 700 W. Please see how the power slowly decreases in the region "climbing". Here the motor is getting hot and the power is reduced to avoid over-heating. Climbing up the hill, one needs to assist the motor! Therfore having plenty of gears is useful. 
+After the climbing region, the power went to zero as I was cycling downhill. Here the motor has a chance to cool down, and the motor runs again with full power until it heats up again. The motor has a torque sensor, but what really determines the power is the motor temperature! Please get a temperature sensor! 
+
+[[https://user-images.githubusercontent.com/105815170/170846036-73308aa0-e2ea-4f5e-9a48-2038a54e7907.png]]
 
 **Riding**
 
