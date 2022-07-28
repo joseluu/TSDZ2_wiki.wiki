@@ -89,4 +89,4 @@ You can install or update the firmware by yourself, for free: '''[[How to instal
 * [https://github.com/TSDZ2-ESP32 TSDZ2 firmware as also ESP32 wireless controller with a mobile app]
 * [https://github.com/emmebrusa emmebrusa firmware for various displays]
 * [https://www.avdweb.nl/solar-bike/hub-motor/tongsheng/tongsheng-tsdz2-weight-reduction avdweb - TSDZ2 weight reduction]
-* [https://endless-sphere.com/forums/download/file.php?id=306314 Cap for protect the second plug of the speed sensor, that remains exposed to environment] (note: print at 98% scale, or smaller, for  tighter fit) [https://endless-sphere.com/forums/viewtopic.php?f=28&t=79788&e=1&view=unread#p1686790 original message post here]
+* [https://endless-sphere.com/forums/download/file.php?id=306314 Cap for protect the second plug of the speed sensor, that remains exposed to environment] (note: print at 98% scale, or smaller, for  tighter fit) [https://endless-sphere.com/forums/viewtopic.php?f=28&t=79788&p=1686790#p1686790 original message post here]
