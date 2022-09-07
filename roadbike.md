@@ -50,6 +50,11 @@ After the climbing region, the power went to zero as I was cycling downhill. Her
 
 [[https://user-images.githubusercontent.com/105815170/170846036-73308aa0-e2ea-4f5e-9a48-2038a54e7907.png]]
 
+I recently added cooling fins. It helps when riding up the hill. Before I installed these fins, the motor was heating to  ~ 72 deg C and the motor powered down to ~ 300 Watt as shown above. I will study further, how much it enables one to use higher power when hill climbing. It cost ~ $20 and ~ 10 minutes to install.  
+I used around 60 of 30mmx8mmx8mm Heat Sinks. 
+
+![collingfins](https://user-images.githubusercontent.com/105815170/188792637-70f7bd15-1450-4cd8-90e6-aecb53b59bb8.jpg)
+
 **Riding**
 
 I ride 13 miles to work and it takes 50 minutes. Without the e-bike kit, it would take ~ 70 minutes. I need to recharge the battery after each ride, as only ~ 30% remains. However, my ride includes hills. I much enjoy the ride.
