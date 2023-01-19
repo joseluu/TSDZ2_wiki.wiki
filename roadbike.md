@@ -26,9 +26,9 @@ In my case of the TSDZ2 it came with the Anderson and XT90 connector, while the 
 
 **Chainring**
 If your bike already has a 52T chainring, one does not need to order another one. I mounted both a 36 teeth chainring and the 52 teeth chainring. However since the chainrings are moved outwards, the front derailleur does not work anymore. There are 2 ways to handle it. Manually change the gear with your hand or feet, which I did for ~ 1000 miles.
-Then I did the modifications as shown in the picture. I made a modification so that the front derailleur is mount more outwards. Please see the additional screws at the red square. This is the amount needed. I works fine now and I am very glad. 
-![chainring](https://user-images.githubusercontent.com/105815170/213366220-73162707-5e7a-4d49-bda9-4c59febdbe35.jpg)
-miles or modify 
+Then I did the modifications as shown in the picture. I made a modification so that the front derailleur is mounted more outwards. Please see the additional screws at the red square. This is the amount needed. It works fine now and I am very glad. 
+![chainring](https://user-images.githubusercontent.com/105815170/213367016-57e95db5-b20c-4c3b-bc4f-ce47a6f9f82d.jpg)
+
 
 **Brake cable**
 
